@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 5283
+- **Star 数**: 5286
 - **主语言**: C#
 - **GitHub 主题**: `acrylic`, `backdrop`, `mica`, `win32`, `windows`, `windows-11`, `xaml-islands`
 
