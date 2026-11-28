@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 4148
+- **Star 数**: 4169
 - **主语言**: Rust
 
 ## 简介
@@ -34,7 +34,7 @@ A GUI for your coding agents
 | --- | ---: | --- |
 | [funstory-ai/BabelDOC](funstory-ai-babeldoc.md) | 1.00 | `(none)`, `rust` |
 | [openai/codex](openai-codex.md) | 1.00 | `(none)`, `rust` |
+| [herdrdev/herdr-app](herdrdev-herdr-app.md) | 1.00 | `(none)`, `rust` |
 | [dracula/dracula-theme](dracula-dracula-theme.md) | 0.50 | `(none)` |
 | [programthink/books](programthink-books.md) | 0.50 | `(none)` |
-| [jkiss/sensitive-words](jkiss-sensitive-words.md) | 0.50 | `(none)` |
 
