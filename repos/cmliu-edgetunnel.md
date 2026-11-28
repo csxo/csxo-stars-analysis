@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 49995
+- **Star 数**: 50111
 - **主语言**: JavaScript
 - **GitHub 主题**: `shadowsocks`, `shadowsocks-ws-tls`, `trojan`, `vless`, `vless-ws-tls`
 
