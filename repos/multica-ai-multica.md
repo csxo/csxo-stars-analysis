@@ -1,11 +1,11 @@
 # [multica-ai/multica](https://github.com/multica-ai/multica)
 
-> Make humans and AI agents work as one team — open-source and self-hostable.
+> Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
 
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 57884
+- **Star 数**: 58253
 - **主语言**: Go
 
 ## 简介
