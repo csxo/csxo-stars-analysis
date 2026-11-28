@@ -1,13 +1,13 @@
 # [yetone/magpie](https://github.com/yetone/magpie)
 
-> Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
+> Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 41364
+- **Star 数**: 42733
 - **主语言**: Go
-- **GitHub 主题**: `claude-code`, `codex`, `deepseek`, `gemini-cli`, `llm`, `macos`
+- **GitHub 主题**: `ai-agents`, `chatgpt`, `claude`, `claude-code`, `codex`, `deepseek`, `gemini-cli`, `github-copilot`, `glm`, `kimi`, `linux`, `llm`, `llm-gateway`, `macos`, `windows`
 
 ## 简介
 
