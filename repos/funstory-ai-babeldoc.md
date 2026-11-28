@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 9906
+- **Star 数**: 9911
 - **主语言**: Rust
 
 ## 简介
@@ -34,7 +34,7 @@ Yet Another Document Translator
 | --- | ---: | --- |
 | [openai/codex](openai-codex.md) | 1.00 | `(none)`, `rust` |
 | [hardbeat920/monocode](hardbeat920-monocode.md) | 1.00 | `(none)`, `rust` |
+| [herdrdev/herdr-app](herdrdev-herdr-app.md) | 1.00 | `(none)`, `rust` |
 | [dracula/dracula-theme](dracula-dracula-theme.md) | 0.50 | `(none)` |
 | [programthink/books](programthink-books.md) | 0.50 | `(none)` |
-| [jkiss/sensitive-words](jkiss-sensitive-words.md) | 0.50 | `(none)` |
 
