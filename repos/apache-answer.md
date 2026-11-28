@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 15715
+- **Star 数**: 15718
 - **主语言**: Go
 - **GitHub 主题**: `community`, `forum`, `go`, `golang`, `hacktoberfest`, `q-and-a`, `question`, `react`, `typescript`
 
