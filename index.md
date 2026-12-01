@@ -2,16 +2,16 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 686  
-- **已分析**: 686  
+- **Star 总数**: 689  
+- **已分析**: 689  
 - **分类数**: 1266
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 464 |
-| [(none)](categories/none.md) | 166 |
+| [Other](categories/other.md) | 467 |
+| [(none)](categories/none.md) | 169 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 64 |
 | [ai](categories/ai.md) | 44 |
@@ -1296,10 +1296,10 @@
 
 | Tech | Count |
 | --- | ---: |
-| TypeScript | 124 |
-| JavaScript | 104 |
+| TypeScript | 125 |
+| JavaScript | 107 |
 | Python | 101 |
-| Go | 32 |
+| Go | 31 |
 | C++ | 30 |
 | C# | 29 |
 | HTML | 23 |
@@ -1313,4 +1313,4 @@
 | Java | 6 |
 
 ---
-_生成时间: 2026-11-28T12:37:25Z_
+_生成时间: 2026-12-01T22:07:52Z_
