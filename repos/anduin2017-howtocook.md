@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 104365
+- **Star 数**: 104462
 - **主语言**: —
 - **GitHub 主题**: `chinese`, `cookbook`, `cooking`, `dishes`, `recipes`
 
