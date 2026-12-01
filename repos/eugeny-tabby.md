@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 75624
+- **Star 数**: 75666
 - **主语言**: TypeScript
 - **GitHub 主题**: `serial`, `ssh-client`, `telnet-client`, `terminal`, `terminal-emulators`
 
