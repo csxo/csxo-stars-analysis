@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13452 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13467 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
 
 ### [crimx/ext-saladict](../repos/crimx-ext-saladict.md)
 
