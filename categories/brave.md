@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24330 | — | brave, browser, chromium, linux, macos |
-| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 196 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
+| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24361 | — | brave, browser, chromium, linux, macos |
+| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 198 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
 
 ### [brave/brave-browser](../repos/brave-brave-browser.md)
 
