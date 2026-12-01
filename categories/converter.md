@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29004 | JavaScript | china, converter, epg, iptv, ipv6 |
-| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10597 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
+| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29042 | JavaScript | china, converter, epg, iptv, ipv6 |
+| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10606 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
 
 ### [fanmingming/live](../repos/fanmingming-live.md)
 
