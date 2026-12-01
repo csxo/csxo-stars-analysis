@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1778 | Python | ai, ilya-sutskever |
+| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1780 | Python | ai, ilya-sutskever |
 
 ### [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md)
 
