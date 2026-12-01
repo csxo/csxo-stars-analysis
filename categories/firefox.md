@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 69801 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23258 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 14756 | Go | browser, browser-extension, chrome, edge, firefox |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13452 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8513 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 69890 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23338 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 14767 | Go | browser, browser-extension, chrome, edge, firefox |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13467 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8517 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
 | [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2789 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
-| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46052 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
+| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46103 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
 | [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 183 | JavaScript | chrome, firefox, webextension, xstyle |
 
 ### [gorhill/uBlock](../repos/gorhill-ublock.md)
