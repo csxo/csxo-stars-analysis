@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2038 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
-| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30218 | Python | deep-learning, instruction-following, language-model |
+| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2045 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
+| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30213 | Python | deep-learning, instruction-following, language-model |
 
 ### [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md)
 
