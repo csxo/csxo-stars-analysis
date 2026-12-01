@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 2676
+- **Star 数**: 2675
 - **主语言**: SCSS
 - **GitHub 主题**: `hexo`, `hexo-site`, `hexo-theme`
 
