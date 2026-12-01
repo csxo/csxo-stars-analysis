@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 7726
+- **Star 数**: 7736
 - **主语言**: Kotlin
 - **GitHub 主题**: `android`, `compose`, `f-droid`, `kotlin`, `material-design`, `material-design-3`, `material-ui`, `material-you`, `rss-reader`
 
