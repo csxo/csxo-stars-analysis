@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 3753
+- **Star 数**: 3751
 - **主语言**: HTML
 - **GitHub 主题**: `ebook`, `github-books`, `growth`, `idea`, `ideabook`, `phodal`
 
