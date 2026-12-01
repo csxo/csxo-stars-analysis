@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47437 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
-| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31858 | Go | bilibili, crawler, download, downloader, go |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8756 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6439 | TypeScript | adblock, bilibili, browser-extension, chrome, chrome-extension |
-| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31240 | TypeScript | bilibili, tampermonkey, userscript |
-| [Biliverse/Universe](../repos/biliverse-universe.md) | 5.0 | 1225 | — | bilibili |
+| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47482 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
+| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31866 | Go | bilibili, crawler, download, downloader, go |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8750 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6461 | TypeScript | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31273 | TypeScript | bilibili, tampermonkey, userscript |
+| [Biliverse/Universe](../repos/biliverse-universe.md) | 5.0 | 1223 | — | bilibili |
 
 ### [DIYgod/RSSHub](../repos/diygod-rsshub.md)
 
