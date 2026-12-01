@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.5/10
-- **Star 数**: 6091
+- **Star 数**: 6115
 - **主语言**: C++
 - **GitHub 主题**: `jellyfin`, `jellyfin-client`
 
