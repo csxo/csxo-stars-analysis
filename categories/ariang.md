@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [mayswind/AriaNg](../repos/mayswind-ariang.md) | 7.0 | 13285 | JavaScript | aria2, ariang, download, gui, html |
+| [mayswind/AriaNg](../repos/mayswind-ariang.md) | 7.0 | 13287 | JavaScript | aria2, ariang, download, gui, html |
 
 ### [mayswind/AriaNg](../repos/mayswind-ariang.md)
 
