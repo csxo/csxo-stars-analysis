@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25754 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23226 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
-| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19752 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
+| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25763 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23274 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19754 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
 
 ### [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md)
 
