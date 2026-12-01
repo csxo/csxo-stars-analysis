@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13070 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
-| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10517 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
-| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2444 | Go | rss, rss-aggregator, rss-reader, self-hosted |
+| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13076 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
+| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10547 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
+| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2450 | Go | rss, rss-aggregator, rss-reader, self-hosted |
 
 ### [wallabag/wallabag](../repos/wallabag-wallabag.md)
 
