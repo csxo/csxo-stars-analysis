@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 6131
+- **Star 数**: 6366
 - **主语言**: C++
 - **GitHub 主题**: `antigravity`, `dll-injection`, `force-proxy-network-hook`, `http-proxy`, `minhook`, `no-tun`, `proxy`, `socks5`, `transparent-proxy`, `windows-proxy`
 
