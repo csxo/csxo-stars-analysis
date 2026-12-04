@@ -1,13 +1,13 @@
 # [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 
-> AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+> AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 188248
+- **Star 数**: 188274
 - **主语言**: Python
-- **GitHub 主题**: `agentic-ai`, `agents`, `ai`, `artificial-intelligence`, `autonomous-agents`, `claude`, `gpt`, `llama-api`, `llm`, `openai`, `python`
+- **GitHub 主题**: `agentic-ai`, `agents`, `ai`, `ai-agents`, `artificial-intelligence`, `automation`, `autonomous-agents`, `claude`, `gpt`, `llama-api`, `llm`, `mcp`, `no-code`, `openai`, `python`, `self-hosted`, `workflow-automation`
 
 ## 简介
 
@@ -32,4 +32,10 @@ AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our
 ## 标签
 
 `agentic-ai` `agents` `ai` `artificial-intelligence` `autonomous-agents`
+
+## 同类项目
+
+| Project | Similarity | Shared tags |
+| --- | ---: | --- |
+| [langgenius/dify](langgenius-dify.md) | 0.38 | `agentic-ai`, `ai`, `automation`, `claude`, `gpt`, `llm` |
 
