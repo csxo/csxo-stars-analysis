@@ -4,28 +4,28 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 486014 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
-| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 202896 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 158507 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 156922 | Python | ai-skills, antigravity, claude, claude-code, codex |
-| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 155852 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
-| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 124220 | Go | ai, anthropic, caveman, claude, claude-code |
-| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 124124 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
-| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 121839 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
-| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 102133 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
-| [Egonex-AI/Understand-Anything](../repos/egonex-ai-understand-anything.md) | 7.0 | 95096 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
-| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81191 | Python | agent, agent-development, ai-agent, claude, claude-code |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54039 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 53823 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
-| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 44333 | Go | claude-code, codex, deepseek, gemini-cli, llm |
-| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42587 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 10884 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 489164 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
+| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 204625 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 159142 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 158585 | Python | ai-skills, antigravity, claude, claude-code, codex |
+| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 156928 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
+| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 125474 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
+| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 124834 | Go | ai, anthropic, caveman, claude, claude-code |
+| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 122563 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
+| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 103242 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
+| [Egonex-AI/Understand-Anything](../repos/egonex-ai-understand-anything.md) | 7.0 | 95434 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
+| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81315 | Python | agent, agent-development, ai-agent, claude, claude-code |
+| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 54198 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54128 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 45648 | Go | claude-code, codex, deepseek, gemini-cli, llm |
+| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42618 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 10989 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
 | [JimLiu/baoyu-design](../repos/jimliu-baoyu-design.md) | 7.0 | 6418 | JavaScript | agent-skills, claude, claude-code, claude-design, cursor |
-| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3516 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
+| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3575 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
 | [LearnPrompt/LearnPrompt](../repos/learnprompt-learnprompt.md) | 7.0 | 2770 | MDX | agent, aimusic, aivoice, chatgpt-app, claude-code |
-| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1854 | TypeScript | agent-skill, claude-code, codex, macos, skills |
-| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 991 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
-| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 967 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
+| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1917 | TypeScript | agent-skill, claude-code, codex, macos, skills |
+| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1032 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
+| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 996 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
 
 ### [morluto/rea](../repos/morluto-rea.md)
 
@@ -47,13 +47,13 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
-### [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md)
-
-🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.
-
 ### [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md)
 
 Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+
+### [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md)
+
+🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.
 
 ### [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md)
 
@@ -71,13 +71,13 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 
-### [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md)
-
-AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs
-
 ### [herdrdev/herdr](../repos/herdrdev-herdr.md)
 
 the runtime your coding agents live on
+
+### [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md)
+
+AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs
 
 ### [yetone/magpie](../repos/yetone-magpie.md)
 
@@ -107,11 +107,11 @@ Run Claude Design locally as an Agent Skill — Cursor, Codex, DeepSeek Harness 
 
 BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.
 
-### [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md)
-
-归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。
-
 ### [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md)
 
 Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）
+
+### [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md)
+
+归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。
 
