@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105574 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
-| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57067 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
+| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105589 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
+| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57086 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
 
 ### [microsoft/terminal](../repos/microsoft-terminal.md)
 
