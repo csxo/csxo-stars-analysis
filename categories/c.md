@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80381 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
-| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 68651 | C | audio, c, ffmpeg, fft, hevc |
-| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38395 | C | audio, c, ffmpeg, mplayer, mpv |
-| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28158 | — | algorithms, c, cpp, cs-books, database |
-| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20556 | C++ | assembly-language, c, cpp, emulation, emulator |
-| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18110 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
-| [vim/vim](../repos/vim-vim.md) | 6.5 | 41371 | Vim Script | c, cross-platform, text-editor, vim |
+| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80499 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
+| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 68864 | C | audio, c, ffmpeg, fft, hevc |
+| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38434 | C | audio, c, ffmpeg, mplayer, mpv |
+| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28176 | — | algorithms, c, cpp, cs-books, database |
+| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20568 | C++ | assembly-language, c, cpp, emulation, emulator |
+| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18130 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
+| [vim/vim](../repos/vim-vim.md) | 6.5 | 41402 | Vim Script | c, cross-platform, text-editor, vim |
 
 ### [obsproject/obs-studio](../repos/obsproject-obs-studio.md)
 
