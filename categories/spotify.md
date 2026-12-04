@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [SpotX-Official/SpotX](../repos/spotx-official-spotx.md) | 7.0 | 23594 | PowerShell | adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker |
-| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19444 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
+| [SpotX-Official/SpotX](../repos/spotx-official-spotx.md) | 7.0 | 23647 | PowerShell | adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker |
+| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19452 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
 | [SathyaBhat/spotify-dl](../repos/sathyabhat-spotify-dl.md) | 7.0 | 1955 | Python | downloads-songs, mp3, playlist, spotify, spotify-dl |
 
 ### [SpotX-Official/SpotX](../repos/spotx-official-spotx.md)
