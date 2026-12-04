@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 595 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
+| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 596 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
 
 ### [kkebo/DNSecure](../repos/kkebo-dnsecure.md)
 
