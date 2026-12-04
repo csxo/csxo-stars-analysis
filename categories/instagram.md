@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 47696 | Svelte | collaboration, downloader, instagram, javascript, music |
-| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47482 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
+| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 47742 | Svelte | collaboration, downloader, instagram, javascript, music |
+| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47525 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
 
 ### [imputnet/cobalt](../repos/imputnet-cobalt.md)
 
