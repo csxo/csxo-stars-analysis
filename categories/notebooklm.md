@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6874 | Python | elevenlabs, gemini, genai, notebooklm, openai |
+| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6880 | Python | elevenlabs, gemini, genai, notebooklm, openai |
 
 ### [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md)
 
