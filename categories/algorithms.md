@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 365284 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
-| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 132896 | Python | algo, algorithm, algorithms, book, data-structure |
-| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28158 | — | algorithms, c, cpp, cs-books, database |
-| [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2085 | — | algorithms, elasticsearch, java, jvm, kafka |
+| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 365399 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
+| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133055 | Python | algo, algorithm, algorithms, book, data-structure |
+| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28176 | — | algorithms, c, cpp, cs-books, database |
+| [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2084 | — | algorithms, elasticsearch, java, jvm, kafka |
 
 ### [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md)
 
