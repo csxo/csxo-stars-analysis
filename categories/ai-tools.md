@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 158507 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 159142 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
 
 ### [farion1231/cc-switch](../repos/farion1231-cc-switch.md)
 
