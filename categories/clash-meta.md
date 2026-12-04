@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 161891 | TypeScript | clash, clash-meta, clash-verge, linux, mac |
-| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 66842 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
-| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13352 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
-| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 5377 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
-| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27423 | TypeScript | clash, clash-meta, electron, mihomo |
+| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 162444 | TypeScript | clash, clash-meta, clash-verge, linux, mac |
+| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 67370 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
+| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13359 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
+| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 5454 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
+| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27459 | TypeScript | clash, clash-meta, electron, mihomo |
 
 ### [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md)
 
