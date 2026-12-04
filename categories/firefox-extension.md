@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23338 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23432 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
 | [deathau/markdownload](../repos/deathau-markdownload.md) | 7.0 | 4067 | JavaScript | chrome-extension, edge-extension, firefox-addon, firefox-extension, firefox-webextension |
-| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3903 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
-| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3847 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
+| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3904 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
+| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3851 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
 
 ### [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md)
 
