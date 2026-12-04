@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 147093 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
-| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80381 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
-| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 68651 | C | audio, c, ffmpeg, fft, hevc |
-| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38395 | C | audio, c, ffmpeg, mplayer, mpv |
-| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2758 | C# | db, ffmpeg, gif, image, library |
+| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 147536 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
+| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80499 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
+| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 68864 | C | audio, c, ffmpeg, fft, hevc |
+| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38434 | C | audio, c, ffmpeg, mplayer, mpv |
+| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2754 | C# | db, ffmpeg, gif, image, library |
 | [blixvip/easyedit](../repos/blixvip-easyedit.md) | 7.0 | 172 | Python | beat-detection, captions, ffmpeg, python, video-editing |
 | [xiguaxigua/ffmpeg-online](../repos/xiguaxigua-ffmpeg-online.md) | 5.0 | 328 | JavaScript | ffmpeg |
 
