@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 217 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
+| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 216 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
 
 ### [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md)
 
