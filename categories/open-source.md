@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39658 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36599 | TypeScript | agent, ai, cli, developer-tools, open-source |
-| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2296 | Swift | audiobook, ios, open-source, player, swift |
-| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 30032 | JavaScript | agent-skill, open-source, svg, vizualization |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39690 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36620 | TypeScript | agent, ai, cli, developer-tools, open-source |
+| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2298 | Swift | audiobook, ios, open-source, player, swift |
+| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 30389 | JavaScript | agent-skill, open-source, svg, vizualization |
 
 ### [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md)
 
