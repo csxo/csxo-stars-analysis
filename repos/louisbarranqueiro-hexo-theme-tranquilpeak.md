@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 1891
+- **Star 数**: 1889
 - **主语言**: SCSS
 - **GitHub 主题**: `hexo`, `hexo-theme`, `hexo-theme-tranquilpeak`, `theme`, `tranquilpeak`
 
