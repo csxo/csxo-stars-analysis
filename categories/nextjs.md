@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 30987 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
-| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20589 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
-| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7041 | TypeScript | blog, nextjs, notion, portfolio, react |
-| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3392 | TypeScript | epub, epub-reader, nextjs, pwa, react |
-| [bas3line/ascii](../repos/bas3line-ascii.md) | 7.0 | 1324 | TypeScript | animation, ascii, ascii-art, astro, nextjs |
+| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31032 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
+| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20611 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
+| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7042 | TypeScript | blog, nextjs, notion, portfolio, react |
+| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3391 | TypeScript | epub, epub-reader, nextjs, pwa, react |
+| [bas3line/ascii](../repos/bas3line-ascii.md) | 7.0 | 1334 | TypeScript | animation, ascii, ascii-art, astro, nextjs |
 
 ### [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md)
 
