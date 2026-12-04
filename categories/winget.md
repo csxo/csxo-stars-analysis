@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/winget-cli](../repos/microsoft-winget-cli.md) | 6.5 | 26667 | C++ | command-line, package-manager, windows, winget |
+| [microsoft/winget-cli](../repos/microsoft-winget-cli.md) | 6.5 | 26670 | C++ | command-line, package-manager, windows, winget |
 
 ### [microsoft/winget-cli](../repos/microsoft-winget-cli.md)
 
