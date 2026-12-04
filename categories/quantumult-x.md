@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3780 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
-| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 222 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
+| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3781 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
+| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 225 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
 
 ### [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md)
 
