@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 6382 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 6548 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
 
 ### [dimthink/PriceAI](../repos/dimthink-priceai.md)
 
