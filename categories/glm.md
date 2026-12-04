@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ollama/ollama](../repos/ollama-ollama.md) | 7.0 | 188756 | Go | deepseek, gemma, gemma3, glm, go |
-| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 169485 | Python | audio, deep-learning, deepseek, gemma, glm |
+| [ollama/ollama](../repos/ollama-ollama.md) | 7.0 | 189100 | Go | deepseek, gemma, gemma3, glm, go |
+| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 169624 | Python | audio, deep-learning, deepseek, gemma, glm |
 
 ### [ollama/ollama](../repos/ollama-ollama.md)
 
