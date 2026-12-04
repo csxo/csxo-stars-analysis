@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pytube/pytube](../repos/pytube-pytube.md) | 6.0 | 13210 | Python | python, youtube, youtube-downloader |
+| [pytube/pytube](../repos/pytube-pytube.md) | 6.0 | 13209 | Python | python, youtube, youtube-downloader |
 | [DualSubs/YouTube](../repos/dualsubs-youtube.md) | 6.0 | 539 | HTML | dual-subtitles, subtitles, youtube |
 
 ### [pytube/pytube](../repos/pytube-pytube.md)
