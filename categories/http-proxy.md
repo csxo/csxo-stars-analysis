@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46908 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23274 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11023 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
-| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6366 | C++ | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
+| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46904 | Go | golang, http-proxy, proxy, shadowsocks, socks |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23307 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11034 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6585 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
 
 ### [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md)
 
