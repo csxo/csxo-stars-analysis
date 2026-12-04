@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [chinese-poetry/chinese-poetry](../repos/chinese-poetry-chinese-poetry.md) | 7.0 | 54633 | JavaScript | chinese, chinese-poetry, ci, json, poetry |
+| [chinese-poetry/chinese-poetry](../repos/chinese-poetry-chinese-poetry.md) | 7.0 | 54665 | JavaScript | chinese, chinese-poetry, ci, json, poetry |
 
 ### [chinese-poetry/chinese-poetry](../repos/chinese-poetry-chinese-poetry.md)
 
