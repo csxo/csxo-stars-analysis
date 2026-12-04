@@ -4,17 +4,17 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 121897 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 66936 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46908 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43279 | Go | anticensorship, dns, network, proxy, reality |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34821 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 32549 | — | adblock, gfw, proxy, shadowrocket, v2ray |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23274 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
-| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16731 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
-| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7474 | Go | clash, geoip, geoip2, proxy, quantumultx |
-| [LOWERTOP/Shadowrocket-First](../repos/lowertop-shadowrocket-first.md) | 7.0 | 5828 | — | giffgaff, okx, proxy, shadowrocket, t-mobile |
-| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59484 | C# | c-sharp, proxy, shadowsocks |
+| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 122093 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67101 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46904 | Go | golang, http-proxy, proxy, shadowsocks, socks |
+| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43324 | Go | anticensorship, dns, network, proxy, reality |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34834 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 32618 | — | adblock, gfw, proxy, shadowrocket, v2ray |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23307 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16733 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
+| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7477 | Go | clash, geoip, geoip2, proxy, quantumultx |
+| [LOWERTOP/Shadowrocket-First](../repos/lowertop-shadowrocket-first.md) | 7.0 | 5839 | — | giffgaff, okx, proxy, shadowrocket, t-mobile |
+| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59477 | C# | c-sharp, proxy, shadowsocks |
 
 ### [2dust/v2rayN](../repos/2dust-v2rayn.md)
 
