@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 76821 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
+| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 77141 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
 
 ### [tw93/Mole](../repos/tw93-mole.md)
 
