@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 45726 | Kotlin | accessibility, android, auto, click, compose |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 45844 | Kotlin | accessibility, android, auto, click, compose |
 
 ### [gkd-kit/gkd](../repos/gkd-kit-gkd.md)
 
