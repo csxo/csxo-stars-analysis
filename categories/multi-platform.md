@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 66842 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
+| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 67370 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
 
 ### [concord-net/FlClash](../repos/concord-net-flclash.md)
 
