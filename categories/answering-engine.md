@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38383 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
+| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38406 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
 
 ### [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md)
 
