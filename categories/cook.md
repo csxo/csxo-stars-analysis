@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [YunYouJun/cook](../repos/yunyoujun-cook.md) | 6.0 | 6561 | Kotlin | cook, food, recipe |
+| [YunYouJun/cook](../repos/yunyoujun-cook.md) | 6.0 | 6563 | Kotlin | cook, food, recipe |
 
 ### [YunYouJun/cook](../repos/yunyoujun-cook.md)
 
