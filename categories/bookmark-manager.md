@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 30987 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
-| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20589 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
-| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 3974 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
+| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31032 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
+| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20611 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
+| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4007 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
 
 ### [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md)
 
