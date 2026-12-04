@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 3780
+- **Star 数**: 3781
 - **主语言**: JavaScript
 - **GitHub 主题**: `quantumult`, `quantumult-x`, `quantumultx`, `qx`, `rules`, `scripts`
 
