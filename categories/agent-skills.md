@@ -4,19 +4,19 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 486014 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
-| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 202896 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
-| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 124124 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
-| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 121839 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
-| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 102133 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
-| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 80788 | Python | agent-skills, ai-agents, antigravity, automation, claude |
-| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54070 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54039 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 23631 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
+| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 489164 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
+| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 204625 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
+| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 125474 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
+| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 122563 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
+| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 103242 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
+| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 80985 | Python | agent-skills, ai-agents, antigravity, automation, claude |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54128 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54102 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
+| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 25282 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
 | [JimLiu/baoyu-design](../repos/jimliu-baoyu-design.md) | 7.0 | 6418 | JavaScript | agent-skills, claude, claude-code, claude-design, cursor |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 3832 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
-| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 991 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
-| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28126 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 3890 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 996 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
+| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28215 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
 
 ### [morluto/rea](../repos/morluto-rea.md)
 
@@ -42,13 +42,13 @@ Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent 
 
 A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
-### [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md)
-
-The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
-
 ### [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md)
 
 AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs
+
+### [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md)
+
+The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
 
 ### [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md)
 
