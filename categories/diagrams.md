@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 136701 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
+| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 136893 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
 
 ### [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md)
 
