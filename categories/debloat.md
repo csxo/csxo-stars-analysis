@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Atlas-OS/Atlas](../repos/atlas-os-atlas.md) | 7.0 | 22372 | PowerShell | ame-wizard, atlas, atlasos, debloat, fps |
-| [Teraskull/PyDebloatX](../repos/teraskull-pydebloatx.md) | 7.0 | 1680 | Python | debloat, fluent, gui, microsoft-store, pydebloatx |
+| [Atlas-OS/Atlas](../repos/atlas-os-atlas.md) | 7.0 | 22433 | PowerShell | ame-wizard, atlas, atlasos, debloat, fps |
+| [Teraskull/PyDebloatX](../repos/teraskull-pydebloatx.md) | 7.0 | 1679 | Python | debloat, fluent, gui, microsoft-store, pydebloatx |
 
 ### [Atlas-OS/Atlas](../repos/atlas-os-atlas.md)
 
