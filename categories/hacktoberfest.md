@@ -4,20 +4,20 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 403196 | Python | books, education, hacktoberfest, list, resource |
-| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 136893 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 98101 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47425 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34834 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27052 | Python | download-music, hacktoberfest, mp3, music, playlists |
-| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 25748 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
-| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21592 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
-| [apache/answer](../repos/apache-answer.md) | 7.0 | 15720 | Go | community, forum, go, golang, hacktoberfest |
-| [librespeed/speedtest](../repos/librespeed-speedtest.md) | 7.0 | 15345 | JavaScript | hacktoberfest, html5-speedtest, internet-speed, internet-speed-checker, librespeed |
-| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13087 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
-| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12491 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
+| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 403396 | Python | books, education, hacktoberfest, list, resource |
+| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137041 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 98318 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47460 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34838 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27073 | Python | download-music, hacktoberfest, mp3, music, playlists |
+| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 25795 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
+| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21596 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
+| [apache/answer](../repos/apache-answer.md) | 7.0 | 15724 | Go | community, forum, go, golang, hacktoberfest |
+| [librespeed/speedtest](../repos/librespeed-speedtest.md) | 7.0 | 15349 | JavaScript | hacktoberfest, html5-speedtest, internet-speed, internet-speed-checker, librespeed |
+| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13085 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
+| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12502 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
 | [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 56 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60045 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60229 | C# | csharp, dotnet, hacktoberfest, jellyfin |
 
 ### [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md)
 
