@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 162444 | TypeScript | clash, clash-meta, clash-verge, linux, mac |
-| [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20203 | — | anytls, clash, mac, macos, native |
+| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 162994 | TypeScript | clash, clash-meta, clash-verge, linux, mac |
+| [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20200 | — | anytls, clash, mac, macos, native |
 | [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17588 | — | app, mac, macos |
 
 ### [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md)
