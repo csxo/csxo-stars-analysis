@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31295 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7747 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31392 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7755 | Kotlin | android, compose, f-droid, kotlin, material-design |
 
 ### [JunkFood02/Seal](../repos/junkfood02-seal.md)
 
