@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [tisfeng/Easydict](../repos/tisfeng-easydict.md) | 7.0 | 15522 | Swift | app, baidu, bing, deepl, dictionary |
-| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2057 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
+| [tisfeng/Easydict](../repos/tisfeng-easydict.md) | 7.0 | 15544 | Swift | app, baidu, bing, deepl, dictionary |
+| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2070 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
 | [CopyTranslator/CopyTranslator](../repos/copytranslator-copytranslator.md) | 6.0 | 18167 | TypeScript | copytranslator, dictionary, translate |
 
 ### [tisfeng/Easydict](../repos/tisfeng-easydict.md)
