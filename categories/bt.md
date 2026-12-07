@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59173 | TypeScript | aria2, bt, download, electron, linux |
+| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59278 | TypeScript | aria2, bt, download, electron, linux |
 
 ### [agalwood/Motrix](../repos/agalwood-motrix.md)
 
