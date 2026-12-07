@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54102 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
-| [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22793 | — | awesome-lists, chatglm, chinese, llama, llm |
+| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54147 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
+| [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22792 | — | awesome-lists, chatglm, chinese, llama, llm |
 | [guanguans/favorite-link](../repos/guanguans-favorite-link.md) | 7.0 | 3362 | PHP | awesome, awesome-links, awesome-list, awesome-lists, feed |
 
 ### [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md)
