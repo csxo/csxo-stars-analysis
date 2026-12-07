@@ -5,9 +5,9 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 188274
+- **Star 数**: 188329
 - **主语言**: Python
-- **GitHub 主题**: `agentic-ai`, `agents`, `ai`, `ai-agents`, `artificial-intelligence`, `automation`, `autonomous-agents`, `claude`, `gpt`, `llama-api`, `llm`, `mcp`, `no-code`, `openai`, `python`, `self-hosted`, `workflow-automation`
+- **GitHub 主题**: `agentic-ai`, `agentic-workflow`, `agents`, `ai`, `ai-agent-builder`, `ai-agents`, `artificial-intelligence`, `automation`, `autonomous-agents`, `claude`, `gpt`, `llm`, `mcp`, `mcp-client`, `n8n-alternative`, `no-code`, `openai`, `python`, `self-hosted`, `workflow-automation`
 
 ## 简介
 
@@ -37,5 +37,5 @@ AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our
 
 | Project | Similarity | Shared tags |
 | --- | ---: | --- |
-| [langgenius/dify](langgenius-dify.md) | 0.38 | `agentic-ai`, `ai`, `automation`, `claude`, `gpt`, `llm` |
+| [langgenius/dify](langgenius-dify.md) | 0.39 | `agentic-ai`, `agentic-workflow`, `ai`, `automation`, `claude`, `gpt` |
 
