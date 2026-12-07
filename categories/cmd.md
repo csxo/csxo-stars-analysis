@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105589 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
+| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105607 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
 | [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5954 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
 
 ### [microsoft/terminal](../repos/microsoft-terminal.md)
