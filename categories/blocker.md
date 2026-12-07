@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 69949 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [iorate/ublacklist](../repos/iorate-ublacklist.md) | 7.0 | 6694 | TypeScript | blocker, blocklist, browser-extension, chrome-extension, edge-addon |
-| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5241 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70020 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [iorate/ublacklist](../repos/iorate-ublacklist.md) | 7.0 | 6697 | TypeScript | blocker, blocklist, browser-extension, chrome-extension, edge-addon |
+| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5243 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
 
 ### [gorhill/uBlock](../repos/gorhill-ublock.md)
 
