@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43324 | Go | anticensorship, dns, network, proxy, reality |
-| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39058 | TypeScript | adblock, adguard, dns, dns-over-https, dns-over-quic |
-| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12491 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
+| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43370 | Go | anticensorship, dns, network, proxy, reality |
+| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39122 | TypeScript | adblock, adguard, dns, dns-over-https, dns-over-quic |
+| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12502 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
 | [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 596 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
 
 ### [XTLS/Xray-core](../repos/xtls-xray-core.md)
