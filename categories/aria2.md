@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59173 | TypeScript | aria2, bt, download, electron, linux |
-| [XIU2/TrackersListCollection](../repos/xiu2-trackerslistcollection.md) | 7.0 | 32496 | — | aria2, aria2-format-tracker, bittorrent, bittorrent-trackers, qbittorrent |
+| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59278 | TypeScript | aria2, bt, download, electron, linux |
+| [XIU2/TrackersListCollection](../repos/xiu2-trackerslistcollection.md) | 7.0 | 32510 | — | aria2, aria2-format-tracker, bittorrent, bittorrent-trackers, qbittorrent |
 | [mayswind/AriaNg](../repos/mayswind-ariang.md) | 7.0 | 13293 | JavaScript | aria2, ariang, download, gui, html |
 | [binux/yaaw](../repos/binux-yaaw.md) | 7.0 | 2353 | JavaScript | aria2, aria2-web-frontend, gui, javascript, web |
 | [Xmader/aria-ng-gui](../repos/xmader-aria-ng-gui.md) | 6.0 | 2024 | JavaScript | aria2, aria2-app, aria2-gui |
