@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14313 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
+| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14311 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
 | [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 3997 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
 
 ### [pandao/editor.md](../repos/pandao-editor-md.md)
