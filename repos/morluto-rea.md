@@ -1,11 +1,11 @@
 # [morluto/rea](https://github.com/morluto/rea)
 
-> Reverse engineer anything with agents, from app behavior down to native binaries.
+> Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 489164
+- **Star 数**: 492136
 - **主语言**: TypeScript
 - **GitHub 主题**: `agent-skills`, `ai`, `android`, `claude-code`, `cli`, `cpp`, `dsh-plugin`, `html`, `java`, `javascript`, `linux`, `mcp`, `nodejs`, `python`, `rea`, `react`, `rust`, `security`, `touhou`, `typescript`
 
