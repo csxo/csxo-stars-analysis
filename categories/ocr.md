@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hiroi-sora/Umi-OCR](../repos/hiroi-sora-umi-ocr.md) | 7.0 | 49217 | Python | ocr, ocr-python, paddleocr, qml, qt |
-| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19307 | JavaScript | linux, macos, ocr, pot, pot-app |
-| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3373 | TypeScript | ai, exe, macos, ocr, pc |
+| [hiroi-sora/Umi-OCR](../repos/hiroi-sora-umi-ocr.md) | 7.0 | 49291 | Python | ocr, ocr-python, paddleocr, qml, qt |
+| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19301 | JavaScript | linux, macos, ocr, pot, pot-app |
+| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3371 | TypeScript | ai, exe, macos, ocr, pc |
 
 ### [hiroi-sora/Umi-OCR](../repos/hiroi-sora-umi-ocr.md)
 
