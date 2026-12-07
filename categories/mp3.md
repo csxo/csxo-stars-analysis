@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27052 | Python | download-music, hacktoberfest, mp3, music, playlists |
-| [SathyaBhat/spotify-dl](../repos/sathyabhat-spotify-dl.md) | 7.0 | 1955 | Python | downloads-songs, mp3, playlist, spotify, spotify-dl |
+| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27073 | Python | download-music, hacktoberfest, mp3, music, playlists |
+| [SathyaBhat/spotify-dl](../repos/sathyabhat-spotify-dl.md) | 7.0 | 1956 | Python | downloads-songs, mp3, playlist, spotify, spotify-dl |
 
 ### [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md)
 
