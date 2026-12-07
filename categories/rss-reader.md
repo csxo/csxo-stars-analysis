@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39422 | TypeScript | ai, reader, rss, rss-reader, rsshub |
+| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39436 | TypeScript | ai, reader, rss, rss-reader, rsshub |
 | [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1785 | Dart | android, flutter, ios, rss, rss-reader |
-| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2457 | Go | rss, rss-aggregator, rss-reader, self-hosted |
+| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2463 | Go | rss, rss-aggregator, rss-reader, self-hosted |
 
 ### [RSSNext/Folo](../repos/rssnext-folo.md)
 
