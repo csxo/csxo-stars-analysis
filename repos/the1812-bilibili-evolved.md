@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 31297
+- **Star 数**: 31329
 - **主语言**: TypeScript
 - **GitHub 主题**: `bilibili`, `tampermonkey`, `userscript`
 
