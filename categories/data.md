@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Asabeneh/30-Days-Of-Python](../repos/asabeneh-30-days-of-python.md) | 7.0 | 80292 | Python | 30-days-of-python, data, data-science, database, flask |
+| [Asabeneh/30-Days-Of-Python](../repos/asabeneh-30-days-of-python.md) | 7.0 | 80472 | Python | 30-days-of-python, data, data-science, database, flask |
 
 ### [Asabeneh/30-Days-Of-Python](../repos/asabeneh-30-days-of-python.md)
 
