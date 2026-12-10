@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12765 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
-| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5954 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
-| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7600 | C | clipboard, clipboard-manager |
+| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12781 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
+| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5957 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
+| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7630 | C | clipboard, clipboard-manager |
 
 ### [hluk/CopyQ](../repos/hluk-copyq.md)
 
