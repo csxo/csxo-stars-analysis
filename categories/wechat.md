@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [putyy/res-downloader](../repos/putyy-res-downloader.md) | 7.0 | 21797 | Go | douyin, kuaishou, res-downloader, wechat, wechat-video |
-| [joeseesun/qiaomu-publish](../repos/joeseesun-qiaomu-publish.md) | 7.0 | 50 | TypeScript | markdown, obsidian-plugin, publishing, typescript, wechat |
+| [putyy/res-downloader](../repos/putyy-res-downloader.md) | 7.0 | 21846 | Go | douyin, kuaishou, res-downloader, wechat, wechat-video |
+| [joeseesun/qiaomu-publish](../repos/joeseesun-qiaomu-publish.md) | 7.0 | 51 | TypeScript | markdown, obsidian-plugin, publishing, typescript, wechat |
 
 ### [putyy/res-downloader](../repos/putyy-res-downloader.md)
 
