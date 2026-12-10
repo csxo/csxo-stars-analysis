@@ -4,14 +4,14 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70020 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23497 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 14778 | Go | browser, browser-extension, chrome, edge, firefox |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13477 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8526 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
-| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2789 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
-| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46191 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
-| [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 183 | JavaScript | chrome, firefox, webextension, xstyle |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70116 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23558 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 14790 | Go | browser, browser-extension, chrome, edge, firefox |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13483 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8530 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
+| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2793 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
+| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46250 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
+| [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 182 | JavaScript | chrome, firefox, webextension, xstyle |
 
 ### [gorhill/uBlock](../repos/gorhill-ublock.md)
 
