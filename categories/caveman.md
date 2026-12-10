@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 125380 | Go | ai, anthropic, caveman, claude, claude-code |
+| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 126013 | Go | ai, anthropic, caveman, claude, claude-code |
 
 ### [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md)
 
