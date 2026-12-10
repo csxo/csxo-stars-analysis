@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 109735 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
-| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64298 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
-| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6882 | Python | elevenlabs, gemini, genai, notebooklm, openai |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 6706 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
-| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5842 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
+| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 109878 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
+| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64370 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 6916 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6889 | Python | elevenlabs, gemini, genai, notebooklm, openai |
+| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5849 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
 
 ### [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md)
 
@@ -18,13 +18,13 @@ An open-source AI agent that brings the power of Gemini directly into your termi
 
 🤱🏻 Turn any website into a tiny, fast desktop app.
 
-### [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md)
-
-An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
-
 ### [dimthink/PriceAI](../repos/dimthink-priceai.md)
 
 AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
+
+### [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md)
+
+An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
 
 ### [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md)
 
