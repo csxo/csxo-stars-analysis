@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hehonghui/awesome-english-ebooks](../repos/hehonghui-awesome-english-ebooks.md) | 7.0 | 40302 | CSS | download, ebooks, economist, economist-ebooks, new-yorker |
+| [hehonghui/awesome-english-ebooks](../repos/hehonghui-awesome-english-ebooks.md) | 7.0 | 40393 | CSS | download, ebooks, economist, economist-ebooks, new-yorker |
 
 ### [hehonghui/awesome-english-ebooks](../repos/hehonghui-awesome-english-ebooks.md)
 
