@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 24186
+- **Star 数**: 24221
 - **主语言**: —
 - **GitHub 主题**: `awesome`, `gemini-2-5-flash-image`, `nano-banana`
 
