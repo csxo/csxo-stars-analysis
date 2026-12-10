@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [aria2/aria2](../repos/aria2-aria2.md) | 7.0 | 43740 | C++ | bittorrent, cpp11, download, ftp, http |
-| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11060 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
+| [aria2/aria2](../repos/aria2-aria2.md) | 7.0 | 43781 | C++ | bittorrent, cpp11, download, ftp, http |
+| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11078 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
 
 ### [aria2/aria2](../repos/aria2-aria2.md)
 
