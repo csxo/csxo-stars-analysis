@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16732 | PHP | feed, freshrss, news-aggregator, php, rss |
-| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13085 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
+| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16758 | PHP | feed, freshrss, news-aggregator, php, rss |
+| [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13091 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
 
 ### [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md)
 
