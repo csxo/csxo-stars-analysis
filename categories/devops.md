@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [trimstray/the-book-of-secret-knowledge](../repos/trimstray-the-book-of-secret-knowledge.md) | 7.0 | 264244 | — | awesome, awesome-list, bsd, cheatsheets, devops |
+| [trimstray/the-book-of-secret-knowledge](../repos/trimstray-the-book-of-secret-knowledge.md) | 7.0 | 265007 | — | awesome, awesome-list, bsd, cheatsheets, devops |
 | [Tikam02/DevOps-Guide](../repos/tikam02-devops-guide.md) | 7.0 | 9388 | HTML | ansible, cheatsheet, ci-cd, containers, devops |
-| [isno/theByteBook](../repos/isno-thebytebook.md) | 7.0 | 8532 | JavaScript | cloud-native, container, devops, distributed-systems, finops |
+| [isno/theByteBook](../repos/isno-thebytebook.md) | 7.0 | 8531 | JavaScript | cloud-native, container, devops, distributed-systems, finops |
 
 ### [trimstray/the-book-of-secret-knowledge](../repos/trimstray-the-book-of-secret-knowledge.md)
 
