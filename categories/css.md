@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md) | 7.0 | 97260 | JavaScript | css, curriculum, education, html, javascript |
-| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 22971 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
-| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6174 | CSS | beautify, css, customization, spicetify, spicetify-themes |
+| [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md) | 7.0 | 97305 | JavaScript | css, curriculum, education, html, javascript |
+| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 22992 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
+| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6177 | CSS | beautify, css, customization, spicetify, spicetify-themes |
 
 ### [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md)
 
