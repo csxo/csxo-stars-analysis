@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13588 | TypeScript | ai-bot, doocs, editor, llm, markdown |
-| [doocs/technical-books](../repos/doocs-technical-books.md) | 7.0 | 7025 | TypeScript | architecture, back-end, book-list, database, doocs |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13597 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [doocs/technical-books](../repos/doocs-technical-books.md) | 7.0 | 7026 | TypeScript | architecture, back-end, book-list, database, doocs |
 
 ### [doocs/md](../repos/doocs-md.md)
 
