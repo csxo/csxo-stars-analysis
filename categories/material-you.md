@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13369 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
-| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13138 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
+| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13385 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
+| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13160 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
 
 ### [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md)
 
