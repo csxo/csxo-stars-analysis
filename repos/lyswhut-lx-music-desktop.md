@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 56093
+- **Star 数**: 56218
 - **主语言**: TypeScript
 - **GitHub 主题**: `electron`, `javascript`, `music-player`, `vue`
 
