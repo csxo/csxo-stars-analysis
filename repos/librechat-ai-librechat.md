@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 47922
+- **Star 数**: 48069
 - **主语言**: TypeScript
 - **GitHub 主题**: `agentic-ai`, `ai`, `ai-agents`, `anthropic`, `artificial-intelligence`, `claude`, `deepseek`, `gemini`, `generative-ai`, `librechat`, `llm`, `llm-ui`, `mcp`, `mcp-client`, `multi-agent`, `ollama`, `openai`, `rag`, `self-hosted`, `skills`
 
