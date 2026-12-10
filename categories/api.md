@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4122 | TypeScript | api, daily-hot, list, rss, vercel |
-| [rupeshs/fastsdcpu](../repos/rupeshs-fastsdcpu.md) | 7.0 | 2228 | Python | aipc, api, cli, cpu, desktopgui |
+| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4128 | TypeScript | api, daily-hot, list, rss, vercel |
+| [rupeshs/fastsdcpu](../repos/rupeshs-fastsdcpu.md) | 7.0 | 2229 | Python | aipc, api, cli, cpu, desktopgui |
 
 ### [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md)
 
