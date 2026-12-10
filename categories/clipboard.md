@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12765 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7589 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
-| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5954 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
-| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3801 | — | clipboard, feedback, paste, qt, qt5 |
-| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 217 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
-| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7600 | C | clipboard, clipboard-manager |
+| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12781 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7608 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5957 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
+| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3811 | — | clipboard, feedback, paste, qt, qt5 |
+| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 220 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
+| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7630 | C | clipboard, clipboard-manager |
 
 ### [hluk/CopyQ](../repos/hluk-copyq.md)
 
