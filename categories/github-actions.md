@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [community/community](../repos/community-community.md) | 7.0 | 9006 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
-| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 749 | TypeScript | ai, github-actions, github-pages, llm, rss |
-| [Bush2021/chrome_installer](../repos/bush2021-chrome_installer.md) | 6.5 | 1760 | Go | github-actions, google-chrome, offline-installer, windows |
+| [community/community](../repos/community-community.md) | 7.0 | 9012 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
+| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 751 | TypeScript | ai, github-actions, github-pages, llm, rss |
+| [Bush2021/chrome_installer](../repos/bush2021-chrome_installer.md) | 6.5 | 1763 | Go | github-actions, google-chrome, offline-installer, windows |
 
 ### [community/community](../repos/community-community.md)
 
