@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 160260 | Python | ai-skills, antigravity, claude, claude-code, codex |
-| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 158043 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
-| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 123216 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
-| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81179 | Python | agent-skills, ai-agents, antigravity, automation, claude |
-| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6752 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 162128 | Python | ai-skills, antigravity, claude, claude-code, codex |
+| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 159463 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
+| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 123968 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
+| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81384 | Python | agent-skills, ai-agents, antigravity, automation, claude |
+| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6861 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
 
 ### [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md)
 
