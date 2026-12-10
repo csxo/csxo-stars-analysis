@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 29142 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 29585 | Go | android, bittorrent, cross-platform, debian, downloader |
 
 ### [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md)
 
