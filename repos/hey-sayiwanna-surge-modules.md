@@ -1,11 +1,11 @@
 # [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules)
 
-> 专用于Surge的IOS&IPAD去广告模块，含腾讯视频/HD、微博/微博轻享版、京东/京东外卖等，不定时更新
+> 适配四端的去广告模块，含腾讯视频/HD、微博/微博轻享版、京东/京东外卖、淘宝闪购等，感谢喜欢，不定时更新
 
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 127
+- **Star 数**: 187
 - **主语言**: JavaScript
 
 ## 简介
