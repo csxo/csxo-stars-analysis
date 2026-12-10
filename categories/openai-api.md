@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 77714 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
+| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 77773 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
 
 ### [openai/openai-cookbook](../repos/openai-openai-cookbook.md)
 
