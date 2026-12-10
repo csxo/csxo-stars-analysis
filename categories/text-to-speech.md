@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36852 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
-| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 19998 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
+| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36851 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
+| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 20027 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
 
 ### [babysor/MockingBird](../repos/babysor-mockingbird.md)
 
