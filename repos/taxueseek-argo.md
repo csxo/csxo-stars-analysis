@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 291
+- **Star 数**: 293
 - **主语言**: Python
 - **GitHub 主题**: `academic-search`, `agent-skills`, `agent-tools`, `ai-agent`, `claude-code`, `claude-code-skills`, `codex`, `cursor-mcp`, `deep-research`, `dsh-ecosystem`, `dsh-plugin`, `evidence-verification`, `mcp-server`, `metasearch`, `multilingual`, `python`, `search-engine`, `web-search`
 
