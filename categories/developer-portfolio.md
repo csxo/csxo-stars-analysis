@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [said7388/github-portfolio](../repos/said7388-github-portfolio.md) | 7.0 | 272 | JavaScript | developer-portfolio, gitfolio, github, github-pages, github-portfolio |
+| [said7388/github-portfolio](../repos/said7388-github-portfolio.md) | 7.0 | 270 | JavaScript | developer-portfolio, gitfolio, github, github-pages, github-portfolio |
 
 ### [said7388/github-portfolio](../repos/said7388-github-portfolio.md)
 
