@@ -4,32 +4,32 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119778 | — | android, angular, books, free, ios |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67287 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51204 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 45976 | Kotlin | accessibility, android, auto, click, compose |
-| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41265 | Java | 4k, android, bandcamp, download-videos, newpipe |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37006 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31392 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 29142 | Go | android, bittorrent, cross-platform, debian, downloader |
-| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21596 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
-| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19303 | Python | android, android-emulator, google-apps, kernelsu, magisk |
-| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13138 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11070 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 10948 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10768 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
-| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8470 | Dart | android, flac, flutter, golang, ios |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7755 | Kotlin | android, compose, f-droid, kotlin, material-design |
-| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7714 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
-| [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4605 | Kotlin | android, dalvik, kotlin, patches, revanced |
-| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4571 | Kotlin | album, android, androidx, audio, exoplayer |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4104 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119797 | — | android, angular, books, free, ios |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67500 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51295 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 46182 | Kotlin | accessibility, android, auto, click, compose |
+| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41318 | Java | 4k, android, bandcamp, download-videos, newpipe |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37092 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31497 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 29585 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21606 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
+| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19334 | Python | android, android-emulator, google-apps, kernelsu, magisk |
+| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13160 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11217 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11165 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10783 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
+| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8543 | Dart | android, flac, flutter, golang, ios |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7770 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7716 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4600 | Kotlin | android, dalvik, kotlin, patches, revanced |
+| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4574 | Kotlin | album, android, androidx, audio, exoplayer |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4382 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
 | [Runixe786/MD3-Windows](../repos/runixe786-md3-windows.md) | 7.0 | 2359 | Pascal | android, customisation, design, google, material-ui |
-| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1922 | Kotlin | android, image, image-watermark, tools, watermark |
+| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1924 | Kotlin | android, image, image-watermark, tools, watermark |
 | [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1785 | Dart | android, flutter, ios, rss, rss-reader |
-| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1646 | Dart | android, android-app, dart, flutter, flutter-app |
+| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1650 | Dart | android, android-app, dart, flutter, flutter-app |
 | [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1622 | — | ad, adblock, android, hosts |
-| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36879 | Kotlin | android, shadowsocks |
+| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36886 | Kotlin | android, shadowsocks |
 
 ### [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md)
 
@@ -75,13 +75,13 @@ Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using pre
 
 An alternative frontend for YouTube, for Android.
 
-### [makecindy/cindy](../repos/makecindy-cindy.md)
-
-Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
-
 ### [wangzan101/Mika](../repos/wangzan101-mika.md)
 
 An on-device AI agent for Android that operates apps and the web to get things done for you.
+
+### [makecindy/cindy](../repos/makecindy-cindy.md)
+
+Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
 ### [niedev/RTranslator](../repos/niedev-rtranslator.md)
 
