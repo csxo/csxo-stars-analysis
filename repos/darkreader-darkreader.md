@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 22662
+- **Star 数**: 22674
 - **主语言**: TypeScript
 - **GitHub 主题**: `accessibility`, `chrome-extension`, `dark-mode`, `dark-theme`, `darkmode`, `eye-care`, `firefox-addon`, `night-mode`, `nightmode`
 
