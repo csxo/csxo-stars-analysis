@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [rooktwo/rectg](../repos/rooktwo-rectg.md) | 5.0 | 9617 | Python | telegram |
+| [rooktwo/rectg](../repos/rooktwo-rectg.md) | 5.0 | 9629 | Python | telegram |
 
 ### [rooktwo/rectg](../repos/rooktwo-rectg.md)
 
