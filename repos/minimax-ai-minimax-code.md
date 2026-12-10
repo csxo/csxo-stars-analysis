@@ -1,11 +1,11 @@
 # [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
 
-> An open-source coding agent for your terminal, powered by MiniMax.
+> MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 2411
+- **Star 数**: 2917
 - **主语言**: TypeScript
 - **GitHub 主题**: `coding-agents`, `harness`, `minimax`
 
