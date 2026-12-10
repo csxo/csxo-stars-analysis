@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 122323 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67287 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 50507 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
+| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 122558 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67500 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 50635 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
 
 ### [2dust/v2rayN](../repos/2dust-v2rayn.md)
 
