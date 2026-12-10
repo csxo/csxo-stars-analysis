@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 147136
+- **Star 数**: 147551
 - **主语言**: Python
 - **GitHub 主题**: `agents`, `llms`, `python`, `rag`
 
