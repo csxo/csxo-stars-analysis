@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [MiniMax-AI/minimax-code](../repos/minimax-ai-minimax-code.md) | 6.0 | 2411 | TypeScript | coding-agents, harness, minimax |
+| [MiniMax-AI/minimax-code](../repos/minimax-ai-minimax-code.md) | 6.0 | 2917 | TypeScript | coding-agents, harness, minimax |
 
 ### [MiniMax-AI/minimax-code](../repos/minimax-ai-minimax-code.md)
 
