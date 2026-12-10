@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137041 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
-| [revezone/revezone](../repos/revezone-revezone.md) | 7.0 | 2656 | TypeScript | brain-storms, canvas, capture-organize-distill-express, excalidraw, knowledge-management |
+| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137208 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
+| [revezone/revezone](../repos/revezone-revezone.md) | 7.0 | 2658 | TypeScript | brain-storms, canvas, capture-organize-distill-express, excalidraw, knowledge-management |
 
 ### [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md)
 
