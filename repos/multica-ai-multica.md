@@ -1,11 +1,11 @@
 # [multica-ai/multica](https://github.com/multica-ai/multica)
 
-> Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+> The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 59415
+- **Star 数**: 60019
 - **主语言**: Go
 
 ## 简介
