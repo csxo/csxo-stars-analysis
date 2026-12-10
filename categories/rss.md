@@ -4,21 +4,21 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39436 | TypeScript | ai, reader, rss, rss-reader, rsshub |
-| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16732 | PHP | feed, freshrss, news-aggregator, php, rss |
-| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10602 | Swift | feed-reader, ios, json-feed, macos, rss |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9825 | TypeScript | electron, linux, macos, react, rss |
+| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39481 | TypeScript | ai, reader, rss, rss-reader, rsshub |
+| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16758 | PHP | feed, freshrss, news-aggregator, php, rss |
+| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10604 | Swift | feed-reader, ios, json-feed, macos, rss |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9836 | TypeScript | electron, linux, macos, react, rss |
 | [cooderl/wewe-rss](../repos/cooderl-wewe-rss.md) | 7.0 | 9616 | TypeScript | mysql, nestjs, rss, rsshub, sqlite |
-| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7442 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
-| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4122 | TypeScript | api, daily-hot, list, rss, vercel |
-| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2695 | Go | ai, atom, feed-reader, feeds, rss |
+| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7450 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
+| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4128 | TypeScript | api, daily-hot, list, rss, vercel |
+| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2701 | Go | ai, atom, feed-reader, feeds, rss |
 | [lcomplete/huntly](../repos/lcomplete-huntly.md) | 7.0 | 2349 | TypeScript | extension-chrome, github, pocket, react, rss |
 | [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1785 | Dart | android, flutter, ios, rss, rss-reader |
 | [howie6879/weekly](../repos/howie6879-weekly.md) | 7.0 | 1044 | Python | awesome, backend, front-end, github, rss |
-| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 749 | TypeScript | ai, github-actions, github-pages, llm, rss |
-| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2463 | Go | rss, rss-aggregator, rss-reader, self-hosted |
+| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 751 | TypeScript | ai, github-actions, github-pages, llm, rss |
+| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2467 | TypeScript | rss, rss-aggregator, rss-reader, self-hosted |
 | [alaskasquirrel/Email-newsletter-RSS](../repos/alaskasquirrel-email-newsletter-rss.md) | 6.5 | 1645 | — | chinese, email, newsletter, rss |
-| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24699 | JavaScript | blog, china, rss |
+| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24770 | JavaScript | blog, china, rss |
 
 ### [RSSNext/Folo](../repos/rssnext-folo.md)
 
