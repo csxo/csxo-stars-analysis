@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 121033 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
-| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 67942 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
-| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8470 | Dart | android, flac, flutter, golang, ios |
+| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 121236 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
+| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 68597 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
+| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8543 | Dart | android, flac, flutter, golang, ios |
 | [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1785 | Dart | android, flutter, ios, rss, rss-reader |
-| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1646 | Dart | android, android-app, dart, flutter, flutter-app |
-| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 102659 | Dart | dart, file-sharing, flutter, flutter-apps |
+| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1650 | Dart | android, android-app, dart, flutter, flutter-app |
+| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 103216 | Dart | dart, file-sharing, flutter, flutter-apps |
 
 ### [immich-app/immich](../repos/immich-app-immich.md)
 
