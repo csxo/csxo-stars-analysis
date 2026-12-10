@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10610 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
+| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10637 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
 
 ### [jeffvli/feishin](../repos/jeffvli-feishin.md)
 
