@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6752 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
+| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6861 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
 
 ### [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md)
 
