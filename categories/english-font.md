@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4118 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
+| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4121 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
 
 ### [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md)
 
