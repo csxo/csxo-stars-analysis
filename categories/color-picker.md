@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 141879 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
-| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 41821 | C# | avalonia, capture, color-picker, csharp, dropbox |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7589 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142054 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
+| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 42055 | C# | avalonia, capture, color-picker, csharp, dropbox |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7608 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
 
 ### [microsoft/PowerToys](../repos/microsoft-powertoys.md)
 
