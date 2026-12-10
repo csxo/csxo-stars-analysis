@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13691 | JavaScript | extension, translate, translation, translator, userscript |
-| [CopyTranslator/CopyTranslator](../repos/copytranslator-copytranslator.md) | 6.0 | 18167 | TypeScript | copytranslator, dictionary, translate |
+| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13723 | JavaScript | extension, translate, translation, translator, userscript |
+| [CopyTranslator/CopyTranslator](../repos/copytranslator-copytranslator.md) | 6.0 | 18169 | TypeScript | copytranslator, dictionary, translate |
 
 ### [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md)
 
