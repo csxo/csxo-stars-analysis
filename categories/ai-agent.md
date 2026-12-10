@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81394 | Python | agent, agent-development, ai-agent, claude, claude-code |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54206 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48274 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
-| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 40680 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 22712 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11070 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 10948 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4104 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
-| [kellyvv/PhoneClaw](../repos/kellyvv-phoneclaw.md) | 7.0 | 1306 | Swift | agent-framework, ai-agent, gemma, ios, litert |
-| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 291 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
+| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81551 | Python | agent, agent-development, ai-agent, claude, claude-code |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54321 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48301 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
+| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 40917 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 22790 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11217 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11165 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4382 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [kellyvv/PhoneClaw](../repos/kellyvv-phoneclaw.md) | 7.0 | 1304 | Swift | agent-framework, ai-agent, gemma, ios, litert |
+| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 293 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
 
 ### [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md)
 
@@ -35,13 +35,13 @@ Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站
 
-### [makecindy/cindy](../repos/makecindy-cindy.md)
-
-Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
-
 ### [wangzan101/Mika](../repos/wangzan101-mika.md)
 
 An on-device AI agent for Android that operates apps and the web to get things done for you.
+
+### [makecindy/cindy](../repos/makecindy-cindy.md)
+
+Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
 ### [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md)
 
