@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80658 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
-| [qbittorrent/qBittorrent](../repos/qbittorrent-qbittorrent.md) | 7.0 | 42284 | C++ | bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent |
-| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21596 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
-| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18142 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
-| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3175 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
+| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 80753 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
+| [qbittorrent/qBittorrent](../repos/qbittorrent-qbittorrent.md) | 7.0 | 42355 | C++ | bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent |
+| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21606 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
+| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18173 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
+| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3177 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
 
 ### [obsproject/obs-studio](../repos/obsproject-obs-studio.md)
 
