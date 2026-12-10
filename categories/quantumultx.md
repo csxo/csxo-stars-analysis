@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11060 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
+| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11078 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
 | [NobyDa/Script](../repos/nobyda-script.md) | 7.0 | 8432 | JavaScript | jsbox, loon, nobyda, quantumultx, shadowrocket |
-| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7479 | Go | clash, geoip, geoip2, proxy, quantumultx |
-| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3781 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
-| [limbopro/Profiles4limbo](../repos/limbopro-profiles4limbo.md) | 7.0 | 3578 | JavaScript | adblock, blackmatrix7, clash, quantumultx, tiktok |
-| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2067 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
+| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7482 | Go | clash, geoip, geoip2, proxy, quantumultx |
+| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3782 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
+| [limbopro/Profiles4limbo](../repos/limbopro-profiles4limbo.md) | 7.0 | 3581 | JavaScript | adblock, blackmatrix7, clash, quantumultx, tiktok |
+| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2066 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
 
 ### [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md)
 
