@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [NSRingo/iRingo](../repos/nsringo-iringo.md) | 7.0 | 10666 | — | apple-maps, apple-news, apple-weather-app, geolocation, ios |
-| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 429 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
+| [NSRingo/iRingo](../repos/nsringo-iringo.md) | 7.0 | 10671 | — | apple-maps, apple-news, apple-weather-app, geolocation, ios |
+| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 432 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
 
 ### [NSRingo/iRingo](../repos/nsringo-iringo.md)
 
