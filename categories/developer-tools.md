@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md) | 7.0 | 48643 | — | ai, algorithms-and-data-structures, backend, developer-tools, development |
-| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36634 | TypeScript | agent, ai, cli, developer-tools, open-source |
+| [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md) | 7.0 | 48666 | — | ai, algorithms-and-data-structures, backend, developer-tools, development |
+| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36651 | TypeScript | agent, ai, cli, developer-tools, open-source |
 
 ### [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md)
 
