@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Mintimate/oh-my-rime](../repos/mintimate-oh-my-rime.md) | 7.0 | 5055 | Lua | fcitx5, ibus, rime, squirrel, weasel |
-| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 56 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
+| [Mintimate/oh-my-rime](../repos/mintimate-oh-my-rime.md) | 7.0 | 5060 | Lua | fcitx5, ibus, rime, squirrel, weasel |
+| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 57 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
 
 ### [Mintimate/oh-my-rime](../repos/mintimate-oh-my-rime.md)
 
