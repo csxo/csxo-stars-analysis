@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64168 | TypeScript | ai, bark, data-analysis, docker, hot-news |
-| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42890 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
-| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 787 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
+| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64288 | TypeScript | ai, bark, data-analysis, docker, hot-news |
+| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42910 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
+| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 791 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
 
 ### [sansan0/TrendRadar](../repos/sansan0-trendradar.md)
 
