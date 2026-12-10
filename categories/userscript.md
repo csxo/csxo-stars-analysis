@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14881 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
-| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13691 | JavaScript | extension, translate, translation, translator, userscript |
-| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10265 | JavaScript | github, release, steam, tampermonkey, userscript |
-| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6043 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
-| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 4988 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
-| [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3806 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14877 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13723 | JavaScript | extension, translate, translation, translator, userscript |
+| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10270 | JavaScript | github, release, steam, tampermonkey, userscript |
+| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6064 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
+| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 4991 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
+| [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3805 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
 | [machsix/Super-preloader](../repos/machsix-super-preloader.md) | 6.5 | 647 | JavaScript | greasemonkey, tampermonkey, userscript, violentmonkey |
-| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31329 | TypeScript | bilibili, tampermonkey, userscript |
-| [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4288 | JavaScript | csdn, tampermonkey, userscript |
+| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31353 | TypeScript | bilibili, tampermonkey, userscript |
+| [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4291 | JavaScript | csdn, tampermonkey, userscript |
 
 ### [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md)
 
