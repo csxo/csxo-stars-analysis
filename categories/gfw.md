@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 32688 | — | adblock, gfw, proxy, shadowrocket, v2ray |
-| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25779 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
-| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16734 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
-| [v2rayA/v2rayA](../repos/v2raya-v2raya.md) | 7.0 | 15945 | Go | gfw, gui, hy2, juicity, linux |
-| [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md) | 7.0 | 11193 | JavaScript | clash, clashx, gfw, gfwlist, hackl0us |
-| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6782 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 32818 | — | adblock, gfw, proxy, shadowrocket, v2ray |
+| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25786 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
+| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16737 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
+| [v2rayA/v2rayA](../repos/v2raya-v2raya.md) | 7.0 | 15956 | Go | gfw, gui, hy2, juicity, linux |
+| [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md) | 7.0 | 11194 | JavaScript | clash, clashx, gfw, gfwlist, hackl0us |
+| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6795 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
 
 ### [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md)
 
