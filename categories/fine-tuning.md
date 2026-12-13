@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76488 | Python | agent, ai, deepseek, fine-tuning, gemma |
+| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76546 | Python | agent, ai, deepseek, fine-tuning, gemma |
 
 ### [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md)
 
