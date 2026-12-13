@@ -2,15 +2,15 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 690  
-- **已分析**: 690  
-- **分类数**: 1266
+- **Star 总数**: 692  
+- **已分析**: 692  
+- **分类数**: 1269
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 468 |
+| [Other](categories/other.md) | 470 |
 | [(none)](categories/none.md) | 170 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 64 |
@@ -53,6 +53,7 @@
 | [csharp](categories/csharp.md) | 9 |
 | [deepseek](categories/deepseek.md) | 9 |
 | [userscript](categories/userscript.md) | 9 |
+| [bilibili](categories/bilibili.md) | 8 |
 | [editor](categories/editor.md) | 8 |
 | [firefox](categories/firefox.md) | 8 |
 | [golang](categories/golang.md) | 8 |
@@ -73,7 +74,6 @@
 | [adguard](categories/adguard.md) | 6 |
 | [anticensorship](categories/anticensorship.md) | 6 |
 | [audio](categories/audio.md) | 6 |
-| [bilibili](categories/bilibili.md) | 6 |
 | [browser](categories/browser.md) | 6 |
 | [china](categories/china.md) | 6 |
 | [clipboard](categories/clipboard.md) | 6 |
@@ -208,6 +208,8 @@
 | [azure](categories/azure.md) | 2 |
 | [backend](categories/backend.md) | 2 |
 | [bash](categories/bash.md) | 2 |
+| [bewlybewly](categories/bewlybewly.md) | 2 |
+| [bili](categories/bili.md) | 2 |
 | [bloatware](categories/bloatware.md) | 2 |
 | [blur](categories/blur.md) | 2 |
 | [book](categories/book.md) | 2 |
@@ -496,6 +498,7 @@
 | [bert](categories/bert.md) | 1 |
 | [besthackingtool](categories/besthackingtool.md) | 1 |
 | [bettbox](categories/bettbox.md) | 1 |
+| [bewly](categories/bewly.md) | 1 |
 | [binary-analysis](categories/binary-analysis.md) | 1 |
 | [bing](categories/bing.md) | 1 |
 | [bios](categories/bios.md) | 1 |
@@ -1299,12 +1302,12 @@
 | TypeScript | 125 |
 | JavaScript | 109 |
 | Python | 102 |
-| Go | 30 |
+| Go | 31 |
 | C# | 29 |
 | C++ | 29 |
 | HTML | 23 |
+| Rust | 19 |
 | Kotlin | 18 |
-| Rust | 18 |
 | C | 15 |
 | Swift | 15 |
 | Dart | 11 |
@@ -1313,4 +1316,4 @@
 | Java | 6 |
 
 ---
-_生成时间: 2026-12-10T19:07:52Z_
+_生成时间: 2026-12-13T18:43:42Z_
