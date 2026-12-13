@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 68597 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
-| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 34962 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23361 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 69156 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
+| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35037 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23377 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
 
 ### [concord-net/FlClash](../repos/concord-net-flclash.md)
 
