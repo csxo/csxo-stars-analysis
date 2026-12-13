@@ -1,11 +1,11 @@
 # [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
 
-> A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
+> OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 16008
+- **Star 数**: 16668
 - **主语言**: TypeScript
 - **GitHub 主题**: `ai-agents`, `bun`, `codex`, `electron`, `local-first`, `macos`, `solidjs`, `typescript`
 
