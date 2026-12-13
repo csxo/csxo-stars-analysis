@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65011 | TypeScript | docker, foss, go, markdown, memo |
+| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65072 | Go | docker, foss, go, markdown, memo |
 
 ### [usememos/memos](../repos/usememos-memos.md)
 
