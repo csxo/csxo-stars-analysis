@@ -5,9 +5,9 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 13723
+- **Star 数**: 13757
 - **主语言**: JavaScript
-- **GitHub 主题**: `extension`, `translate`, `translation`, `translator`, `userscript`, `userscripts`
+- **GitHub 主题**: `extension`, `kiss-translator`, `translate`, `translation`, `translator`, `userscript`, `userscripts`
 
 ## 简介
 
