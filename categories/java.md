@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186695 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 98574 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37092 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17840 | Python | csharp, java, javascript, javascript-applications, mcp |
-| [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2083 | — | algorithms, elasticsearch, java, jvm, kafka |
+| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186692 | JavaScript | algorithm, computer-science, cpp, interview, java |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 98756 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37181 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17859 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2084 | — | algorithms, elasticsearch, java, jvm, kafka |
 
 ### [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md)
 
