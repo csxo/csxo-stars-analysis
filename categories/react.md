@@ -4,17 +4,17 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 29541 | TypeScript | free, music-player, musicfree, plugin, react |
-| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21814 | TypeScript | clash, cross-platform, react, rust, tauri |
-| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11728 | TypeScript | ai, deepseek, doubao, motion, react |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9836 | TypeScript | electron, linux, macos, react, rss |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9421 | TypeScript | electron, free, music, music-player, react |
-| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7045 | TypeScript | blog, nextjs, notion, portfolio, react |
-| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3393 | TypeScript | epub, epub-reader, nextjs, pwa, react |
+| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 29732 | TypeScript | free, music-player, musicfree, plugin, react |
+| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21807 | TypeScript | clash, cross-platform, react, rust, tauri |
+| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11737 | TypeScript | ai, deepseek, doubao, motion, react |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9838 | TypeScript | electron, linux, macos, react, rss |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9462 | TypeScript | electron, free, music, music-player, react |
+| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7043 | TypeScript | blog, nextjs, notion, portfolio, react |
+| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3394 | TypeScript | epub, epub-reader, nextjs, pwa, react |
 | [lcomplete/huntly](../repos/lcomplete-huntly.md) | 7.0 | 2349 | TypeScript | extension-chrome, github, pocket, react, rss |
-| [feichao93/battle-city](../repos/feichao93-battle-city.md) | 7.0 | 1886 | TypeScript | battle-city, game, react, redux, redux-saga |
+| [feichao93/battle-city](../repos/feichao93-battle-city.md) | 7.0 | 1887 | TypeScript | battle-city, game, react, redux, redux-saga |
 | [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1495 | JavaScript | antd, music, music-player, react, react-router |
-| [chvin/react-tetris](../repos/chvin-react-tetris.md) | 6.5 | 8734 | JavaScript | immutable, react, redux, tetris |
+| [chvin/react-tetris](../repos/chvin-react-tetris.md) | 6.5 | 8735 | JavaScript | immutable, react, redux, tetris |
 
 ### [maotoumao/MusicFree](../repos/maotoumao-musicfree.md)
 
