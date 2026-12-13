@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 188425
+- **Star 数**: 188495
 - **主语言**: Python
 - **GitHub 主题**: `agentic-ai`, `agentic-workflow`, `agents`, `ai`, `ai-agent-builder`, `ai-agents`, `artificial-intelligence`, `automation`, `autonomous-agents`, `claude`, `gpt`, `llm`, `mcp`, `mcp-client`, `n8n-alternative`, `no-code`, `openai`, `python`, `self-hosted`, `workflow-automation`
 
