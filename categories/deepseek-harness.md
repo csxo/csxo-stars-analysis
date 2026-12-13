@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 160355 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 10238 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 160926 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 10399 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
 
 ### [farion1231/cc-switch](../repos/farion1231-cc-switch.md)
 
