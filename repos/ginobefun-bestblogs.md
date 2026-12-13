@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 4108
+- **Star 数**: 4110
 - **主语言**: TypeScript
 - **GitHub 主题**: `ai`, `business`, `product`, `programming`
 
