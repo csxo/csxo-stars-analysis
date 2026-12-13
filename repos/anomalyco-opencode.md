@@ -5,8 +5,8 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 232281
-- **主语言**: TypeScript
+- **Star 数**: 232809
+- **主语言**: Rust
 
 ## 简介
 
@@ -32,9 +32,9 @@ The open source coding agent.
 
 | Project | Similarity | Shared tags |
 | --- | ---: | --- |
-| [zhaoolee/ChineseBQB](zhaoolee-chinesebqb.md) | 1.00 | `(none)`, `typescript` |
-| [hectorqin/reader](hectorqin-reader.md) | 1.00 | `(none)`, `typescript` |
-| [btpf/Alexandria](btpf-alexandria.md) | 1.00 | `(none)`, `typescript` |
-| [zu1k/book-searcher](zu1k-book-searcher.md) | 1.00 | `(none)`, `typescript` |
-| [FluentRead/FluentRead](fluentread-fluentread.md) | 1.00 | `(none)`, `typescript` |
+| [funstory-ai/BabelDOC](funstory-ai-babeldoc.md) | 1.00 | `(none)`, `rust` |
+| [openai/codex](openai-codex.md) | 1.00 | `(none)`, `rust` |
+| [hardbeat920/monocode](hardbeat920-monocode.md) | 1.00 | `(none)`, `rust` |
+| [herdrdev/herdr-app](herdrdev-herdr-app.md) | 1.00 | `(none)`, `rust` |
+| [dracula/dracula-theme](dracula-dracula-theme.md) | 0.50 | `(none)` |
 
