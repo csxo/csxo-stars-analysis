@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 160744 | Svelte | ai, llm, llm-ui, llm-webui, llms |
-| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42910 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
-| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 147551 | Python | agents, llms, python, rag |
+| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 160972 | Svelte | ai, llm, llm-ui, llm-webui, llms |
+| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42904 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
+| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 147970 | Python | agents, llms, python, rag |
 
 ### [open-webui/open-webui](../repos/open-webui-open-webui.md)
 
