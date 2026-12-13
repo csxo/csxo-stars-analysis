@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81384 | Python | agent-skills, ai-agents, antigravity, automation, claude |
-| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26735 | TypeScript | apify, automation, crawler, crawling, headless |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11217 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8275 | Python | automation, chrome, crawl, csdn, hotmail |
+| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81577 | Python | agent-skills, ai-agents, antigravity, automation, claude |
+| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26757 | TypeScript | apify, automation, crawler, crawling, headless |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11351 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8271 | Python | automation, chrome, crawl, csdn, hotmail |
 
 ### [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md)
 
