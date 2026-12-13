@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 34962 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
+| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35037 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
 
 ### [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md)
 
