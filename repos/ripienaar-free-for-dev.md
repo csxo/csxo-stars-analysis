@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.5/10
-- **Star 数**: 145265
+- **Star 数**: 145467
 - **主语言**: HTML
 - **GitHub 主题**: `awesome-list`, `free-for-developers`
 
