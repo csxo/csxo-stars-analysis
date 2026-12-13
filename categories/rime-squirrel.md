@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20617 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
-| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 57 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
+| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20667 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
+| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 58 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
 
 ### [iDvel/rime-ice](../repos/idvel-rime-ice.md)
 
