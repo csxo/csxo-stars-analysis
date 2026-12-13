@@ -4,26 +4,26 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 179781 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
-| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125177 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
-| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80678 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
-| [binary-husky/gpt_academic](../repos/binary-husky-gpt_academic.md) | 7.0 | 71772 | Python | academic, chatglm-6b, chatgpt, gpt-4, large-language-models |
-| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71448 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
-| [xtekky/gpt4free](../repos/xtekky-gpt4free.md) | 7.0 | 67178 | Python | chatbot, chatbots, chatgpt, chatgpt-4, chatgpt-api |
+| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 179963 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
+| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125335 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
+| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80764 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
+| [binary-husky/gpt_academic](../repos/binary-husky-gpt_academic.md) | 7.0 | 71777 | Python | academic, chatglm-6b, chatgpt, gpt-4, large-language-models |
+| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71507 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
+| [xtekky/gpt4free](../repos/xtekky-gpt4free.md) | 7.0 | 67197 | Python | chatbot, chatbots, chatgpt, chatgpt-4, chatgpt-api |
+| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64425 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
 | [PlexPt/awesome-chatgpt-prompts-zh](../repos/plexpt-awesome-chatgpt-prompts-zh.md) | 7.0 | 64385 | — | chat-gpt, chatgpt, chatgpt3, chatgpt4, gpt |
-| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64370 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54712 | Rust | ai, app, application, chatgpt, desktop-app |
-| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42708 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
-| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40068 | Python | agent, chat, chatgpt, chattts, chinese |
-| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25113 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 22790 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
-| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16899 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14877 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
-| [ripperhe/Bob](../repos/ripperhe-bob.md) | 7.0 | 9770 | — | bobapp, chatgpt, deepseek, doubao, ernie |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54724 | Rust | ai, app, application, chatgpt, desktop-app |
+| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42738 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
+| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40065 | Python | agent, chat, chatgpt, chattts, chinese |
+| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25115 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 22880 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16902 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14879 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [ripperhe/Bob](../repos/ripperhe-bob.md) | 7.0 | 9768 | — | bobapp, chatgpt, deepseek, doubao, ernie |
 | [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9078 | TypeScript | ai, application, browser, chatgpt, claude |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 6916 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
-| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 77773 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
-| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17257 | — | ai, chat, chatgpt, openai |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 7118 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 77877 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
+| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17258 | — | ai, chat, chatgpt, openai |
 
 ### [f/prompts.chat](../repos/f-prompts-chat.md)
 
@@ -49,13 +49,13 @@ OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of gr
 
 The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
 
-### [PlexPt/awesome-chatgpt-prompts-zh](../repos/plexpt-awesome-chatgpt-prompts-zh.md)
-
-ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。
-
 ### [tw93/Pake](../repos/tw93-pake.md)
 
 🤱🏻 Turn any website into a tiny, fast desktop app.
+
+### [PlexPt/awesome-chatgpt-prompts-zh](../repos/plexpt-awesome-chatgpt-prompts-zh.md)
+
+ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。
 
 ### [lencx/ChatGPT](../repos/lencx-chatgpt.md)
 
