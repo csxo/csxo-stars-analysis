@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3393 | TypeScript | epub, epub-reader, nextjs, pwa, react |
-| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19707 | JavaScript | pwa, snapdrop, webrtc |
+| [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3394 | TypeScript | epub, epub-reader, nextjs, pwa, react |
+| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19705 | JavaScript | pwa, snapdrop, webrtc |
 
 ### [pacexy/flow](../repos/pacexy-flow.md)
 
