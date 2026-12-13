@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17840 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17859 | Python | csharp, java, javascript, javascript-applications, mcp |
 
 ### [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md)
 
