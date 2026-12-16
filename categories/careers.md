@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md) | 7.0 | 460222 | TypeScript | careers, certification, community, curriculum, d3 |
-| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4001 | Go | ats, career, careers, golang, hiring |
+| [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md) | 7.0 | 460321 | TypeScript | careers, certification, community, curriculum, d3 |
+| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4021 | Go | ats, career, careers, golang, hiring |
 
 ### [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md)
 
