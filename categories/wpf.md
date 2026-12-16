@@ -5,7 +5,7 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [the1812/Malware-Patch](../repos/the1812-malware-patch.md) | 7.0 | 5659 | C# | csharp, malware-protection, uac-authorization, windows, wpf |
-| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5108 | C# | csharp, tai, wpf |
+| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5114 | C# | csharp, tai, wpf |
 
 ### [the1812/Malware-Patch](../repos/the1812-malware-patch.md)
 
