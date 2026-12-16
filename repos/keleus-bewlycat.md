@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 4860
+- **Star 数**: 4864
 - **主语言**: TypeScript
 - **GitHub 主题**: `bewlybewly`, `bili`, `bilibili`
 
