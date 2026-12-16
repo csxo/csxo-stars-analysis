@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 78046 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
-| [adityatelange/hugo-PaperMod](../repos/adityatelange-hugo-papermod.md) | 7.0 | 14089 | HTML | blog, blog-theme, clean, fast, feature-rich |
+| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 78273 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
+| [adityatelange/hugo-PaperMod](../repos/adityatelange-hugo-papermod.md) | 7.0 | 14093 | HTML | blog, blog-theme, clean, fast, feature-rich |
 
 ### [tw93/Mole](../repos/tw93-mole.md)
 
