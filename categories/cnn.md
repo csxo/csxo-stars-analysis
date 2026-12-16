@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 71794 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 21844 | Python | cnn, demo, docker, face-recognition, fastapi |
-| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16902 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 71913 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 21851 | Python | cnn, demo, docker, face-recognition, fastapi |
+| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16907 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
 
 ### [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md)
 
