@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125335 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
-| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48166 | TypeScript | ai, anthropic, artifacts, aws, azure |
+| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125512 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
+| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48276 | TypeScript | ai, anthropic, artifacts, aws, azure |
 
 ### [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md)
 
