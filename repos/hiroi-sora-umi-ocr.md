@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 49417
+- **Star 数**: 49501
 - **主语言**: Python
 - **GitHub 主题**: `ocr`, `ocr-python`, `paddleocr`, `qml`, `qt`, `screenshot`, `umi-ocr`
 
