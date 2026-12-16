@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7717 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7722 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
 | [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2084 | — | algorithms, elasticsearch, java, jvm, kafka |
 
 ### [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md)
