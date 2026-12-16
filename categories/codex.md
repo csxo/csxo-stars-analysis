@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 163266 | Python | ai-skills, antigravity, claude, claude-code, codex |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 160926 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 128927 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
-| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 124524 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54396 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 48379 | Go | claude-code, codex, deepseek, gemini-cli, llm |
-| [nightly-labs/openbot](../repos/nightly-labs-openbot.md) | 7.0 | 16668 | TypeScript | ai-agents, bun, codex, electron, local-first |
-| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1987 | TypeScript | agent-skill, claude-code, codex, macos, skills |
-| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 1006 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 164411 | Python | ai-skills, antigravity, claude, claude-code, codex |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 161825 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 129877 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
+| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 125221 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54472 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 49454 | Go | claude-code, codex, deepseek, gemini-cli, llm |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 17365 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1993 | TypeScript | agent-skill, claude-code, codex, macos, skills |
+| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 1011 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
 
 ### [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md)
 
@@ -38,7 +38,7 @@ AI productivity studio with smart chat, autonomous agents, and 300+ assistants. 
 
 Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
 
-### [nightly-labs/openbot](../repos/nightly-labs-openbot.md)
+### [openbot-hub/openbot](../repos/openbot-hub-openbot.md)
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
