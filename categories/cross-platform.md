@@ -4,20 +4,20 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88977 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39795 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32409 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 29843 | Go | android, bittorrent, cross-platform, debian, downloader |
-| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21807 | TypeScript | clash, cross-platform, react, rust, tauri |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15263 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12797 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
-| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 11846 | Rust | audio, cross-platform, desktop-app, egui, gui |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7618 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
-| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7344 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
-| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3178 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
+| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88974 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39839 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32411 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30033 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21802 | TypeScript | clash, cross-platform, react, rust, tauri |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15304 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12822 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
+| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12072 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7634 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7343 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
+| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3179 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
 | [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 610 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
-| [vim/vim](../repos/vim-vim.md) | 6.5 | 41367 | Vim Script | c, cross-platform, text-editor, vim |
-| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 34882 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
+| [vim/vim](../repos/vim-vim.md) | 6.5 | 41397 | Vim Script | c, cross-platform, text-editor, vim |
+| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 34911 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
 
 ### [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md)
 
