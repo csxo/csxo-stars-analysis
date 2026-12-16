@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 26966 | Rust | dpi, gpui, hid, hidpp, local-first |
-| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 96746 | Rust | gpui, rust-lang, text-editor, zed |
+| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 27122 | Rust | dpi, gpui, hid, hidpp, local-first |
+| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97024 | Rust | gpui, rust-lang, text-editor, zed |
 
 ### [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md)
 
