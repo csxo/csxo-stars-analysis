@@ -1,12 +1,13 @@
 # [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff)
 
-> The free coding agent
+> Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
 
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 14679
+- **Star 数**: 14751
 - **主语言**: TypeScript
+- **GitHub 主题**: `ai-agent`, `ai-coding-agent`, `app-builder`, `autonomous-agents`, `cli`, `code-generation`, `coding-agent`, `deepseek`, `desktop-app`, `developer-tools`, `free`, `full-stack`, `mcp`, `open-source`, `pair-programming`, `personal-ai-assistant`, `terminal`, `unlimited`, `vibe-coding`, `web-development`
 
 ## 简介
 
@@ -27,14 +28,4 @@ The free coding agent
 ## 标签
 
 `(none)`
-
-## 同类项目
-
-| Project | Similarity | Shared tags |
-| --- | ---: | --- |
-| [zhaoolee/ChineseBQB](zhaoolee-chinesebqb.md) | 1.00 | `(none)`, `typescript` |
-| [hectorqin/reader](hectorqin-reader.md) | 1.00 | `(none)`, `typescript` |
-| [btpf/Alexandria](btpf-alexandria.md) | 1.00 | `(none)`, `typescript` |
-| [zu1k/book-searcher](zu1k-book-searcher.md) | 1.00 | `(none)`, `typescript` |
-| [FluentRead/FluentRead](fluentread-fluentread.md) | 1.00 | `(none)`, `typescript` |
 
