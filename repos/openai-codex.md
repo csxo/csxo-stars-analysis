@@ -1,11 +1,11 @@
 # [openai/codex](https://github.com/openai/codex)
 
-> Lightweight coding agent that runs in your terminal
+> Coding agent that runs in your terminal
 
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 138240
+- **Star 数**: 138771
 - **主语言**: Rust
 
 ## 简介
