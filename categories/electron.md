@@ -4,17 +4,17 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 195558 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
-| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59598 | TypeScript | aria2, bt, download, electron, linux |
-| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54292 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
-| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27552 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
-| [nightly-labs/openbot](../repos/nightly-labs-openbot.md) | 7.0 | 16668 | TypeScript | ai-agents, bun, codex, electron, local-first |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9838 | TypeScript | electron, linux, macos, react, rss |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9462 | TypeScript | electron, free, music, music-player, react |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7618 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
-| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4040 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
-| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56330 | TypeScript | electron, javascript, music-player, vue |
-| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27557 | TypeScript | clash, clash-meta, electron, mihomo |
+| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194409 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
+| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59718 | TypeScript | aria2, bt, download, electron, linux |
+| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54412 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
+| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27568 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 17365 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9836 | TypeScript | electron, linux, macos, react, rss |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9495 | TypeScript | electron, free, music, music-player, react |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7634 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4061 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
+| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56443 | TypeScript | electron, javascript, music-player, vue |
+| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27602 | TypeScript | clash, clash-meta, electron, mihomo |
 | [ShirasawaSama/CefDetectorX](../repos/shirasawasama-cefdetectorx.md) | 6.5 | 2599 | JavaScript | cef, cefsharp, electron, miniblink |
 
 ### [microsoft/vscode](../repos/microsoft-vscode.md)
@@ -33,7 +33,7 @@ A full-featured download manager.
 
 Switch hosts quickly!
 
-### [nightly-labs/openbot](../repos/nightly-labs-openbot.md)
+### [openbot-hub/openbot](../repos/openbot-hub-openbot.md)
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
