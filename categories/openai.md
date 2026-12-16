@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25115 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14879 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
-| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6896 | Python | elevenlabs, gemini, genai, notebooklm, openai |
-| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 77877 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
-| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17258 | — | ai, chat, chatgpt, openai |
-| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32356 | Python | openai, python |
+| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25132 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14878 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6899 | Python | elevenlabs, gemini, genai, notebooklm, openai |
+| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 78372 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
+| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17260 | — | ai, chat, chatgpt, openai |
+| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32386 | Python | openai, python |
 
 ### [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md)
 
