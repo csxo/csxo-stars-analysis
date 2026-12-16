@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 23024 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
+| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 23046 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
 | [Orz-3/mini](../repos/orz-3-mini.md) | 5.5 | 2213 | — | icon, mini |
 
 ### [tabler/tabler-icons](../repos/tabler-tabler-icons.md)
