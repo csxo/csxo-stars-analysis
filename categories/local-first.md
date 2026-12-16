@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 26966 | Rust | dpi, gpui, hid, hidpp, local-first |
-| [nightly-labs/openbot](../repos/nightly-labs-openbot.md) | 7.0 | 16668 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 27122 | Rust | dpi, gpui, hid, hidpp, local-first |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 17365 | TypeScript | ai-agents, bun, codex, electron, local-first |
 | [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2065 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
 
 ### [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md)
 
 ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.
 
-### [nightly-labs/openbot](../repos/nightly-labs-openbot.md)
+### [openbot-hub/openbot](../repos/openbot-hub-openbot.md)
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
