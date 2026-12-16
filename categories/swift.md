@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47524 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32865 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
-| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5000 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
-| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2303 | Swift | audiobook, ios, open-source, player, swift |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47559 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32864 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
+| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5011 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
+| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2306 | Swift | audiobook, ios, open-source, player, swift |
 
 ### [iina/iina](../repos/iina-iina.md)
 
