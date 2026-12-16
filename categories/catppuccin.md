@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 58 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
+| [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 59 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
 
 ### [catppuccin/squirrel](../repos/catppuccin-squirrel.md)
 
