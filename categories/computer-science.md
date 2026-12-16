@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nilbuild/developer-roadmap](../repos/nilbuild-developer-roadmap.md) | 7.0 | 373790 | TypeScript | angular-roadmap, backend-roadmap, blockchain-roadmap, computer-science, dba-roadmap |
-| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 365720 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
-| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186692 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [papers-we-love/papers-we-love](../repos/papers-we-love-papers-we-love.md) | 7.0 | 112354 | Shell | awesome, computer-science, meetup, papers, programming |
-| [PKUanonym/REKCARC-TSC-UHT](../repos/pkuanonym-rekcarc-tsc-uht.md) | 7.0 | 38176 | HTML | computer-science, course, course-assignment, course-project, tsinghua-university |
-| [prakhar1989/awesome-courses](../repos/prakhar1989-awesome-courses.md) | 6.5 | 73617 | — | awesome, awesome-list, computer-science, courses |
-| [ForrestKnight/open-source-cs](../repos/forrestknight-open-source-cs.md) | 5.0 | 23823 | — | computer-science |
+| [nilbuild/developer-roadmap](../repos/nilbuild-developer-roadmap.md) | 7.0 | 373923 | TypeScript | angular-roadmap, backend-roadmap, blockchain-roadmap, computer-science, dba-roadmap |
+| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 365790 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
+| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186702 | JavaScript | algorithm, computer-science, cpp, interview, java |
+| [papers-we-love/papers-we-love](../repos/papers-we-love-papers-we-love.md) | 7.0 | 112443 | Shell | awesome, computer-science, meetup, papers, programming |
+| [PKUanonym/REKCARC-TSC-UHT](../repos/pkuanonym-rekcarc-tsc-uht.md) | 7.0 | 38179 | HTML | computer-science, course, course-assignment, course-project, tsinghua-university |
+| [prakhar1989/awesome-courses](../repos/prakhar1989-awesome-courses.md) | 6.5 | 73686 | — | awesome, awesome-list, computer-science, courses |
+| [ForrestKnight/open-source-cs](../repos/forrestknight-open-source-cs.md) | 5.0 | 23848 | — | computer-science |
 
 ### [nilbuild/developer-roadmap](../repos/nilbuild-developer-roadmap.md)
 
