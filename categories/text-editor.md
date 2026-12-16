@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [editablejs/editable](../repos/editablejs-editable.md) | 7.0 | 1797 | TypeScript | editable, react-editor, rich-editor, slate-editor, text-editor |
-| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 96746 | Rust | gpui, rust-lang, text-editor, zed |
-| [vim/vim](../repos/vim-vim.md) | 6.5 | 41367 | Vim Script | c, cross-platform, text-editor, vim |
+| [editablejs/editable](../repos/editablejs-editable.md) | 7.0 | 1796 | TypeScript | editable, react-editor, rich-editor, slate-editor, text-editor |
+| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97024 | Rust | gpui, rust-lang, text-editor, zed |
+| [vim/vim](../repos/vim-vim.md) | 6.5 | 41397 | Vim Script | c, cross-platform, text-editor, vim |
 
 ### [editablejs/editable](../repos/editablejs-editable.md)
 
