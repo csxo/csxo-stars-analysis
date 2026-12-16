@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 126533 | Go | ai, anthropic, caveman, claude, claude-code |
-| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71507 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
-| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48166 | TypeScript | ai, anthropic, artifacts, aws, azure |
-| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 41087 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
-| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16632 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
+| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 127026 | Go | ai, anthropic, caveman, claude, claude-code |
+| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71536 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
+| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48276 | TypeScript | ai, anthropic, artifacts, aws, azure |
+| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 41252 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
+| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16631 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
 
 ### [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md)
 
