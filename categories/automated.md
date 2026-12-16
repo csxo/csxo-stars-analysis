@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 65443 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
+| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 65682 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
 
 ### [Raphire/Win11Debloat](../repos/raphire-win11debloat.md)
 
