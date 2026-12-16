@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1561 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
-| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12053 | C++ | directwrite, font, font-rendering, mactype |
+| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1562 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
+| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12059 | C++ | directwrite, font, font-rendering, mactype |
 
 ### [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md)
 
