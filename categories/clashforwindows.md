@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9826 | Python | clash, clashforwindows, clashmeta, ech, hiddify |
+| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9838 | Python | clash, clashforwindows, clashmeta, ech, hiddify |
 
 ### [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md)
 
