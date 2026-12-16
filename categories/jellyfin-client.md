@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6166 | C++ | jellyfin, jellyfin-client |
+| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6177 | C++ | jellyfin, jellyfin-client |
 
 ### [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md)
 
