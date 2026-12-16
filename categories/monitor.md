@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [winsiderss/systeminformer](../repos/winsiderss-systeminformer.md) | 7.0 | 16732 | C | administrator, benchmarking, debugger, monitor, monitor-performance |
+| [winsiderss/systeminformer](../repos/winsiderss-systeminformer.md) | 7.0 | 16766 | C | administrator, benchmarking, debugger, monitor, monitor-performance |
 
 ### [winsiderss/systeminformer](../repos/winsiderss-systeminformer.md)
 
