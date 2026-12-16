@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142192 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
+| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142410 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
 
 ### [microsoft/PowerToys](../repos/microsoft-powertoys.md)
 
