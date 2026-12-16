@@ -5,7 +5,7 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md) | 7.0 | 11184 | JavaScript | clash, clashx, gfw, gfwlist, hackl0us |
-| [ACL4SSR/ACL4SSR](../repos/acl4ssr-acl4ssr.md) | 6.5 | 7066 | Python | acl, acl4ssr, clash, gfwlist |
+| [ACL4SSR/ACL4SSR](../repos/acl4ssr-acl4ssr.md) | 6.5 | 7077 | Python | acl, acl4ssr, clash, gfwlist |
 
 ### [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md)
 
