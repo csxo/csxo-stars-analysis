@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 60473
+- **Star 数**: 60579
 - **主语言**: C#
 - **GitHub 主题**: `csharp`, `dotnet`, `hacktoberfest`, `jellyfin`
 
