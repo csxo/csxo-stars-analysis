@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 498247 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
+| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 501431 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
 
 ### [morluto/rea](../repos/morluto-rea.md)
 
