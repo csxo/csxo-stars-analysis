@@ -4,24 +4,24 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 498247 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
-| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 211659 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
-| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 160529 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
-| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 128927 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
-| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 109945 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
-| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 109504 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
-| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81577 | Python | agent-skills, ai-agents, antigravity, automation, claude |
-| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80764 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
-| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71507 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
-| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 55352 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
-| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48330 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
-| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38507 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
-| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 29287 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
-| [nightly-labs/openbot](../repos/nightly-labs-openbot.md) | 7.0 | 16668 | TypeScript | ai-agents, bun, codex, electron, local-first |
-| [dagucloud/dagu](../repos/dagucloud-dagu.md) | 7.0 | 4819 | Go | agentic-workflows, ai-agents, ai-workflows, airflow-alternative, cron |
-| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3706 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
-| [leepokai/Codync](../repos/leepokai-codync.md) | 7.0 | 2694 | Rust | acp, agent-client-protocol, ai-agents, ai-assistant, claude |
-| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 294414 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
+| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 501431 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
+| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 214434 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
+| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 161637 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
+| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 129877 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
+| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 111315 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
+| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110031 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
+| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81742 | Python | agent-skills, ai-agents, antigravity, automation, claude |
+| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80848 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
+| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71536 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
+| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 55634 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
+| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48368 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
+| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38553 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
+| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 30239 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 17365 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [dagucloud/dagu](../repos/dagucloud-dagu.md) | 7.0 | 4839 | Go | agentic-workflows, ai-agents, ai-workflows, airflow-alternative, cron |
+| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3741 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
+| [leepokai/Codync](../repos/leepokai-codync.md) | 7.0 | 2712 | Rust | acp, agent-client-protocol, ai-agents, ai-assistant, claude |
+| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 295940 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
 
 ### [morluto/rea](../repos/morluto-rea.md)
 
@@ -39,13 +39,13 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 
 Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-### [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md)
-
-An open-source AI agent that brings the power of Gemini directly into your terminal.
-
 ### [tt-a1i/archify](../repos/tt-a1i-archify.md)
 
 Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
+
+### [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md)
+
+An open-source AI agent that brings the power of Gemini directly into your terminal.
 
 ### [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md)
 
@@ -75,7 +75,7 @@ Vane is an AI-powered answering engine.
 
 A toolbox of film styles made in code for Claude Code: 59 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：59 种现成风格，也能做出你自己的
 
-### [nightly-labs/openbot](../repos/nightly-labs-openbot.md)
+### [openbot-hub/openbot](../repos/openbot-hub-openbot.md)
 
 A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
 
