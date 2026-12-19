@@ -5,8 +5,8 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 9838
-- **主语言**: Python
+- **Star 数**: 9852
+- **主语言**: Shell
 - **GitHub 主题**: `clash`, `clashforwindows`, `clashmeta`, `ech`, `hiddify`, `hysteria`, `hysteria2`, `reality`, `shadowsocks`, `shadowtls`, `sing-box`, `ssh`, `telegram-proxy`, `trojan`, `tuic`, `v2ray`, `vless`, `vmess`, `x-ui`, `xray`
 
 ## 简介
