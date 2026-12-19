@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29764 | — | adblock, adguard, anticensorship, chinalist, clash |
+| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29801 | — | adblock, adguard, anticensorship, chinalist, clash |
 
 ### [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md)
 
