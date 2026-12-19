@@ -4,17 +4,17 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 122960 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67855 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 50861 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
-| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46901 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34866 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32864 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
-| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18000 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
-| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16732 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11053 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
-| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59452 | C# | c-sharp, proxy, shadowsocks |
-| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36889 | Kotlin | android, shadowsocks |
+| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 123182 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68036 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 50974 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
+| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46892 | Go | golang, http-proxy, proxy, shadowsocks, socks |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34864 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32859 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
+| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18005 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
+| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16733 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11058 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59448 | C# | c-sharp, proxy, shadowsocks |
+| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36897 | Kotlin | android, shadowsocks |
 
 ### [2dust/v2rayN](../repos/2dust-v2rayn.md)
 
