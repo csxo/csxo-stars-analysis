@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163155 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
+| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163324 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
 
 ### [langgenius/dify](../repos/langgenius-dify.md)
 
