@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2868 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
-| [unkmonster/tmd](../repos/unkmonster-tmd.md) | 6.5 | 409 | Go | cli, downloader, twitter, x |
+| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2872 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
+| [unkmonster/tmd](../repos/unkmonster-tmd.md) | 6.5 | 410 | Go | cli, downloader, twitter, x |
 
 ### [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md)
 
