@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188536 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
-| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 180142 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
-| [hacksider/Deep-Live-Cam](../repos/hacksider-deep-live-cam.md) | 7.0 | 99582 | Python | ai, ai-deep-fake, ai-face, ai-webcam, artificial-intelligence |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 71913 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38553 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 22975 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
-| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1549 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
+| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188610 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
+| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 180349 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
+| [hacksider/Deep-Live-Cam](../repos/hacksider-deep-live-cam.md) | 7.0 | 99656 | Python | ai, ai-deep-fake, ai-face, ai-webcam, artificial-intelligence |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72024 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38580 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23056 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1551 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
 
 ### [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md)
 
