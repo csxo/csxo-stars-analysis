@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137533 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
-| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 47998 | Svelte | collaboration, downloader, instagram, javascript, music |
-| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20706 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
+| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137668 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
+| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48053 | Svelte | collaboration, downloader, instagram, javascript, music |
+| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20720 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
 
 ### [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md)
 
