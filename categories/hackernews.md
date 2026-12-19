@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 771 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
-| [ViggoZ/hackernews-cn](../repos/viggoz-hackernews-cn.md) | 5.0 | 355 | TypeScript | hackernews |
+| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 772 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
+| [ViggoZ/hackernews-cn](../repos/viggoz-hackernews-cn.md) | 5.0 | 354 | TypeScript | hackernews |
 
 ### [weiran/Hackers](../repos/weiran-hackers.md)
 
