@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48276 | TypeScript | ai, anthropic, artifacts, aws, azure |
+| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48374 | TypeScript | ai, anthropic, artifacts, aws, azure |
 
 ### [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md)
 
