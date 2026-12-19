@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 47998 | Svelte | collaboration, downloader, instagram, javascript, music |
-| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27177 | Python | download-music, hacktoberfest, mp3, music, playlists |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9495 | TypeScript | electron, free, music, music-player, react |
-| [DIYgod/APlayer](../repos/diygod-aplayer.md) | 7.0 | 7697 | JavaScript | aplayer, html, html5, music, player |
-| [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1496 | JavaScript | antd, music, music-player, react, react-router |
+| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48053 | Svelte | collaboration, downloader, instagram, javascript, music |
+| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27206 | Python | download-music, hacktoberfest, mp3, music, playlists |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9521 | TypeScript | electron, free, music, music-player, react |
+| [DIYgod/APlayer](../repos/diygod-aplayer.md) | 7.0 | 7695 | JavaScript | aplayer, html, html5, music, player |
+| [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1495 | JavaScript | antd, music, music-player, react, react-router |
 
 ### [imputnet/cobalt](../repos/imputnet-cobalt.md)
 
