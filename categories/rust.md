@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21802 | TypeScript | clash, cross-platform, react, rust, tauri |
-| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19459 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11053 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21795 | TypeScript | clash, cross-platform, react, rust, tauri |
+| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19456 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11058 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
 
 ### [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md)
 
