@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 53861 | — | app, apple, apple-tv, apple-vision-pro, awesome |
-| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7469 | — | all-platforms, apple, apple-music, foobar2000, itunes |
-| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 771 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
-| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 443 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
+| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 53941 | — | app, apple, apple-tv, apple-vision-pro, awesome |
+| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7477 | — | all-platforms, apple, apple-music, foobar2000, itunes |
+| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 772 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
+| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 453 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
 
 ### [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md)
 
