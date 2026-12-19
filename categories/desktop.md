@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142410 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
-| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88974 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
-| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64502 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32411 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 19915 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
-| [Flow-Launcher/Flow.Launcher](../repos/flow-launcher-flow-launcher.md) | 7.0 | 16323 | C# | alfred, application-launcher, desktop, finder, flow-launcher |
-| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14907 | C++ | desktop, editor, linux, macos, notepad |
+| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142540 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
+| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88973 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
+| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64587 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32413 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 19952 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
+| [Flow-Launcher/Flow.Launcher](../repos/flow-launcher-flow-launcher.md) | 7.0 | 16362 | C# | alfred, application-launcher, desktop, finder, flow-launcher |
+| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14916 | C++ | desktop, editor, linux, macos, notepad |
 
 ### [microsoft/PowerToys](../repos/microsoft-powertoys.md)
 
