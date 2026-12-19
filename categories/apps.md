@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20488 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
-| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5968 | Python | all-in-one, apps, atom-feed, atomfeed, community |
+| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20507 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
+| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5970 | Python | all-in-one, apps, atom-feed, atomfeed, community |
 
 ### [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md)
 
