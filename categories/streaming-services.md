@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1427 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
+| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1430 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
 
 ### [DualSubs/Universal](../repos/dualsubs-universal.md)
 
