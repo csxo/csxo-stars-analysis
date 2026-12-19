@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47559 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28094 | C# | editor, gif, recorder, sketchboard, video |
-| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22723 | Vue | freetube, privacy, subscriptions, video, videos |
-| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1427 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47590 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28099 | C# | editor, gif, recorder, sketchboard, video |
+| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22748 | Vue | freetube, privacy, subscriptions, video, videos |
+| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1430 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
 
 ### [iina/iina](../repos/iina-iina.md)
 
