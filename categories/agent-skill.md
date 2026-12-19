@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [LearnPrompt/awesome-seedance](../repos/learnprompt-awesome-seedance.md) | 7.0 | 2863 | JavaScript | agent-skill, ai-video, ai-video-generation, awesome, awesome-list |
-| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1993 | TypeScript | agent-skill, claude-code, codex, macos, skills |
-| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 31633 | JavaScript | agent-skill, open-source, svg, vizualization |
+| [LearnPrompt/awesome-seedance](../repos/learnprompt-awesome-seedance.md) | 7.0 | 2876 | JavaScript | agent-skill, ai-video, ai-video-generation, awesome, awesome-list |
+| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1997 | TypeScript | agent-skill, claude-code, codex, macos, skills |
+| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 31847 | JavaScript | agent-skill, open-source, svg, vizualization |
 
 ### [LearnPrompt/awesome-seedance](../repos/learnprompt-awesome-seedance.md)
 
