@@ -2,15 +2,15 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 692  
-- **已分析**: 692  
-- **分类数**: 1269
+- **Star 总数**: 693  
+- **已分析**: 693  
+- **分类数**: 1272
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 470 |
+| [Other](categories/other.md) | 471 |
 | [(none)](categories/none.md) | 170 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 64 |
@@ -77,6 +77,7 @@
 | [browser](categories/browser.md) | 6 |
 | [china](categories/china.md) | 6 |
 | [clipboard](categories/clipboard.md) | 6 |
+| [cpp](categories/cpp.md) | 6 |
 | [downloader](categories/downloader.md) | 6 |
 | [flutter](categories/flutter.md) | 6 |
 | [gfw](categories/gfw.md) | 6 |
@@ -91,7 +92,6 @@
 | [c-plus-plus](categories/c-plus-plus.md) | 5 |
 | [chatbot](categories/chatbot.md) | 5 |
 | [clash-meta](categories/clash-meta.md) | 5 |
-| [cpp](categories/cpp.md) | 5 |
 | [docker](categories/docker.md) | 5 |
 | [dotnet](categories/dotnet.md) | 5 |
 | [download](categories/download.md) | 5 |
@@ -268,6 +268,7 @@
 | [f-droid](categories/f-droid.md) | 2 |
 | [feedback](categories/feedback.md) | 2 |
 | [feeds](categories/feeds.md) | 2 |
+| [file-manager](categories/file-manager.md) | 2 |
 | [file-sharing](categories/file-sharing.md) | 2 |
 | [firewall](categories/firewall.md) | 2 |
 | [flowchart](categories/flowchart.md) | 2 |
@@ -789,8 +790,8 @@
 | [fediverse](categories/fediverse.md) | 1 |
 | [fft](categories/fft.md) | 1 |
 | [figma](categories/figma.md) | 1 |
+| [file-compression](categories/file-compression.md) | 1 |
 | [file-explorer](categories/file-explorer.md) | 1 |
-| [file-manager](categories/file-manager.md) | 1 |
 | [filter](categories/filter.md) | 1 |
 | [finder](categories/finder.md) | 1 |
 | [fine-tuning](categories/fine-tuning.md) | 1 |
@@ -1270,6 +1271,8 @@
 | [webrtc](categories/webrtc.md) | 1 |
 | [wechat-video](categories/wechat-video.md) | 1 |
 | [white-noise](categories/white-noise.md) | 1 |
+| [windows-10](categories/windows-10.md) | 1 |
+| [windows-11](categories/windows-11.md) | 1 |
 | [winget](categories/winget.md) | 1 |
 | [x](categories/x.md) | 1 |
 | [xiaoshuo](categories/xiaoshuo.md) | 1 |
@@ -1299,21 +1302,21 @@
 
 | Tech | Count |
 | --- | ---: |
-| TypeScript | 124 |
+| TypeScript | 123 |
 | JavaScript | 109 |
 | Python | 102 |
 | Go | 32 |
+| C++ | 30 |
 | C# | 29 |
-| C++ | 29 |
 | HTML | 23 |
-| Rust | 19 |
+| Rust | 20 |
 | Kotlin | 18 |
 | C | 15 |
 | Swift | 15 |
 | Dart | 11 |
 | Jupyter Notebook | 9 |
-| Lua | 8 |
-| Java | 6 |
+| Lua | 7 |
+| Shell | 7 |
 
 ---
-_生成时间: 2026-12-16T15:00:08Z_
+_生成时间: 2026-12-19T09:48:00Z_
