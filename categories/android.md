@@ -4,32 +4,32 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119840 | — | android, angular, books, free, ios |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 67855 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51388 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 46470 | Kotlin | accessibility, android, auto, click, compose |
-| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41458 | Java | 4k, android, bandcamp, download-videos, newpipe |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37269 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31684 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30033 | Go | android, bittorrent, cross-platform, debian, downloader |
-| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21632 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
-| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19378 | Python | android, android-emulator, google-apps, kernelsu, magisk |
-| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13187 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11502 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11263 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
-| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10804 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
-| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8652 | Dart | android, flac, flutter, golang, ios |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7794 | Kotlin | android, compose, f-droid, kotlin, material-design |
-| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7722 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119852 | — | android, angular, books, free, ios |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68036 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51424 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 46585 | Kotlin | accessibility, android, auto, click, compose |
+| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41494 | Java | 4k, android, bandcamp, download-videos, newpipe |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37339 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31756 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30159 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21645 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
+| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19397 | Python | android, android-emulator, google-apps, kernelsu, magisk |
+| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13205 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11742 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11322 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10819 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
+| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8702 | Dart | android, flac, flutter, golang, ios |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7798 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7723 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4671 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4601 | Kotlin | album, android, androidx, audio, exoplayer |
 | [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4597 | Kotlin | android, dalvik, kotlin, patches, revanced |
-| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4594 | Kotlin | album, android, androidx, audio, exoplayer |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4589 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
 | [Runixe786/MD3-Windows](../repos/runixe786-md3-windows.md) | 7.0 | 2359 | Pascal | android, customisation, design, google, material-ui |
 | [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1924 | Kotlin | android, image, image-watermark, tools, watermark |
-| [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1786 | Dart | android, flutter, ios, rss, rss-reader |
-| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1653 | Dart | android, android-app, dart, flutter, flutter-app |
-| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1633 | — | ad, adblock, android, hosts |
-| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36889 | Kotlin | android, shadowsocks |
+| [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1787 | Dart | android, flutter, ios, rss, rss-reader |
+| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1654 | Dart | android, android-app, dart, flutter, flutter-app |
+| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1634 | — | ad, adblock, android, hosts |
+| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36897 | Kotlin | android, shadowsocks |
 
 ### [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md)
 
@@ -99,17 +99,17 @@ An Android RSS reader presented in Material You style.
 
 NewsBlur is a personal news reader that brings people together to talk about the world. A new sound of an old instrument.
 
-### [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md)
+### [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md)
 
-👋🧩Template repository for ReVanced Patches
+nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.
 
 ### [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md)
 
 A simple, rational music player for android
 
-### [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md)
+### [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md)
 
-nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.
+👋🧩Template repository for ReVanced Patches
 
 ### [Runixe786/MD3-Windows](../repos/runixe786-md3-windows.md)
 
