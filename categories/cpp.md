@@ -1,14 +1,15 @@
 # cpp
 
-> 项目数: **5**
+> 项目数: **6**
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 291651 | Python | beginner-project, cpp, golang, javascript, project |
-| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186702 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34503 | C++ | cpp, cpp23, emulation, emulator, imgui |
-| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28276 | — | algorithms, c, cpp, cs-books, database |
-| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20644 | C++ | assembly-language, c, cpp, emulation, emulator |
+| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 291831 | Python | beginner-project, cpp, golang, javascript, project |
+| [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186713 | JavaScript | algorithm, computer-science, cpp, interview, java |
+| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34519 | C++ | cpp, cpp23, emulation, emulator, imgui |
+| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28275 | — | algorithms, c, cpp, cs-books, database |
+| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20660 | C++ | assembly-language, c, cpp, emulation, emulator |
+| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 16935 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
 
 ### [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md)
 
@@ -29,4 +30,8 @@ PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 ### [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md)
 
 PlayStation 3 emulator and debugger
+
+### [M2Team/NanaZip](../repos/m2team-nanazip.md)
+
+The 7-Zip derivative intended for the modern Windows experience
 
