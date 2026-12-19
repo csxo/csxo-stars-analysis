@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54746 | Rust | ai, app, application, chatgpt, desktop-app |
-| [GyulyVGC/sniffnet](../repos/gyulyvgc-sniffnet.md) | 7.0 | 43908 | Rust | app, application, cybersecurity, gui, iced |
-| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9081 | TypeScript | ai, application, browser, chatgpt, claude |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54784 | Rust | ai, app, application, chatgpt, desktop-app |
+| [GyulyVGC/sniffnet](../repos/gyulyvgc-sniffnet.md) | 7.0 | 44020 | Rust | app, application, cybersecurity, gui, iced |
+| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9086 | TypeScript | ai, application, browser, chatgpt, claude |
 
 ### [lencx/ChatGPT](../repos/lencx-chatgpt.md)
 
