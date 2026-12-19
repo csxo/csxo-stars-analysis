@@ -4,70 +4,70 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md) | 7.0 | 460321 | TypeScript | careers, certification, community, curriculum, d3 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 164411 | Python | ai-skills, antigravity, claude, claude-code, codex |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 161825 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119840 | — | android, angular, books, free, ios |
-| [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md) | 7.0 | 97341 | JavaScript | css, curriculum, education, html, javascript |
-| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 78273 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
-| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65129 | Go | docker, foss, go, markdown, memo |
-| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 53861 | — | app, apple, apple-tv, apple-vision-pro, awesome |
-| [GyulyVGC/sniffnet](../repos/gyulyvgc-sniffnet.md) | 7.0 | 43908 | Rust | app, application, cybersecurity, gui, iced |
-| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39345 | TypeScript | adblock, adguard, dns, dns-over-https, dns-over-quic |
-| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35122 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
-| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34503 | C++ | cpp, cpp23, emulation, emulator, imgui |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32411 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31281 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
-| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 29887 | TypeScript | free, music-player, musicfree, plugin, react |
-| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 27122 | Rust | dpi, gpui, hid, hidpp, local-first |
-| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 23046 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
-| [pavlobu/deskreen](../repos/pavlobu-deskreen.md) | 7.0 | 21935 | TypeScript | blueprintjs, darkwire-io, deskreen, easy-to-use, electon-app |
-| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21802 | TypeScript | clash, cross-platform, react, rust, tauri |
-| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20728 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
-| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20706 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
-| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19459 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
-| [apache/answer](../repos/apache-answer.md) | 7.0 | 15733 | Go | community, forum, go, golang, hacktoberfest |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13491 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13395 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
+| [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md) | 7.0 | 460367 | TypeScript | careers, certification, community, curriculum, d3 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder-ui-ux-pro-max-skill.md) | 7.0 | 165480 | Python | ai-skills, antigravity, claude, claude-code, codex |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 162478 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119852 | — | android, angular, books, free, ios |
+| [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md) | 7.0 | 97342 | JavaScript | css, curriculum, education, html, javascript |
+| [tw93/Mole](../repos/tw93-mole.md) | 7.0 | 78450 | Shell | analyzer, appcleaner, clean, cleaner, cleanmymac |
+| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65184 | Go | docker, foss, go, markdown, memo |
+| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 53941 | — | app, apple, apple-tv, apple-vision-pro, awesome |
+| [GyulyVGC/sniffnet](../repos/gyulyvgc-sniffnet.md) | 7.0 | 44020 | Rust | app, application, cybersecurity, gui, iced |
+| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39387 | TypeScript | adblock, adguard, dns, dns-over-https, dns-over-quic |
+| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35199 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
+| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34519 | C++ | cpp, cpp23, emulation, emulator, imgui |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32413 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31315 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
+| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 30008 | TypeScript | free, music-player, musicfree, plugin, react |
+| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 27242 | Rust | dpi, gpui, hid, hidpp, local-first |
+| [tabler/tabler-icons](../repos/tabler-tabler-icons.md) | 7.0 | 23066 | JavaScript | bootstrap-icons, components, css, icon, icon-pack |
+| [pavlobu/deskreen](../repos/pavlobu-deskreen.md) | 7.0 | 21947 | TypeScript | blueprintjs, darkwire-io, deskreen, easy-to-use, electon-app |
+| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21795 | TypeScript | clash, cross-platform, react, rust, tauri |
+| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20778 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
+| [linkwarden/linkwarden](../repos/linkwarden-linkwarden.md) | 7.0 | 20720 | TypeScript | bookmark, bookmark-manager, collaboration, nextjs, react-native |
+| [Rigellute/spotify-tui](../repos/rigellute-spotify-tui.md) | 7.0 | 19456 | Rust | cli, rust, spotify, spotify-api, spotify-tui |
+| [apache/answer](../repos/apache-answer.md) | 7.0 | 15726 | Go | community, forum, go, golang, hacktoberfest |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13492 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [libnyanpasu/clash-nyanpasu](../repos/libnyanpasu-clash-nyanpasu.md) | 7.0 | 13396 | Rust | clash, clash-meta, clash-nyanpasu, clash-rs, material-you |
 | [mayswind/AriaNg](../repos/mayswind-ariang.md) | 7.0 | 13301 | JavaScript | aria2, ariang, download, gui, html |
-| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12072 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12269 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11765 | TypeScript | ai, deepseek, doubao, motion, react |
 | [hua1995116/awesome-ai-painting](../repos/hua1995116-awesome-ai-painting.md) | 7.0 | 11759 | — | ai-painting, dd5, disco-diffusion, stable-diffusion, stable-diffusion-diffusers |
-| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11751 | TypeScript | ai, deepseek, doubao, motion, react |
-| [Vanessa219/vditor](../repos/vanessa219-vditor.md) | 7.0 | 11487 | TypeScript | commonmark, editor, gfm, lute, markdown |
-| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9838 | Python | clash, clashforwindows, clashmeta, ech, hiddify |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9836 | TypeScript | electron, linux, macos, react, rss |
-| [xanderfrangos/twinkle-tray](../repos/xanderfrangos-twinkle-tray.md) | 7.0 | 9609 | JavaScript | backlight, backlight-brightness, brightness, brightness-control, brightness-level |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9495 | TypeScript | electron, free, music, music-player, react |
-| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9142 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
-| [GUI-for-Cores/GUI.for.SingBox](../repos/gui-for-cores-gui-for-singbox.md) | 7.0 | 8248 | Vue | gui, rolldown-vite, sing-box, typescript, vue3 |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7794 | Kotlin | android, compose, f-droid, kotlin, material-design |
-| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7469 | — | all-platforms, apple, apple-music, foobar2000, itunes |
-| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7343 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
-| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7041 | TypeScript | blog, nextjs, notion, portfolio, react |
-| [Jakubantalik/transitions.dev](../repos/jakubantalik-transitions-dev.md) | 7.0 | 6901 | HTML | design, motion, motionskill, product, skill |
-| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6184 | CSS | beautify, css, customization, spicetify, spicetify-themes |
-| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 3997 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
+| [Vanessa219/vditor](../repos/vanessa219-vditor.md) | 7.0 | 11488 | TypeScript | commonmark, editor, gfm, lute, markdown |
+| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9852 | Shell | clash, clashforwindows, clashmeta, ech, hiddify |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9838 | TypeScript | electron, linux, macos, react, rss |
+| [xanderfrangos/twinkle-tray](../repos/xanderfrangos-twinkle-tray.md) | 7.0 | 9623 | JavaScript | backlight, backlight-brightness, brightness, brightness-control, brightness-level |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9521 | TypeScript | electron, free, music, music-player, react |
+| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9157 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
+| [GUI-for-Cores/GUI.for.SingBox](../repos/gui-for-cores-gui-for-singbox.md) | 7.0 | 8247 | Vue | gui, rolldown-vite, sing-box, typescript, vue3 |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7798 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7477 | — | all-platforms, apple, apple-music, foobar2000, itunes |
+| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7339 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
+| [transitive-bullshit/nextjs-notion-starter-kit](../repos/transitive-bullshit-nextjs-notion-starter-kit.md) | 7.0 | 7042 | TypeScript | blog, nextjs, notion, portfolio, react |
+| [Jakubantalik/transitions.dev](../repos/jakubantalik-transitions-dev.md) | 7.0 | 6957 | HTML | design, motion, motionskill, product, skill |
+| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6185 | CSS | beautify, css, customization, spicetify, spicetify-themes |
+| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 4000 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
 | [pacexy/flow](../repos/pacexy-flow.md) | 7.0 | 3394 | TypeScript | epub, epub-reader, nextjs, pwa, react |
-| [GUI-for-Cores/GUI.for.Clash](../repos/gui-for-cores-gui-for-clash.md) | 7.0 | 2853 | TypeScript | clash, gui, rolldown-vite, typescript, vue3 |
+| [GUI-for-Cores/GUI.for.Clash](../repos/gui-for-cores-gui-for-clash.md) | 7.0 | 2849 | TypeScript | clash, gui, rolldown-vite, typescript, vue3 |
 | [Runixe786/MD3-Windows](../repos/runixe786-md3-windows.md) | 7.0 | 2359 | Pascal | android, customisation, design, google, material-ui |
-| [binux/yaaw](../repos/binux-yaaw.md) | 7.0 | 2351 | JavaScript | aria2, aria2-web-frontend, gui, javascript, web |
+| [binux/yaaw](../repos/binux-yaaw.md) | 7.0 | 2352 | JavaScript | aria2, aria2-web-frontend, gui, javascript, web |
 | [lcomplete/huntly](../repos/lcomplete-huntly.md) | 7.0 | 2350 | TypeScript | extension-chrome, github, pocket, react, rss |
 | [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2244 | C# | csharp, dotnet, relaxation, uwp, white-noise |
-| [rupeshs/fastsdcpu](../repos/rupeshs-fastsdcpu.md) | 7.0 | 2236 | Python | aipc, api, cli, cpu, desktopgui |
+| [rupeshs/fastsdcpu](../repos/rupeshs-fastsdcpu.md) | 7.0 | 2241 | Python | aipc, api, cli, cpu, desktopgui |
 | [LouisBarranqueiro/hexo-theme-tranquilpeak](../repos/louisbarranqueiro-hexo-theme-tranquilpeak.md) | 7.0 | 1889 | SCSS | hexo, hexo-theme, hexo-theme-tranquilpeak, theme, tranquilpeak |
-| [editablejs/editable](../repos/editablejs-editable.md) | 7.0 | 1796 | TypeScript | editable, react-editor, rich-editor, slate-editor, text-editor |
-| [Teraskull/PyDebloatX](../repos/teraskull-pydebloatx.md) | 7.0 | 1681 | Python | debloat, fluent, gui, microsoft-store, pydebloatx |
-| [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1496 | JavaScript | antd, music, music-player, react, react-router |
-| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1494 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
+| [editablejs/editable](../repos/editablejs-editable.md) | 7.0 | 1795 | TypeScript | editable, react-editor, rich-editor, slate-editor, text-editor |
+| [Teraskull/PyDebloatX](../repos/teraskull-pydebloatx.md) | 7.0 | 1683 | Python | debloat, fluent, gui, microsoft-store, pydebloatx |
+| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1497 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
+| [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1495 | JavaScript | antd, music, music-player, react, react-router |
 | [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 633 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
-| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 610 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
-| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 200 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
-| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97024 | Rust | gpui, rust-lang, text-editor, zed |
-| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56443 | TypeScript | electron, javascript, music-player, vue |
-| [chvin/react-tetris](../repos/chvin-react-tetris.md) | 6.5 | 8732 | JavaScript | immutable, react, redux, tetris |
-| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20203 | TypeScript | javascript, music-player, react-native-app |
-| [Xmader/aria-ng-gui](../repos/xmader-aria-ng-gui.md) | 6.0 | 2024 | JavaScript | aria2, aria2-app, aria2-gui |
-| [QL-Win/QuickLook](../repos/ql-win-quicklook.md) | 5.0 | 26335 | C# | quicklook |
+| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 611 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
+| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 199 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
+| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97217 | Rust | gpui, rust-lang, text-editor, zed |
+| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56522 | TypeScript | electron, javascript, music-player, vue |
+| [chvin/react-tetris](../repos/chvin-react-tetris.md) | 6.5 | 8730 | JavaScript | immutable, react, redux, tetris |
+| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20267 | TypeScript | javascript, music-player, react-native-app |
+| [Xmader/aria-ng-gui](../repos/xmader-aria-ng-gui.md) | 6.0 | 2023 | JavaScript | aria2, aria2-app, aria2-gui |
+| [QL-Win/QuickLook](../repos/ql-win-quicklook.md) | 5.0 | 26379 | C# | quicklook |
 
 ### [freeCodeCamp/freeCodeCamp](../repos/freecodecamp-freecodecamp.md)
 
@@ -177,13 +177,13 @@ AriaNg, a modern web frontend making aria2 easier to use.
 
 Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
 
-### [hua1995116/awesome-ai-painting](../repos/hua1995116-awesome-ai-painting.md)
-
-AI绘画资料合集（包含国内外可使用平台、使用教程、参数教程、部署教程、业界新闻等等） Stable diffusion、AnimateDiff、Stable Cascade 、Stable SDXL Turbo
-
 ### [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md)
 
 free online AI resume editor，the only official website is  https://magicv.art
+
+### [hua1995116/awesome-ai-painting](../repos/hua1995116-awesome-ai-painting.md)
+
+AI绘画资料合集（包含国内外可使用平台、使用教程、参数教程、部署教程、业界新闻等等） Stable diffusion、AnimateDiff、Stable Cascade 、Stable SDXL Turbo
 
 ### [Vanessa219/vditor](../repos/vanessa219-vditor.md)
 
@@ -281,13 +281,13 @@ Fast stable diffusion on CPU and AI PC
 
 Python GUI for uninstalling the default Windows 10 apps.
 
-### [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md)
-
-铜钟「Tonzhon」: 干净纯粹的音乐平台 (铜钟已不再使用原来的 tonzhon.com，现在的 tonzhon.com 不是正版的铜钟)
-
 ### [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md)
 
 离线下载 Microsoft Store 商店应用
+
+### [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md)
+
+铜钟「Tonzhon」: 干净纯粹的音乐平台 (铜钟已不再使用原来的 tonzhon.com，现在的 tonzhon.com 不是正版的铜钟)
 
 ### [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md)
 
