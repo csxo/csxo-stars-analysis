@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27573 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
-| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5242 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
+| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27589 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
+| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5255 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
 
 ### [oldj/SwitchHosts](../repos/oldj-switchhosts.md)
 
