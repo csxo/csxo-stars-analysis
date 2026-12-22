@@ -4,17 +4,17 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md) | 7.0 | 104931 | — | chinese, cookbook, cooking, dishes, recipes |
-| [chinese-poetry/chinese-poetry](../repos/chinese-poetry-chinese-poetry.md) | 7.0 | 54867 | JavaScript | chinese, chinese-poetry, ci, json, poetry |
-| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40071 | Python | agent, chat, chatgpt, chattts, chinese |
-| [PDFMathTranslate/PDFMathTranslate](../repos/pdfmathtranslate-pdfmathtranslate.md) | 7.0 | 39126 | Python | chinese, document, edit, english, japanese |
+| [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md) | 7.0 | 104997 | — | chinese, cookbook, cooking, dishes, recipes |
+| [chinese-poetry/chinese-poetry](../repos/chinese-poetry-chinese-poetry.md) | 7.0 | 54925 | JavaScript | chinese, chinese-poetry, ci, json, poetry |
+| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40072 | Python | agent, chat, chatgpt, chattts, chinese |
+| [PDFMathTranslate/PDFMathTranslate](../repos/pdfmathtranslate-pdfmathtranslate.md) | 7.0 | 39173 | Python | chinese, document, edit, english, japanese |
 | [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22785 | — | awesome-lists, chatglm, chinese, llama, llm |
-| [OFA-Sys/Chinese-CLIP](../repos/ofa-sys-chinese-clip.md) | 7.0 | 6068 | Jupyter Notebook | chinese, clip, computer-vision, contrastive-loss, coreml-models |
-| [esbatmop/MNBVC](../repos/esbatmop-mnbvc.md) | 7.0 | 4329 | — | chinese, chinese-language, chinese-nlp, chinese-simplified, corpus-data |
-| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4133 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
-| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1221 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
+| [OFA-Sys/Chinese-CLIP](../repos/ofa-sys-chinese-clip.md) | 7.0 | 6069 | Jupyter Notebook | chinese, clip, computer-vision, contrastive-loss, coreml-models |
+| [esbatmop/MNBVC](../repos/esbatmop-mnbvc.md) | 7.0 | 4333 | — | chinese, chinese-language, chinese-nlp, chinese-simplified, corpus-data |
+| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4148 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
+| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1247 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
 | [joeseesun/lexfridman-cn](../repos/joeseesun-lexfridman-cn.md) | 7.0 | 256 | HTML | ai-translation, chinese, lex-fridman, podcast, python |
-| [alaskasquirrel/Chinese-Podcasts](../repos/alaskasquirrel-chinese-podcasts.md) | 6.5 | 2083 | — | china, chinese, chinese-podcasts, podcast |
+| [alaskasquirrel/Chinese-Podcasts](../repos/alaskasquirrel-chinese-podcasts.md) | 6.5 | 2082 | — | china, chinese, chinese-podcasts, podcast |
 | [alaskasquirrel/Email-newsletter-RSS](../repos/alaskasquirrel-email-newsletter-rss.md) | 6.5 | 1646 | — | chinese, email, newsletter, rss |
 
 ### [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md)
