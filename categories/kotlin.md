@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37339 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31756 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
-| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13205 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7798 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37451 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31874 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
+| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13222 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7804 | Kotlin | android, compose, f-droid, kotlin, material-design |
 | [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4597 | Kotlin | android, dalvik, kotlin, patches, revanced |
 
 ### [yuliskov/SmartTube](../repos/yuliskov-smarttube.md)
