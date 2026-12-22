@@ -1,11 +1,11 @@
 # [dimthink/PriceAI](https://github.com/dimthink/PriceAI)
 
-> AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。
+> AI 订阅卡网与中转 API 比价雷达：聚合多渠道报价、库存与倍率。主站 priceai.cc（需海外网络），备用直连 priceai.dev。
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 7839
+- **Star 数**: 8237
 - **主语言**: TypeScript
 - **GitHub 主题**: `ai`, `ai-subscription`, `chatgpt`, `claude`, `gemini`, `grok`, `nextjs`, `price-comparison`, `price-tracker`, `supabase`
 
