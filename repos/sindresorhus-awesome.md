@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 554967
+- **Star 数**: 556628
 - **主语言**: —
 - **GitHub 主题**: `awesome`, `awesome-list`, `lists`, `resources`, `unicorns`
 
