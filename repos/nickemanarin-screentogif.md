@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 28099
+- **Star 数**: 28102
 - **主语言**: C#
 - **GitHub 主题**: `editor`, `gif`, `recorder`, `sketchboard`, `video`, `webcam`, `wpf`
 
