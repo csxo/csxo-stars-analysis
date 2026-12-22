@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 104816 | Dart | dart, file-sharing, flutter, flutter-apps |
+| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 105524 | Dart | dart, file-sharing, flutter, flutter-apps |
 
 ### [localsend/localsend](../repos/localsend-localsend.md)
 
