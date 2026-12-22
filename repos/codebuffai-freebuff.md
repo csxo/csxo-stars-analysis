@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 14893
+- **Star 数**: 15033
 - **主语言**: TypeScript
 - **GitHub 主题**: `ai-agent`, `ai-coding-agent`, `app-builder`, `autonomous-agents`, `cli`, `code-generation`, `coding-agent`, `deepseek`, `desktop-app`, `developer-tools`, `free`, `full-stack`, `mcp`, `open-source`, `pair-programming`, `personal-ai-assistant`, `terminal`, `unlimited`, `vibe-coding`, `web-development`
 
