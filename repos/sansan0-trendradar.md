@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 64486
+- **Star 数**: 64636
 - **主语言**: TypeScript
 - **GitHub 主题**: `ai`, `bark`, `data-analysis`, `deepseek`, `dingding`, `docker`, `email`, `feishu`, `hot-news`, `llm`, `mail`, `mcp`, `mcp-server`, `news`, `ntfy`, `python`, `rss`, `trending-topics`, `web-search`, `wechat`
 
