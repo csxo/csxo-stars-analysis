@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31876 | Go | bilibili, crawler, download, downloader, go |
-| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26789 | TypeScript | apify, automation, crawler, crawling, headless |
+| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31896 | Go | bilibili, crawler, download, downloader, go |
+| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26822 | TypeScript | apify, automation, crawler, crawling, headless |
 
 ### [iawia002/lux](../repos/iawia002-lux.md)
 
