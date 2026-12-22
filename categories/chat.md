@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40071 | Python | agent, chat, chatgpt, chattts, chinese |
-| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17263 | — | ai, chat, chatgpt, openai |
+| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40072 | Python | agent, chat, chatgpt, chattts, chinese |
+| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17265 | — | ai, chat, chatgpt, openai |
 
 ### [2noise/ChatTTS](../repos/2noise-chattts.md)
 
