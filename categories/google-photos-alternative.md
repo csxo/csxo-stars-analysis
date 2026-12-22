@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 121914 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
+| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 123529 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
 
 ### [immich-app/immich](../repos/immich-app-immich.md)
 
