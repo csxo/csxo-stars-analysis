@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 453 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
+| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 462 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
 
 ### [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md)
 
