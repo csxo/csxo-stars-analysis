@@ -2,9 +2,9 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 693  
-- **已分析**: 693  
-- **分类数**: 1272
+- **Star 总数**: 694  
+- **已分析**: 694  
+- **分类数**: 1276
 
 ## 分类总览
 
@@ -13,7 +13,7 @@
 | [Other](categories/other.md) | 471 |
 | [(none)](categories/none.md) | 170 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
-| [Frontend](categories/frontend.md) | 64 |
+| [Frontend](categories/frontend.md) | 65 |
 | [ai](categories/ai.md) | 44 |
 | [CLI / Terminal](categories/cli-terminal.md) | 33 |
 | [DevOps](categories/devops.md) | 33 |
@@ -49,11 +49,11 @@
 | [ios](categories/ios.md) | 10 |
 | [linux](categories/linux.md) | 10 |
 | [llm](categories/llm.md) | 10 |
+| [bilibili](categories/bilibili.md) | 9 |
 | [codex](categories/codex.md) | 9 |
 | [csharp](categories/csharp.md) | 9 |
 | [deepseek](categories/deepseek.md) | 9 |
 | [userscript](categories/userscript.md) | 9 |
-| [bilibili](categories/bilibili.md) | 8 |
 | [editor](categories/editor.md) | 8 |
 | [firefox](categories/firefox.md) | 8 |
 | [golang](categories/golang.md) | 8 |
@@ -402,6 +402,7 @@
 | [all-in-one](categories/all-in-one.md) | 1 |
 | [all-platforms](categories/all-platforms.md) | 1 |
 | [allinonehackingtool](categories/allinonehackingtool.md) | 1 |
+| [altstore](categories/altstore.md) | 1 |
 | [ame-wizard](categories/ame-wizard.md) | 1 |
 | [analyzer](categories/analyzer.md) | 1 |
 | [ancient-china](categories/ancient-china.md) | 1 |
@@ -475,6 +476,7 @@
 | [automatic1111](categories/automatic1111.md) | 1 |
 | [autonomous-agents](categories/autonomous-agents.md) | 1 |
 | [avif](categories/avif.md) | 1 |
+| [avplayer](categories/avplayer.md) | 1 |
 | [awesome-links](categories/awesome-links.md) | 1 |
 | [aws](categories/aws.md) | 1 |
 | [axetroy](categories/axetroy.md) | 1 |
@@ -500,6 +502,8 @@
 | [besthackingtool](categories/besthackingtool.md) | 1 |
 | [bettbox](categories/bettbox.md) | 1 |
 | [bewly](categories/bewly.md) | 1 |
+| [bilibili-client](categories/bilibili-client.md) | 1 |
+| [bilibili-ios](categories/bilibili-ios.md) | 1 |
 | [binary-analysis](categories/binary-analysis.md) | 1 |
 | [bing](categories/bing.md) | 1 |
 | [bios](categories/bios.md) | 1 |
@@ -1307,16 +1311,16 @@
 | Python | 102 |
 | Go | 32 |
 | C++ | 30 |
-| C# | 29 |
+| C# | 28 |
 | HTML | 23 |
 | Rust | 20 |
 | Kotlin | 18 |
+| Swift | 16 |
 | C | 15 |
-| Swift | 15 |
 | Dart | 11 |
 | Jupyter Notebook | 9 |
 | Lua | 7 |
 | Shell | 7 |
 
 ---
-_生成时间: 2026-12-19T09:48:00Z_
+_生成时间: 2026-12-22T10:56:45Z_
