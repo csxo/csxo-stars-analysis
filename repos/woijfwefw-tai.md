@@ -1,12 +1,12 @@
 # [woijfwefw/Tai](https://github.com/woijfwefw/Tai)
 
-> 👻 在Windows上统计软件使用时长和网站浏览时长
+> 在Windows上统计软件使用时长和网站浏览时长
 
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 5115
-- **主语言**: C#
+- **Star 数**: 5122
+- **主语言**: Vue
 - **GitHub 主题**: `csharp`, `tai`, `wpf`
 
 ## 简介
@@ -32,10 +32,4 @@
 ## 标签
 
 `csharp` `tai` `wpf`
-
-## 同类项目
-
-| Project | Similarity | Shared tags |
-| --- | ---: | --- |
-| [the1812/Malware-Patch](the1812-malware-patch.md) | 0.43 | `c#`, `csharp`, `wpf` |
 
