@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md) | 7.0 | 1277 | — | arm, arm64, lite, ltsb, ltsc |
+| [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md) | 7.0 | 1276 | — | arm, arm64, lite, ltsb, ltsc |
 
 ### [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md)
 
