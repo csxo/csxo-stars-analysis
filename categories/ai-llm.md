@@ -4,98 +4,98 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 504307 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
-| [obra/superpowers](../repos/obra-superpowers.md) | 7.0 | 340630 | Shell | ai, brainstorming, coding, obra, sdlc |
-| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 216246 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
-| [ollama/ollama](../repos/ollama-ollama.md) | 7.0 | 190682 | Go | deepseek, gemma, gemma3, glm, go |
-| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188610 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
-| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 180349 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
-| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 169996 | Python | audio, deep-learning, deepseek, gemma, glm |
-| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163324 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
-| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 162568 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
-| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 161473 | Svelte | ai, llm, llm-ui, llm-webui, llms |
-| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 149747 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
-| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 131146 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
-| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 127550 | Go | ai, anthropic, caveman, claude, claude-code |
-| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 125685 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
-| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125652 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
-| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 112233 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
-| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110072 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
-| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 96999 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
-| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88973 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
-| [lobehub/lobehub](../repos/lobehub-lobehub.md) | 7.0 | 86773 | TypeScript | agent, agent-collaboration, agent-harness, ai, cao |
-| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 81884 | Python | agent-skills, ai-agents, antigravity, automation, claude |
-| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81820 | Python | agent, agent-development, ai-agent, claude, claude-code |
-| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80917 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
-| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76616 | Python | agent, ai, deepseek, fine-tuning, gemma |
-| [FoundationAgents/MetaGPT](../repos/foundationagents-metagpt.md) | 7.0 | 71798 | Python | agent, gpt, llm, metagpt, multi-agent |
-| [binary-husky/gpt_academic](../repos/binary-husky-gpt_academic.md) | 7.0 | 71789 | Python | academic, chatglm-6b, chatgpt, gpt-4, large-language-models |
-| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71580 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
-| [xtekky/gpt4free](../repos/xtekky-gpt4free.md) | 7.0 | 67228 | Python | chatbot, chatbots, chatgpt, chatgpt-4, chatgpt-api |
-| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64587 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
-| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64486 | TypeScript | ai, bark, data-analysis, docker, hot-news |
+| [morluto/rea](../repos/morluto-rea.md) | 7.0 | 507304 | TypeScript | agent-skills, ai-agents, binary-analysis, claude-code, cli |
+| [obra/superpowers](../repos/obra-superpowers.md) | 7.0 | 342078 | Shell | ai, brainstorming, coding, obra, sdlc |
+| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 218017 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
+| [ollama/ollama](../repos/ollama-ollama.md) | 7.0 | 191029 | Go | deepseek, gemma, gemma3, glm, go |
+| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188672 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
+| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 180527 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
+| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 170138 | Python | audio, deep-learning, deepseek, gemma, glm |
+| [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md) | 7.0 | 163770 | Python | ai-agents, antigravity, ast, claude-code, code-analysis |
+| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163524 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
+| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 161712 | Svelte | ai, llm, llm-ui, llm-webui, llms |
+| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 150252 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
+| [Leonxlnx/taste-skill](../repos/leonxlnx-taste-skill.md) | 7.0 | 132249 | JavaScript | agent-skills, ai-agents, anti-slop, claude-code, codex |
+| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 128165 | Go | ai, anthropic, caveman, claude, claude-code |
+| [addyosmani/agent-skills](../repos/addyosmani-agent-skills.md) | 7.0 | 126174 | JavaScript | agent-skills, antigravity, claude-code, codex, cursor |
+| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125818 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
+| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 113159 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
+| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110178 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
+| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 97344 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
+| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88983 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
+| [lobehub/lobehub](../repos/lobehub-lobehub.md) | 7.0 | 86840 | TypeScript | agent, agent-collaboration, agent-harness, ai, cao |
+| [ComposioHQ/awesome-claude-skills](../repos/composiohq-awesome-claude-skills.md) | 7.0 | 82060 | Python | agent-skills, ai-agents, antigravity, automation, claude |
+| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 81913 | Python | agent, agent-development, ai-agent, claude, claude-code |
+| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80975 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
+| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76670 | Python | agent, ai, deepseek, fine-tuning, gemma |
+| [FoundationAgents/MetaGPT](../repos/foundationagents-metagpt.md) | 7.0 | 71840 | Python | agent, gpt, llm, metagpt, multi-agent |
+| [binary-husky/gpt_academic](../repos/binary-husky-gpt_academic.md) | 7.0 | 71790 | Python | academic, chatglm-6b, chatgpt, gpt-4, large-language-models |
+| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71617 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
+| [xtekky/gpt4free](../repos/xtekky-gpt4free.md) | 7.0 | 67246 | Python | chatbot, chatbots, chatgpt, chatgpt-4, chatgpt-api |
+| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64646 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
+| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64636 | TypeScript | ai, bark, data-analysis, docker, hot-news |
 | [PlexPt/awesome-chatgpt-prompts-zh](../repos/plexpt-awesome-chatgpt-prompts-zh.md) | 7.0 | 64385 | — | chat-gpt, chatgpt, chatgpt3, chatgpt4, gpt |
-| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 55889 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54784 | Rust | ai, app, application, chatgpt, desktop-app |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54555 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54330 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
-| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 50338 | Go | claude-code, codex, deepseek, gemini-cli, llm |
-| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48409 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
-| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48374 | TypeScript | ai, anthropic, artifacts, aws, azure |
-| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42903 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
-| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42813 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
-| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 41438 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
-| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40071 | Python | agent, chat, chatgpt, chattts, chinese |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39868 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [pbatard/rufus](../repos/pbatard-rufus.md) | 7.0 | 38741 | C | bios, boot, bootable-drives, freedos, gpt |
-| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38580 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
-| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36698 | TypeScript | agent, ai, cli, developer-tools, open-source |
-| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 30948 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
-| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25138 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23428 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23056 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 56172 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54804 | Rust | ai, app, application, chatgpt, desktop-app |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 54700 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [VoltAgent/awesome-openclaw-skills](../repos/voltagent-awesome-openclaw-skills.md) | 7.0 | 54389 | — | agent-skills, awesome, awesome-list, awesome-lists, clawd |
+| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 51255 | Go | claude-code, codex, deepseek, gemini-cli, llm |
+| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48461 | TypeScript | ai, anthropic, artifacts, aws, azure |
+| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48453 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
+| [666ghj/BettaFish](../repos/666ghj-bettafish.md) | 7.0 | 42906 | Python | agent-framework, data-analysis, deep-research, deep-search, llms |
+| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42835 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
+| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 41751 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
+| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40072 | Python | agent, chat, chatgpt, chattts, chinese |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39917 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [pbatard/rufus](../repos/pbatard-rufus.md) | 7.0 | 38783 | C | bios, boot, bootable-drives, freedos, gpt |
+| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38630 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
+| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36718 | TypeScript | agent, ai, cli, developer-tools, open-source |
+| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai-lemo-opuscar.md) | 7.0 | 31864 | JavaScript | agent-skills, ai-agents, ai-short-film, ai-video, animation |
+| [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25141 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
+| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23711 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23138 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
 | [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22785 | — | awesome-lists, chatglm, chinese, llama, llm |
-| [datawhalechina/easy-vibe](../repos/datawhalechina-easy-vibe.md) | 7.0 | 20698 | JavaScript | agent, ai, coding, course, deepseek |
-| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 18024 | TypeScript | ai-agents, bun, codex, electron, local-first |
-| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16911 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
-| [GaiZhenbiao/ChuanhuChatGPT](../repos/gaizhenbiao-chuanhuchatgpt.md) | 7.0 | 15206 | Python | chatbot, chatglm, chatgpt-api, claude, dalle3 |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14873 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
-| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14745 | Python | agent, llama, llama4, llm, pretraining |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13617 | TypeScript | ai-bot, doocs, editor, llm, markdown |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11742 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11322 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
-| [ripperhe/Bob](../repos/ripperhe-bob.md) | 7.0 | 9772 | — | bobapp, chatgpt, deepseek, doubao, ernie |
-| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9086 | TypeScript | ai, application, browser, chatgpt, claude |
-| [LianjiaTech/BELLE](../repos/lianjiatech-belle.md) | 7.0 | 8242 | HTML | bloom, chinese-nlp, gpt-evaluation, gpt-q, instruct-finetune |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 7839 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [datawhalechina/easy-vibe](../repos/datawhalechina-easy-vibe.md) | 7.0 | 20716 | JavaScript | agent, ai, coding, course, deepseek |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 18704 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16913 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
+| [GaiZhenbiao/ChuanhuChatGPT](../repos/gaizhenbiao-chuanhuchatgpt.md) | 7.0 | 15207 | Python | chatbot, chatglm, chatgpt-api, claude, dalle3 |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14876 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14744 | Python | agent, llama, llama4, llm, pretraining |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13650 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11989 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11386 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [ripperhe/Bob](../repos/ripperhe-bob.md) | 7.0 | 9773 | — | bobapp, chatgpt, deepseek, doubao, ernie |
+| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9090 | TypeScript | ai, application, browser, chatgpt, claude |
+| [LianjiaTech/BELLE](../repos/lianjiatech-belle.md) | 7.0 | 8241 | HTML | bloom, chinese-nlp, gpt-evaluation, gpt-q, instruct-finetune |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 8237 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
 | [JimLiu/baoyu-design](../repos/jimliu-baoyu-design.md) | 7.0 | 6418 | JavaScript | agent-skills, claude, claude-code, claude-design, cursor |
-| [EwingYangs/awesome-open-gpt](../repos/ewingyangs-awesome-open-gpt.md) | 7.0 | 6078 | Python | agentgpt, ai, aigc, autogpt, awesome |
-| [dagucloud/dagu](../repos/dagucloud-dagu.md) | 7.0 | 4858 | Go | agentic-workflows, ai-agents, ai-workflows, airflow-alternative, cron |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4671 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
-| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4310 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
-| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4052 | Go | ats, career, careers, golang, hiring |
-| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3769 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
-| [LearnPrompt/awesome-seedance](../repos/learnprompt-awesome-seedance.md) | 7.0 | 2876 | JavaScript | agent-skill, ai-video, ai-video-generation, awesome, awesome-list |
-| [LearnPrompt/LearnPrompt](../repos/learnprompt-learnprompt.md) | 7.0 | 2802 | MDX | agent, aimusic, aivoice, chatgpt-app, claude-code |
-| [leepokai/Codync](../repos/leepokai-codync.md) | 7.0 | 2745 | Rust | acp, agent-client-protocol, ai-agents, ai-assistant, claude |
-| [xaoxuu/hexo-theme-stellar](../repos/xaoxuu-hexo-theme-stellar.md) | 7.0 | 2076 | JavaScript | hexo, hexo-theme, hexo-theme-stellar, ready-for-agent, stellar |
+| [EwingYangs/awesome-open-gpt](../repos/ewingyangs-awesome-open-gpt.md) | 7.0 | 6077 | Python | agentgpt, ai, aigc, autogpt, awesome |
+| [dagucloud/dagu](../repos/dagucloud-dagu.md) | 7.0 | 4894 | Go | agentic-workflows, ai-agents, ai-workflows, airflow-alternative, cron |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4806 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4329 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
+| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4089 | Go | ats, career, careers, golang, hiring |
+| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3804 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
+| [LearnPrompt/awesome-seedance](../repos/learnprompt-awesome-seedance.md) | 7.0 | 2897 | JavaScript | agent-skill, ai-video, ai-video-generation, awesome, awesome-list |
+| [LearnPrompt/LearnPrompt](../repos/learnprompt-learnprompt.md) | 7.0 | 2805 | MDX | agent, aimusic, aivoice, chatgpt-app, claude-code |
+| [leepokai/Codync](../repos/leepokai-codync.md) | 7.0 | 2774 | Rust | acp, agent-client-protocol, ai-agents, ai-assistant, claude |
+| [xaoxuu/hexo-theme-stellar](../repos/xaoxuu-hexo-theme-stellar.md) | 7.0 | 2079 | JavaScript | hexo, hexo-theme, hexo-theme-stellar, ready-for-agent, stellar |
 | [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2066 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
-| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 1997 | TypeScript | agent-skill, claude-code, codex, macos, skills |
-| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1551 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
-| [kellyvv/PhoneClaw](../repos/kellyvv-phoneclaw.md) | 7.0 | 1310 | Swift | agent-framework, ai-agent, gemma, ios, litert |
-| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 1017 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
-| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 750 | TypeScript | ai, github-actions, github-pages, llm, rss |
-| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 294 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
-| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 297390 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
-| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 148544 | Python | agents, llms, python, rag |
-| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 78482 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
-| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 31847 | JavaScript | agent-skill, open-source, svg, vizualization |
-| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28519 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
-| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17263 | — | ai, chat, chatgpt, openai |
-| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 10752 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
-| [MiniMax-AI/minimax-code](../repos/minimax-ai-minimax-code.md) | 6.0 | 3911 | TypeScript | coding-agents, harness, minimax |
-| [nomic-ai/gpt4all](../repos/nomic-ai-gpt4all.md) | 5.5 | 77331 | C++ | ai-chat, llm-inference |
-| [datawhalechina/llm-cookbook](../repos/datawhalechina-llm-cookbook.md) | 5.5 | 25019 | Jupyter Notebook | cookbook, llm |
+| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 2011 | TypeScript | agent-skill, claude-code, codex, macos, skills |
+| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1559 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
+| [kellyvv/PhoneClaw](../repos/kellyvv-phoneclaw.md) | 7.0 | 1312 | Swift | agent-framework, ai-agent, gemma, ios, litert |
+| [op7418/guizang-product-video-skill](../repos/op7418-guizang-product-video-skill.md) | 7.0 | 1020 | Python | agent-skills, claude-code, codepilot, codex, hyperframes |
+| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 751 | TypeScript | ai, github-actions, github-pages, llm, rss |
+| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 297 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
+| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 298610 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
+| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 148861 | Python | agents, llms, python, rag |
+| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 78632 | Jupyter Notebook | chatgpt, gpt-4, openai, openai-api |
+| [wheresryan22/anatomy](../repos/wheresryan22-anatomy.md) | 6.5 | 32487 | JavaScript | agent-skill, open-source, svg, vizualization |
+| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28622 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
+| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17265 | — | ai, chat, chatgpt, openai |
+| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 10888 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
+| [MiniMax-AI/minimax-code](../repos/minimax-ai-minimax-code.md) | 6.0 | 3982 | TypeScript | coding-agents, harness, minimax |
+| [nomic-ai/gpt4all](../repos/nomic-ai-gpt4all.md) | 5.5 | 77335 | C++ | ai-chat, llm-inference |
+| [datawhalechina/llm-cookbook](../repos/datawhalechina-llm-cookbook.md) | 5.5 | 25046 | Jupyter Notebook | cookbook, llm |
 
 ### [morluto/rea](../repos/morluto-rea.md)
 
@@ -125,13 +125,13 @@ f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co
 
 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
 
-### [langgenius/dify](../repos/langgenius-dify.md)
-
-Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-
 ### [Graphify-Labs/graphify](../repos/graphify-labs-graphify.md)
 
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
+
+### [langgenius/dify](../repos/langgenius-dify.md)
+
+Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
 ### [open-webui/open-webui](../repos/open-webui-open-webui.md)
 
@@ -241,13 +241,13 @@ The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorize
 
 Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
 
-### [zhayujie/CowAgent](../repos/zhayujie-cowagent.md)
-
-Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
-
 ### [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md)
 
 Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
+
+### [zhayujie/CowAgent](../repos/zhayujie-cowagent.md)
+
+Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
 
 ### [666ghj/BettaFish](../repos/666ghj-bettafish.md)
 
