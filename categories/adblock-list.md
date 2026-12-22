@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [TG-Twilight/AWAvenue-Ads-Rule](../repos/tg-twilight-awavenue-ads-rule.md) | 7.0 | 7048 | Adblock Filter List | adblock, adblock-list, adguard, adguard-blocklist, adguardhome |
-| [8680/GOODBYEADS](../repos/8680-goodbyeads.md) | 7.0 | 1977 | Python | adblock, adblock-list, adblock-plus, adguard, adguard-list |
+| [TG-Twilight/AWAvenue-Ads-Rule](../repos/tg-twilight-awavenue-ads-rule.md) | 7.0 | 7054 | Adblock Filter List | adblock, adblock-list, adguard, adguard-blocklist, adguardhome |
+| [8680/GOODBYEADS](../repos/8680-goodbyeads.md) | 7.0 | 1979 | Python | adblock, adblock-list, adblock-plus, adguard, adguard-list |
 
 ### [TG-Twilight/AWAvenue-Ads-Rule](../repos/tg-twilight-awavenue-ads-rule.md)
 
