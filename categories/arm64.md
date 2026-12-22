@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82104 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
-| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9501 | C | arm64, firewall, foss, network, simplewall |
-| [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md) | 7.0 | 1277 | — | arm, arm64, lite, ltsb, ltsc |
+| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82222 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
+| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9518 | C | arm64, firewall, foss, network, simplewall |
+| [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md) | 7.0 | 1276 | — | arm, arm64, lite, ltsb, ltsc |
 
 ### [ventoy/Ventoy](../repos/ventoy-ventoy.md)
 
