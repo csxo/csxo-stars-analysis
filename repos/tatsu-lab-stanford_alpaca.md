@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 30208
+- **Star 数**: 30210
 - **主语言**: Python
 - **GitHub 主题**: `deep-learning`, `instruction-following`, `language-model`
 
