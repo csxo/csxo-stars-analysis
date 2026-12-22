@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 10777
+- **Star 数**: 10778
 - **主语言**: JavaScript
 - **GitHub 主题**: `ember`, `ember-cli`, `file-sharing`, `javascript`, `peer-to-peer`, `webrtc`
 
