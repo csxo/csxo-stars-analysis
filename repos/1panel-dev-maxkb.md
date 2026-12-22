@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 23428
+- **Star 数**: 23711
 - **主语言**: Python
 - **GitHub 主题**: `agent`, `agentic-ai`, `chatbot`, `knowledgebase`, `langchain`, `llm`, `maxkb`, `mcp-server`, `ollama`, `pgvector`, `rag`
 
