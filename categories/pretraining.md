@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14744 | Python | agent, llama, llama4, llm, pretraining |
+| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14743 | Python | agent, llama, llama4, llm, pretraining |
 
 ### [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md)
 
