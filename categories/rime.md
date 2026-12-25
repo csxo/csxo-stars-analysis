@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20839 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
-| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5429 | Lua | dicts, ime, pinyin, rime, rime-config |
-| [Mintimate/oh-my-rime](../repos/mintimate-oh-my-rime.md) | 7.0 | 5077 | Lua | fcitx5, ibus, rime, squirrel, weasel |
-| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2102 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
+| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20924 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
+| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5463 | Lua | dicts, ime, pinyin, rime, rime-config |
+| [Mintimate/oh-my-rime](../repos/mintimate-oh-my-rime.md) | 7.0 | 5080 | Lua | fcitx5, ibus, rime, squirrel, weasel |
+| [amzxyz/rime-wanxiang-data](../repos/amzxyz-rime-wanxiang-data.md) | 7.0 | 2112 | Python | dictionary, fcitx5-dict, grammar, language-model, rime |
 | [catppuccin/squirrel](../repos/catppuccin-squirrel.md) | 7.0 | 59 | — | catppuccin, hacktoberfest, rime, rime-squirrel, squirrel |
-| [fkxxyz/rime-cloverpinyin](../repos/fkxxyz-rime-cloverpinyin.md) | 6.5 | 2007 | Python | fcitx, pinyin, rime, schema |
-| [wongdean/rime-settings](../repos/wongdean-rime-settings.md) | 5.0 | 1498 | Lua | rime |
+| [fkxxyz/rime-cloverpinyin](../repos/fkxxyz-rime-cloverpinyin.md) | 6.5 | 2008 | Python | fcitx, pinyin, rime, schema |
+| [wongdean/rime-settings](../repos/wongdean-rime-settings.md) | 5.0 | 1497 | Lua | rime |
 
 ### [iDvel/rime-ice](../repos/idvel-rime-ice.md)
 
