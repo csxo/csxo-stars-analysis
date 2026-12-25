@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 177263
+- **Star 数**: 177955
 - **主语言**: Shell
 
 ## 简介
@@ -32,9 +32,9 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 | Project | Similarity | Shared tags |
 | --- | ---: | --- |
-| [MetaCubeX/meta-rules-dat](metacubex-meta-rules-dat.md) | 1.00 | `(none)`, `shell` |
 | [mattpocock/skills](mattpocock-skills.md) | 1.00 | `(none)`, `shell` |
 | [dracula/dracula-theme](dracula-dracula-theme.md) | 0.50 | `(none)` |
 | [programthink/books](programthink-books.md) | 0.50 | `(none)` |
 | [jkiss/sensitive-words](jkiss-sensitive-words.md) | 0.50 | `(none)` |
+| [ruanyf/reading-list](ruanyf-reading-list.md) | 0.50 | `(none)` |
 
