@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 365974 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
+| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 366122 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
 
 ### [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md)
 
