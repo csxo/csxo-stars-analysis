@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25818 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
-| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12614 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
+| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25821 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
+| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12634 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
 
 ### [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md)
 
