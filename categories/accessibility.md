@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 46709 | Kotlin | accessibility, android, auto, click, compose |
-| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22708 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 11989 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 46849 | Kotlin | accessibility, android, auto, click, compose |
+| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22718 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 12137 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
 
 ### [gkd-kit/gkd](../repos/gkd-kit-gkd.md)
 
