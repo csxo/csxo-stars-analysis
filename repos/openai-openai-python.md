@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 5.5/10
-- **Star 数**: 32456
+- **Star 数**: 32446
 - **主语言**: Python
 - **GitHub 主题**: `openai`, `python`
 
@@ -30,4 +30,10 @@ The official Python library for the OpenAI API
 ## 标签
 
 `openai` `python`
+
+## 同类项目
+
+| Project | Similarity | Shared tags |
+| --- | ---: | --- |
+| [openai/openai-cookbook](openai-openai-cookbook.md) | 0.40 | `openai`, `python` |
 
