@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36843 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
-| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 20175 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
+| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36837 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 20211 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
 
-### [babysor/MockingBird](../repos/babysor-mockingbird.md)
+### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
 
 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time
 
