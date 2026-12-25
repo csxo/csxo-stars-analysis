@@ -4,14 +4,14 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194639 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
-| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28102 | C# | editor, gif, recorder, sketchboard, video |
-| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14924 | C++ | desktop, editor, linux, macos, notepad |
-| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14306 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13650 | TypeScript | ai-bot, doocs, editor, llm, markdown |
-| [Vanessa219/vditor](../repos/vanessa219-vditor.md) | 7.0 | 11492 | TypeScript | commonmark, editor, gfm, lute, markdown |
-| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 3999 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
-| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 612 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
+| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194648 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
+| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28115 | C# | editor, gif, recorder, sketchboard, video |
+| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14932 | C++ | desktop, editor, linux, macos, notepad |
+| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14304 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13670 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [Vanessa219/vditor](../repos/vanessa219-vditor.md) | 7.0 | 11495 | TypeScript | commonmark, editor, gfm, lute, markdown |
+| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 4001 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
+| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 614 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
 
 ### [microsoft/vscode](../repos/microsoft-vscode.md)
 
