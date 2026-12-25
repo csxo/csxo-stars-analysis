@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 170138 | Python | audio, deep-learning, deepseek, gemma, glm |
-| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165469 | Python | ai, ai-art, deep-learning, diffusion, gradio |
-| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 80975 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72146 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36843 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
-| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16913 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
-| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30210 | Python | deep-learning, instruction-following, language-model |
+| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 170271 | Python | audio, deep-learning, deepseek, gemma, glm |
+| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165508 | Python | ai, ai-art, deep-learning, diffusion, gradio |
+| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 81009 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72201 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36837 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16917 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
+| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30209 | Python | deep-learning, instruction-following, language-model |
 
 ### [huggingface/transformers](../repos/huggingface-transformers.md)
 
@@ -28,7 +28,7 @@ Stable Diffusion web UI
 
 12 Weeks, 24 Lessons, AI for All!
 
-### [babysor/MockingBird](../repos/babysor-mockingbird.md)
+### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
 
 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time
 
