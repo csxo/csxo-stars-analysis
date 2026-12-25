@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133492 | Python | algo, algorithm, algorithms, book, data-structure |
-| [koodo-reader/koodo-reader](../repos/koodo-reader-koodo-reader.md) | 7.0 | 29254 | JavaScript | book, cb7, cbr, cbt, cbz |
+| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133595 | Python | algo, algorithm, algorithms, book, data-structure |
+| [koodo-reader/koodo-reader](../repos/koodo-reader-koodo-reader.md) | 7.0 | 29289 | JavaScript | book, cb7, cbr, cbt, cbz |
 
 ### [krahets/hello-algo](../repos/krahets-hello-algo.md)
 
