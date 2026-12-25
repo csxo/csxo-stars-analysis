@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3874 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
-| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2754 | C# | db, ffmpeg, gif, image, library |
-| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1925 | Kotlin | android, image, image-watermark, tools, watermark |
+| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3878 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
+| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2752 | C# | db, ffmpeg, gif, image, library |
+| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1926 | Kotlin | android, image, image-watermark, tools, watermark |
 
 ### [dessant/search-by-image](../repos/dessant-search-by-image.md)
 
