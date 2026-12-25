@@ -3,7 +3,7 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 1617
+- **Star 数**: 1620
 - **主语言**: Go
 
 ## 简介
@@ -32,7 +32,7 @@
 | --- | ---: | --- |
 | [MetaCubeX/Clash.Mini](metacubex-clash-mini.md) | 1.00 | `(none)`, `go` |
 | [SagerNet/sing-box](sagernet-sing-box.md) | 1.00 | `(none)`, `go` |
+| [MetaCubeX/meta-rules-dat](metacubex-meta-rules-dat.md) | 1.00 | `(none)`, `go` |
 | [Bistutu/GoMusic](bistutu-gomusic.md) | 1.00 | `(none)`, `go` |
 | [multica-ai/multica](multica-ai-multica.md) | 1.00 | `(none)`, `go` |
-| [Nemu-x/SlothClash](nemu-x-slothclash.md) | 1.00 | `(none)`, `go` |
 
