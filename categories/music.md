@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48137 | Svelte | collaboration, downloader, instagram, javascript, music |
-| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27248 | Python | download-music, hacktoberfest, mp3, music, playlists |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9555 | TypeScript | electron, free, music, music-player, react |
+| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48212 | Svelte | collaboration, downloader, instagram, javascript, music |
+| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27289 | Python | download-music, hacktoberfest, mp3, music, playlists |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9593 | TypeScript | electron, free, music, music-player, react |
 | [DIYgod/APlayer](../repos/diygod-aplayer.md) | 7.0 | 7696 | JavaScript | aplayer, html, html5, music, player |
 | [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1495 | JavaScript | antd, music, music-player, react, react-router |
 
