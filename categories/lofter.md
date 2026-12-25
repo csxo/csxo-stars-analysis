@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47755 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
+| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47795 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
 
 ### [DIYgod/RSSHub](../repos/diygod-rsshub.md)
 
