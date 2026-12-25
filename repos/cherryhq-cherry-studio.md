@@ -1,13 +1,13 @@
 # [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 
-> Your AI workspace for models, agents, and productivity.
+> Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 54700
+- **Star 数**: 54798
 - **主语言**: TypeScript
-- **GitHub 主题**: `agent-skills`, `agent-workspace`, `agentic-workspace`, `ai-agents`, `ai-models`, `ai-productivity`, `ai-workspace`, `computer-use`, `llm`, `mcp`, `mcp-client`, `ollama`, `rag`
+- **GitHub 主题**: `agent-skills`, `agent-workspace`, `ai-assistant`, `ai-automation`, `ai-chat`, `ai-workspace`, `browser-use`, `computer-use`, `llm-client`, `local-ai`, `mcp`, `mcp-client`, `workflow-automation`
 
 ## 简介
 
