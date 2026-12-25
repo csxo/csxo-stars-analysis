@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 4089
+- **Star 数**: 4164
 - **主语言**: Go
 - **GitHub 主题**: `ats`, `career`, `golang`, `hiring`, `job-aggregator`, `job-board`, `job-scraper`, `job-search`, `jobs`, `jobs-api`, `langchain`, `llm`, `mcp-server`, `meilisearch`, `postgresql`, `recruitment`, `remote-jobs`, `self-hosted`, `svelte`, `sveltekit`
 
