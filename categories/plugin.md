@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 30203 | TypeScript | free, music-player, musicfree, plugin, react |
-| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7349 | Python | plugin, python, qbittorrent, search, search-engine |
+| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 30428 | TypeScript | free, music-player, musicfree, plugin, react |
+| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7355 | Python | plugin, python, qbittorrent, search, search-engine |
 
 ### [maotoumao/MusicFree](../repos/maotoumao-musicfree.md)
 
