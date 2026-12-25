@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19422 | Python | android, android-emulator, google-apps, kernelsu, magisk |
+| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19445 | Python | android, android-emulator, google-apps, kernelsu, magisk |
 
 ### [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md)
 
