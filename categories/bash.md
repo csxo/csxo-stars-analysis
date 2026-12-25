@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162956 | — | bash, documentation, linux, macos, unix |
-| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5960 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
+| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162980 | — | bash, documentation, linux, macos, unix |
+| [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5963 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
 
 ### [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md)
 
