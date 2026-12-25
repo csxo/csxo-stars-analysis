@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [vernesong/OpenClash](../repos/vernesong-openclash.md) | 7.0 | 28629 | JavaScript | clash, luci, mihomo, openclash, openwrt |
-| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6093 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
-| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 36864 | Python | honkai-star-rail, mihomo, python, star-rail-api |
-| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27667 | TypeScript | clash, clash-meta, electron, mihomo |
-| [KaringX/clashmi](../repos/karingx-clashmi.md) | 6.0 | 11314 | Dart | clash, clashmi, mihomo |
+| [vernesong/OpenClash](../repos/vernesong-openclash.md) | 7.0 | 28658 | JavaScript | clash, luci, mihomo, openclash, openwrt |
+| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6224 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
+| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 36949 | Python | honkai-star-rail, mihomo, python, star-rail-api |
+| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27724 | TypeScript | clash, clash-meta, electron, mihomo |
+| [KaringX/clashmi](../repos/karingx-clashmi.md) | 6.0 | 11391 | Dart | clash, clashmi, mihomo |
 
 ### [vernesong/OpenClash](../repos/vernesong-openclash.md)
 
