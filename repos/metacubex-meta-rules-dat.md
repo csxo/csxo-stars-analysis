@@ -5,8 +5,8 @@
 ## 元信息
 
 - **价值评分**: 5.0/10
-- **Star 数**: 5938
-- **主语言**: Shell
+- **Star 数**: 5963
+- **主语言**: Go
 
 ## 简介
 
@@ -32,9 +32,9 @@ rules-dat for mihomo
 
 | Project | Similarity | Shared tags |
 | --- | ---: | --- |
-| [msitarzewski/agency-agents](msitarzewski-agency-agents.md) | 1.00 | `(none)`, `shell` |
-| [mattpocock/skills](mattpocock-skills.md) | 1.00 | `(none)`, `shell` |
-| [dracula/dracula-theme](dracula-dracula-theme.md) | 0.50 | `(none)` |
-| [programthink/books](programthink-books.md) | 0.50 | `(none)` |
-| [jkiss/sensitive-words](jkiss-sensitive-words.md) | 0.50 | `(none)` |
+| [MetaCubeX/Clash.Mini](metacubex-clash-mini.md) | 1.00 | `(none)`, `go` |
+| [SagerNet/sing-box](sagernet-sing-box.md) | 1.00 | `(none)`, `go` |
+| [Bistutu/GoMusic](bistutu-gomusic.md) | 1.00 | `(none)`, `go` |
+| [anytls/anytls-go](anytls-anytls-go.md) | 1.00 | `(none)`, `go` |
+| [multica-ai/multica](multica-ai-multica.md) | 1.00 | `(none)`, `go` |
 
