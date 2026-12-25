@@ -4,50 +4,50 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 396605 | TypeScript | ai, assistant, crustacean, molty, openclaw |
-| [obra/superpowers](../repos/obra-superpowers.md) | 7.0 | 342078 | Shell | ai, brainstorming, coding, obra, sdlc |
-| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188672 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
-| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 180527 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
-| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165469 | Python | ai, ai-art, deep-learning, diffusion, gradio |
-| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163524 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
-| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 161712 | Svelte | ai, llm, llm-ui, llm-webui, llms |
-| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 128165 | Go | ai, anthropic, caveman, claude, claude-code |
-| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125818 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
-| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110178 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
-| [hacksider/Deep-Live-Cam](../repos/hacksider-deep-live-cam.md) | 7.0 | 100288 | Python | ai, ai-deep-fake, ai-face, ai-webcam, artificial-intelligence |
-| [lobehub/lobehub](../repos/lobehub-lobehub.md) | 7.0 | 86840 | TypeScript | agent, agent-collaboration, agent-harness, ai, cao |
-| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76670 | Python | agent, ai, deepseek, fine-tuning, gemma |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72146 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71617 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
-| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64636 | TypeScript | ai, bark, data-analysis, docker, hot-news |
-| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 56172 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54804 | Rust | ai, app, application, chatgpt, desktop-app |
-| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54720 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
-| [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md) | 7.0 | 48758 | — | ai, algorithms-and-data-structures, backend, developer-tools, development |
-| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48461 | TypeScript | ai, anthropic, artifacts, aws, azure |
-| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48453 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
-| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39538 | TypeScript | ai, reader, rss, rss-reader, rsshub |
-| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36843 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
-| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36718 | TypeScript | agent, ai, cli, developer-tools, open-source |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23138 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
-| [datawhalechina/easy-vibe](../repos/datawhalechina-easy-vibe.md) | 7.0 | 20716 | JavaScript | agent, ai, coding, course, deepseek |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14876 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
-| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11788 | TypeScript | ai, deepseek, doubao, motion, react |
-| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9168 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
-| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9090 | TypeScript | ai, application, browser, chatgpt, claude |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 8237 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
-| [EwingYangs/awesome-open-gpt](../repos/ewingyangs-awesome-open-gpt.md) | 7.0 | 6077 | Python | agentgpt, ai, aigc, autogpt, awesome |
-| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4329 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
-| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3804 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
-| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3375 | TypeScript | ai, exe, macos, ocr, pc |
-| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2709 | Go | ai, atom, feed-reader, feeds, rss |
-| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1559 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
+| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 396779 | TypeScript | ai, assistant, crustacean, molty, openclaw |
+| [obra/superpowers](../repos/obra-superpowers.md) | 7.0 | 343502 | Shell | ai, brainstorming, coding, obra, sdlc |
+| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188725 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
+| [f/prompts.chat](../repos/f-prompts-chat.md) | 7.0 | 181452 | MDX | ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts |
+| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165508 | Python | ai, ai-art, deep-learning, diffusion, gradio |
+| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163698 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
+| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 162031 | Svelte | ai, llm, llm-ui, llm-webui, llms |
+| [JuliusBrussee/caveman](../repos/juliusbrussee-caveman.md) | 7.0 | 128675 | Go | ai, anthropic, caveman, claude, claude-code |
+| [microsoft/generative-ai-for-beginners](../repos/microsoft-generative-ai-for-beginners.md) | 7.0 | 125960 | Jupyter Notebook | ai, azure, chatgpt, dall-e, generative-ai |
+| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110252 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
+| [hacksider/Deep-Live-Cam](../repos/hacksider-deep-live-cam.md) | 7.0 | 102267 | Python | ai, ai-deep-fake, ai-face, ai-webcam, artificial-intelligence |
+| [lobehub/lobehub](../repos/lobehub-lobehub.md) | 7.0 | 86913 | TypeScript | agent, agent-collaboration, agent-harness, ai, cao |
+| [hiyouga/LlamaFactory](../repos/hiyouga-llamafactory.md) | 7.0 | 76705 | Python | agent, ai, deepseek, fine-tuning, gemma |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72201 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [code-yeongyu/oh-my-openagent](../repos/code-yeongyu-oh-my-openagent.md) | 7.0 | 71635 | TypeScript | ai, ai-agents, anthropic, chatgpt, claude |
+| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 64775 | TypeScript | ai, bark, data-analysis, docker, hot-news |
+| [herdrdev/herdr](../repos/herdrdev-herdr.md) | 7.0 | 56430 | Rust | agent, agent-orchestration, ai, ai-agents, claude-code |
+| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54877 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54824 | Rust | ai, app, application, chatgpt, desktop-app |
+| [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md) | 7.0 | 48795 | — | ai, algorithms-and-data-structures, backend, developer-tools, development |
+| [LibreChat-AI/LibreChat](../repos/librechat-ai-librechat.md) | 7.0 | 48587 | TypeScript | ai, anthropic, artifacts, aws, azure |
+| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48497 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
+| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39564 | TypeScript | ai, reader, rss, rss-reader, rsshub |
+| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36837 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [continuedev/continue](../repos/continuedev-continue.md) | 7.0 | 36729 | TypeScript | agent, ai, cli, developer-tools, open-source |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23207 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [datawhalechina/easy-vibe](../repos/datawhalechina-easy-vibe.md) | 7.0 | 20738 | JavaScript | agent, ai, coding, course, deepseek |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14872 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [JOYCEQL/magic-resume](../repos/joyceql-magic-resume.md) | 7.0 | 11801 | TypeScript | ai, deepseek, doubao, motion, react |
+| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9183 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
+| [lencx/Noi](../repos/lencx-noi.md) | 7.0 | 9093 | TypeScript | ai, application, browser, chatgpt, claude |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 8651 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [EwingYangs/awesome-open-gpt](../repos/ewingyangs-awesome-open-gpt.md) | 7.0 | 6078 | Python | agentgpt, ai, aigc, autogpt, awesome |
+| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4373 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
+| [runkids/skillshare](../repos/runkids-skillshare.md) | 7.0 | 3839 | Go | agent-plugins, ai, ai-agents, claude-code, cli |
+| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3373 | TypeScript | ai, exe, macos, ocr, pc |
+| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2708 | Go | ai, atom, feed-reader, feeds, rss |
+| [felladrin/awesome-ai-web-search](../repos/felladrin-awesome-ai-web-search.md) | 7.0 | 1562 | HTML | ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome |
 | [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 751 | TypeScript | ai, github-actions, github-pages, llm, rss |
-| [versun/RSSBox](../repos/versun-rssbox.md) | 7.0 | 687 | Python | ai, digest, django, feed, filter |
-| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 612 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
-| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17265 | — | ai, chat, chatgpt, openai |
-| [ginobefun/BestBlogs](../repos/ginobefun-bestblogs.md) | 6.5 | 4115 | TypeScript | ai, business, product, programming |
-| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1788 | Python | ai, ilya-sutskever |
+| [versun/RSSBox](../repos/versun-rssbox.md) | 7.0 | 686 | Python | ai, digest, django, feed, filter |
+| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 614 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
+| [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17258 | — | ai, chat, chatgpt, openai |
+| [ginobefun/BestBlogs](../repos/ginobefun-bestblogs.md) | 6.5 | 4121 | TypeScript | ai, business, product, programming |
+| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1789 | Python | ai, ilya-sutskever |
 
 ### [openclaw/openclaw](../repos/openclaw-openclaw.md)
 
@@ -117,13 +117,13 @@ OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of gr
 
 the runtime your coding agents live on
 
-### [lencx/ChatGPT](../repos/lencx-chatgpt.md)
-
-❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
-
 ### [upscayl/upscayl](../repos/upscayl-upscayl.md)
 
 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
+
+### [lencx/ChatGPT](../repos/lencx-chatgpt.md)
+
+❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
 
 ### [GitHubDaily/GitHubDaily](../repos/githubdaily-githubdaily.md)
 
@@ -141,7 +141,7 @@ Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and s
 
 🧡 Folo is the AI RSS Reader
 
-### [babysor/MockingBird](../repos/babysor-mockingbird.md)
+### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
 
 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time
 
