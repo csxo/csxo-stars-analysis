@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jqlang/jq](../repos/jqlang-jq.md) | 5.0 | 36646 | C | jq |
+| [jqlang/jq](../repos/jqlang-jq.md) | 5.0 | 36539 | C | jq |
 
 ### [jqlang/jq](../repos/jqlang-jq.md)
 
