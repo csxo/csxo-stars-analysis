@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119856 | — | android, angular, books, free, ios |
-| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14502 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
+| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119861 | — | android, angular, books, free, ios |
+| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14528 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
 
 ### [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md)
 
