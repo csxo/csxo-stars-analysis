@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 575
+- **Star 数**: 606
 - **主语言**: Swift
 - **GitHub 主题**: `altstore`, `avplayer`, `bilibili`, `bilibili-client`, `bilibili-ios`, `danmaku`, `ios`, `ios26`, `ipa`, `ipad`, `iphone`, `liquid-glass`, `mpv`, `sideloading`, `sidestore`, `swift`, `swiftui`, `third-party-client`, `video-player`
 
