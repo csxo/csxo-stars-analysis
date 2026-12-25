@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65243 | Go | docker, foss, go, markdown, memo |
-| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9518 | C | arm64, firewall, foss, network, simplewall |
-| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 6990 | — | alternatives, awesome, awesome-list, curated-list, foss |
+| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65292 | Go | docker, foss, go, markdown, memo |
+| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9542 | C | arm64, firewall, foss, network, simplewall |
+| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 7000 | — | alternatives, awesome, awesome-list, curated-list, foss |
 
 ### [usememos/memos](../repos/usememos-memos.md)
 
