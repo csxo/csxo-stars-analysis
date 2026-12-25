@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ScoopInstaller/Scoop](../repos/scoopinstaller-scoop.md) | 6.5 | 24914 | PowerShell | installer, powershell, scoop, windows |
-| [vim/vim-win32-installer](../repos/vim-vim-win32-installer.md) | 6.0 | 2309 | NSIS | installer, vim, windows |
+| [ScoopInstaller/Scoop](../repos/scoopinstaller-scoop.md) | 6.5 | 24925 | PowerShell | installer, powershell, scoop, windows |
+| [vim/vim-win32-installer](../repos/vim-vim-win32-installer.md) | 6.0 | 2308 | NSIS | installer, vim, windows |
 
 ### [ScoopInstaller/Scoop](../repos/scoopinstaller-scoop.md)
 
