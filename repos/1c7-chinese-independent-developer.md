@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 62884
+- **Star 数**: 62974
 - **主语言**: —
 - **GitHub 主题**: `china`, `indie`, `indie-developer`
 
