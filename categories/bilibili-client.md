@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [liuliuya2333/LiLite](../repos/liuliuya2333-lilite.md) | 7.0 | 575 | Swift | altstore, avplayer, bilibili, bilibili-client, bilibili-ios |
+| [liuliuya2333/LiLite](../repos/liuliuya2333-lilite.md) | 7.0 | 606 | Swift | altstore, avplayer, bilibili, bilibili-client, bilibili-ios |
 
 ### [liuliuya2333/LiLite](../repos/liuliuya2333-lilite.md)
 
