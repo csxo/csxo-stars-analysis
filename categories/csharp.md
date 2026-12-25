@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 42555 | C# | avalonia, capture, color-picker, csharp, dropbox |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32425 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17923 | Python | csharp, java, javascript, javascript-applications, mcp |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15400 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [the1812/Malware-Patch](../repos/the1812-malware-patch.md) | 7.0 | 5665 | C# | csharp, malware-protection, uac-authorization, windows, wpf |
-| [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2244 | C# | csharp, dotnet, relaxation, uwp, white-noise |
-| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1499 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60795 | C# | csharp, dotnet, hacktoberfest, jellyfin |
-| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5122 | Vue | csharp, tai, wpf |
+| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 42661 | C# | avalonia, capture, color-picker, csharp, dropbox |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32431 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17936 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15437 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [the1812/Malware-Patch](../repos/the1812-malware-patch.md) | 7.0 | 5667 | C# | csharp, malware-protection, uac-authorization, windows, wpf |
+| [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2246 | C# | csharp, dotnet, relaxation, uwp, white-noise |
+| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1503 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60899 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5142 | Rust | csharp, tai, wpf |
 
 ### [ShareX/ShareX](../repos/sharex-sharex.md)
 
