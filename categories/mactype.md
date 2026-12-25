@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12066 | C++ | directwrite, font, font-rendering, mactype |
+| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12077 | C++ | directwrite, font, font-rendering, mactype |
 
 ### [snowie2000/mactype](../repos/snowie2000-mactype.md)
 
