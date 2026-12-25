@@ -4,14 +4,14 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 30203 | TypeScript | free, music-player, musicfree, plugin, react |
-| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10718 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
-| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9555 | TypeScript | electron, free, music, music-player, react |
+| [maotoumao/MusicFree](../repos/maotoumao-musicfree.md) | 7.0 | 30428 | TypeScript | free, music-player, musicfree, plugin, react |
+| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10730 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
+| [maotoumao/MusicFreeDesktop](../repos/maotoumao-musicfreedesktop.md) | 7.0 | 9593 | TypeScript | electron, free, music, music-player, react |
 | [enzeberg/tonzhon-music](../repos/enzeberg-tonzhon-music.md) | 7.0 | 1495 | JavaScript | antd, music, music-player, react, react-router |
-| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56633 | TypeScript | electron, javascript, music-player, vue |
-| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20332 | TypeScript | javascript, music-player, react-native-app |
-| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5581 | TypeScript | any-listen, music-player, nas |
-| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11468 | JavaScript | desktop-app, music-player |
+| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 56757 | TypeScript | electron, javascript, music-player, vue |
+| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20412 | TypeScript | javascript, music-player, react-native-app |
+| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5624 | TypeScript | any-listen, music-player, nas |
+| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11466 | JavaScript | desktop-app, music-player |
 
 ### [maotoumao/MusicFree](../repos/maotoumao-musicfree.md)
 
