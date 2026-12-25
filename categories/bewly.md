@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md) | 6.5 | 676 | TypeScript | bewly, bewlybewly, bili, bilibili |
+| [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md) | 6.5 | 677 | TypeScript | bewly, bewlybewly, bili, bilibili |
 
 ### [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md)
 
