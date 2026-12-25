@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72146 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [OFA-Sys/Chinese-CLIP](../repos/ofa-sys-chinese-clip.md) | 7.0 | 6069 | Jupyter Notebook | chinese, clip, computer-vision, contrastive-loss, coreml-models |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72201 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [OFA-Sys/Chinese-CLIP](../repos/ofa-sys-chinese-clip.md) | 7.0 | 6070 | Jupyter Notebook | chinese, clip, computer-vision, contrastive-loss, coreml-models |
 
 ### [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md)
 
