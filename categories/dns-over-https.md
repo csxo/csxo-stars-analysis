@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39464 | TypeScript | adblock, adguard, dns, dns-over-https, dns-over-quic |
-| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 600 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
+| [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md) | 7.0 | 39542 | Go | adblock, adguard, dns, dns-over-https, dns-over-quic |
+| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 602 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
 
 ### [AdguardTeam/AdGuardHome](../repos/adguardteam-adguardhome.md)
 
