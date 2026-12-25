@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32425 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32431 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
 
 ### [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md)
 
