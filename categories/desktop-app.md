@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 163153 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54804 | Rust | ai, app, application, chatgpt, desktop-app |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32425 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12413 | Rust | audio, cross-platform, desktop-app, egui, gui |
-| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4083 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
-| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2610 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
-| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1499 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
-| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 612 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
-| [BookerLiu/GeekDesk](../repos/bookerliu-geekdesk.md) | 6.0 | 2840 | C# | desktop-app, desktop-tool, geekdesk |
-| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11468 | JavaScript | desktop-app, music-player |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 163977 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54824 | Rust | ai, app, application, chatgpt, desktop-app |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32431 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12566 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4097 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
+| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2640 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
+| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1503 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
+| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 614 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
+| [BookerLiu/GeekDesk](../repos/bookerliu-geekdesk.md) | 6.0 | 2837 | C# | desktop-app, desktop-tool, geekdesk |
+| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11466 | JavaScript | desktop-app, music-player |
 
 ### [farion1231/cc-switch](../repos/farion1231-cc-switch.md)
 
