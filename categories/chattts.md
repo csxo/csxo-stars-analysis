@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40072 | Python | agent, chat, chatgpt, chattts, chinese |
+| [2noise/ChatTTS](../repos/2noise-chattts.md) | 7.0 | 40210 | Python | agent, chat, chatgpt, chattts, chinese |
 
 ### [2noise/ChatTTS](../repos/2noise-chattts.md)
 
