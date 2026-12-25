@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29956 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
+| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29954 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
 
 ### [sampotts/plyr](../repos/sampotts-plyr.md)
 
