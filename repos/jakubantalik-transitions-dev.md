@@ -1,11 +1,11 @@
 # [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
 
-> UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+> UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 7196
+- **Star 数**: 7971
 - **主语言**: HTML
 - **GitHub 主题**: `design`, `motion`, `motionskill`, `product`, `skill`, `ui-design`, `ux`, `ux-design`
 
