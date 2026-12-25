@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13650 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13670 | TypeScript | ai-bot, doocs, editor, llm, markdown |
 
 ### [doocs/md](../repos/doocs-md.md)
 
