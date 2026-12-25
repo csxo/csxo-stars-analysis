@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15400 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10680 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
-| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9168 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
-| [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2244 | C# | csharp, dotnet, relaxation, uwp, white-noise |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60795 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15437 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10692 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
+| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9183 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
+| [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2246 | C# | csharp, dotnet, relaxation, uwp, white-noise |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60899 | C# | csharp, dotnet, hacktoberfest, jellyfin |
 
 ### [d2phap/ImageGlass](../repos/d2phap-imageglass.md)
 
