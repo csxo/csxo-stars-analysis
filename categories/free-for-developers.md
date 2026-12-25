@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ripienaar/free-for-dev](../repos/ripienaar-free-for-dev.md) | 5.5 | 146290 | HTML | awesome-list, free-for-developers |
+| [ripienaar/free-for-dev](../repos/ripienaar-free-for-dev.md) | 5.5 | 146465 | HTML | awesome-list, free-for-developers |
 
 ### [ripienaar/free-for-dev](../repos/ripienaar-free-for-dev.md)
 
