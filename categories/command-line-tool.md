@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 25980 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
+| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26011 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
 
 ### [spicetify/cli](../repos/spicetify-cli.md)
 
