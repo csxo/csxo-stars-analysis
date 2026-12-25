@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2610 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
+| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2640 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
 
 ### [leemysw/yovoice](../repos/leemysw-yovoice.md)
 
