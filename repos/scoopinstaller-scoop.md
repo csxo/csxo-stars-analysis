@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 24914
+- **Star 数**: 24925
 - **主语言**: PowerShell
 - **GitHub 主题**: `installer`, `powershell`, `scoop`, `windows`
 
