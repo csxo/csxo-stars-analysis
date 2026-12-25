@@ -4,21 +4,21 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162956 | — | bash, documentation, linux, macos, unix |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47633 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32866 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
-| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24561 | — | brave, browser, chromium, linux, macos |
+| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162980 | — | bash, documentation, linux, macos, unix |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47683 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32865 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
+| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24595 | — | brave, browser, chromium, linux, macos |
 | [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20206 | — | anytls, clash, mac, macos, native |
-| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19275 | JavaScript | linux, macos, ocr, pot, pot-app |
-| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14924 | C++ | desktop, editor, linux, macos, notepad |
-| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10629 | Swift | feed-reader, ios, json-feed, macos, rss |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9839 | TypeScript | electron, linux, macos, react, rss |
+| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19269 | JavaScript | linux, macos, ocr, pot, pot-app |
+| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14932 | C++ | desktop, editor, linux, macos, notepad |
+| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10642 | Swift | feed-reader, ios, json-feed, macos, rss |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9844 | TypeScript | electron, linux, macos, react, rss |
 | [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6990 | Python | dlna, linux, macos, media-renderer, mpv |
-| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3375 | TypeScript | ai, exe, macos, ocr, pc |
-| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2610 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
-| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 2011 | TypeScript | agent-skill, claude-code, codex, macos, skills |
-| [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 635 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
-| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17591 | — | app, mac, macos |
+| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3373 | TypeScript | ai, exe, macos, ocr, pc |
+| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2640 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
+| [JimLiu/baocut](../repos/jimliu-baocut.md) | 7.0 | 2018 | TypeScript | agent-skill, claude-code, codex, macos, skills |
+| [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 636 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
+| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17590 | — | app, mac, macos |
 
 ### [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md)
 
