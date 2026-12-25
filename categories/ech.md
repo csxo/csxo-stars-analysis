@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35300 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
-| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9877 | Shell | clash, clashforwindows, clashmeta, ech, hiddify |
+| [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md) | 7.0 | 35406 | Dart | clash, clashmeta, ech, hysteria, hysteria2 |
+| [hiddify/Hiddify-Manager](../repos/hiddify-hiddify-manager.md) | 7.0 | 9900 | Shell | clash, clashforwindows, clashmeta, ech, hiddify |
 
 ### [hiddify/hiddify-app](../repos/hiddify-hiddify-app.md)
 
