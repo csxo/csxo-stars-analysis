@@ -1,11 +1,11 @@
 # [daizhige-org/daizhigev20](https://github.com/daizhige-org/daizhigev20)
 
-> 「殆知阁」中国古代文献原始数据（2026-12-20 更新）
+> 「殆知阁」中国古代文献原始数据（2026-12-24 更新）
 
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 700
+- **Star 数**: 701
 - **主语言**: HTML
 - **GitHub 主题**: `china-history`, `chinese-classi`, `chinese-nlp`
 
