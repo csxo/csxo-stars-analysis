@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1565 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
-| [axetroy/anti-redirect](../repos/axetroy-anti-redirect.md) | 7.0 | 491 | TypeScript | axetroy, greasy, javascript, redirect, script |
+| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1566 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
+| [axetroy/anti-redirect](../repos/axetroy-anti-redirect.md) | 7.0 | 489 | TypeScript | axetroy, greasy, javascript, redirect, script |
 
 ### [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md)
 
