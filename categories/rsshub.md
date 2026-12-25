@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39538 | TypeScript | ai, reader, rss, rss-reader, rsshub |
-| [cooderl/wewe-rss](../repos/cooderl-wewe-rss.md) | 7.0 | 9603 | TypeScript | mysql, nestjs, rss, rsshub, sqlite |
-| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7454 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
+| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39564 | TypeScript | ai, reader, rss, rss-reader, rsshub |
+| [cooderl/wewe-rss](../repos/cooderl-wewe-rss.md) | 7.0 | 9604 | TypeScript | mysql, nestjs, rss, rsshub, sqlite |
+| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7457 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
 
 ### [RSSNext/Folo](../repos/rssnext-folo.md)
 
