@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4806 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 4952 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
 
 ### [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md)
 
