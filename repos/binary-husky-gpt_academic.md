@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 71790
+- **Star 数**: 71797
 - **主语言**: Python
 - **GitHub 主题**: `academic`, `chatglm-6b`, `chatgpt`, `gpt-4`, `large-language-models`
 
@@ -32,4 +32,10 @@
 ## 标签
 
 `academic` `chatglm-6b` `chatgpt` `gpt-4` `large-language-models`
+
+## 同类项目
+
+| Project | Similarity | Shared tags |
+| --- | ---: | --- |
+| [openai/openai-cookbook](openai-openai-cookbook.md) | 0.38 | `chatgpt`, `gpt-4`, `python` |
 
