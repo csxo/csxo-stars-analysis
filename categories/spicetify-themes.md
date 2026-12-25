@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6187 | CSS | beautify, css, customization, spicetify, spicetify-themes |
+| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6188 | CSS | beautify, css, customization, spicetify, spicetify-themes |
 
 ### [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md)
 
