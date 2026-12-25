@@ -2,15 +2,15 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 694  
-- **已分析**: 694  
-- **分类数**: 1276
+- **Star 总数**: 695  
+- **已分析**: 695  
+- **分类数**: 1277
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 471 |
+| [Other](categories/other.md) | 472 |
 | [(none)](categories/none.md) | 170 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 65 |
@@ -330,6 +330,7 @@
 | [translate](categories/translate.md) | 2 |
 | [twitter](categories/twitter.md) | 2 |
 | [ungoogled-chromium](categories/ungoogled-chromium.md) | 2 |
+| [v2ray](categories/v2ray.md) | 2 |
 | [vim](categories/vim.md) | 2 |
 | [violentmonkey](categories/violentmonkey.md) | 2 |
 | [visual-studio-code](categories/visual-studio-code.md) | 2 |
@@ -839,6 +840,7 @@
 | [generative-engine-optimization](categories/generative-engine-optimization.md) | 1 |
 | [geoip2](categories/geoip2.md) | 1 |
 | [geolocation](categories/geolocation.md) | 1 |
+| [geosite](categories/geosite.md) | 1 |
 | [gfm](categories/gfm.md) | 1 |
 | [giffgaff](categories/giffgaff.md) | 1 |
 | [gigapixel](categories/gigapixel.md) | 1 |
@@ -1252,7 +1254,6 @@
 | [v2ex](categories/v2ex.md) | 1 |
 | [v2ex-community](categories/v2ex-community.md) | 1 |
 | [v2fly](categories/v2fly.md) | 1 |
-| [v2ray](categories/v2ray.md) | 1 |
 | [vercel](categories/vercel.md) | 1 |
 | [video-editing](categories/video-editing.md) | 1 |
 | [video-translation](categories/video-translation.md) | 1 |
@@ -1306,21 +1307,21 @@
 
 | Tech | Count |
 | --- | ---: |
-| TypeScript | 123 |
+| TypeScript | 122 |
 | JavaScript | 109 |
-| Python | 102 |
-| Go | 32 |
+| Python | 103 |
+| Go | 35 |
 | C++ | 30 |
 | C# | 28 |
 | HTML | 23 |
-| Rust | 20 |
+| Rust | 22 |
 | Kotlin | 18 |
 | Swift | 16 |
 | C | 15 |
 | Dart | 11 |
-| Jupyter Notebook | 9 |
+| Jupyter Notebook | 8 |
 | Lua | 7 |
-| Shell | 7 |
+| Java | 6 |
 
 ---
-_生成时间: 2026-12-22T10:56:45Z_
+_生成时间: 2026-12-25T11:16:17Z_
