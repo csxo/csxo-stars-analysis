@@ -5,9 +5,9 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 163524
+- **Star 数**: 163698
 - **主语言**: Python
-- **GitHub 主题**: `agent`, `agentic-ai`, `agentic-framework`, `agentic-workflow`, `ai`, `automation`, `claude`, `deepseek`, `genai`, `gpt`, `llm`, `low-code`, `mcp`, `nextjs`, `no-code`, `openai`, `python`, `skills`, `workflow`
+- **GitHub 主题**: `agent`, `agentic-ai`, `agentic-framework`, `agentic-workflow`, `ai`, `automation`, `claude`, `deepseek`, `genai`, `gpt`, `llm`, `low-code`, `mcp`, `no-code`, `openai`, `python`, `skills`, `workflow`
 
 ## 简介
 
@@ -37,6 +37,6 @@ Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o
 
 | Project | Similarity | Shared tags |
 | --- | ---: | --- |
-| [datawhalechina/easy-vibe](datawhalechina-easy-vibe.md) | 0.43 | `agent`, `ai`, `deepseek`, `genai`, `gpt`, `llm` |
-| [Significant-Gravitas/AutoGPT](significant-gravitas-autogpt.md) | 0.39 | `agentic-ai`, `agentic-workflow`, `ai`, `automation`, `claude`, `gpt` |
+| [Significant-Gravitas/AutoGPT](significant-gravitas-autogpt.md) | 0.41 | `agentic-ai`, `agentic-workflow`, `ai`, `automation`, `claude`, `gpt` |
+| [datawhalechina/easy-vibe](datawhalechina-easy-vibe.md) | 0.39 | `agent`, `ai`, `deepseek`, `genai`, `gpt`, `llm` |
 
