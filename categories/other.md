@@ -1,473 +1,474 @@
 # Other
 
-> 项目数: **471**
+> 项目数: **472**
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sindresorhus/awesome](../repos/sindresorhus-awesome.md) | 7.0 | 556628 | — | awesome, awesome-list, lists, resources, unicorns |
-| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 404152 | Python | books, education, hacktoberfest, list, resource |
-| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 396605 | TypeScript | ai, assistant, crustacean, molty, openclaw |
-| [vinta/awesome-python](../repos/vinta-awesome-python.md) | 7.0 | 341687 | Python | awesome, awesome-list, python, python-frameworks, python-libraries |
-| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292018 | Python | beginner-project, cpp, golang, javascript, project |
-| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 226926 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
-| [massgravel/Microsoft-Activation-Scripts](../repos/massgravel-microsoft-activation-scripts.md) | 7.0 | 204177 | Batchfile | activator, hwid, kms, kms38, massgrave |
-| [microsoft/markitdown](../repos/microsoft-markitdown.md) | 7.0 | 203540 | Python | autogen, autogen-extension, langchain, markdown, microsoft-office |
-| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194639 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
-| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 166684 | Rust | clash, clash-meta, clash-verge, linux, mac |
-| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165469 | Python | ai, ai-art, deep-learning, diffusion, gradio |
-| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162956 | — | bash, documentation, linux, macos, unix |
-| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 147378 | TypeScript | iptv, m3u, playlist, streams, tv |
-| [VoltAgent/awesome-design-md](../repos/voltagent-awesome-design-md.md) | 7.0 | 144074 | — | awesome-list, design-md, design-system, design-tokens, figma |
-| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142715 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
-| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 137850 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
-| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133492 | Python | algo, algorithm, algorithms, book, data-structure |
-| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 123529 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
-| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 123442 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 99463 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [gohugoio/hugo](../repos/gohugoio-hugo.md) | 7.0 | 90828 | Go | blog-engine, cms, content-management-system, documentation-tool, go |
-| [Z4nzu/hackingtool](../repos/z4nzu-hackingtool.md) | 7.0 | 82870 | Python | allinonehackingtool, besthackingtool, ctf-tools, ddos-attack-tool, hacker |
-| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82222 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
-| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 81443 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
-| [AppFlowy-IO/AppFlowy](../repos/appflowy-io-appflowy.md) | 7.0 | 80768 | Dart | blog, confluence-alternative, content-management, content-services, documentation |
-| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 72219 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70442 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 70130 | C | audio, c, ffmpeg, fft, hevc |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68224 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 59964 | TypeScript | aria2, bt, download, electron, linux |
-| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57279 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
-| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54720 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
-| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 51165 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
-| [hiroi-sora/Umi-OCR](../repos/hiroi-sora-umi-ocr.md) | 7.0 | 49650 | Python | ocr, ocr-python, paddleocr, qml, qt |
-| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47755 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47633 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46880 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [aria2/aria2](../repos/aria2-aria2.md) | 7.0 | 43873 | C++ | bittorrent, cpp11, download, ftp, http |
-| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43625 | Go | anticensorship, dns, network, proxy, reality |
-| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 42555 | C# | avalonia, capture, color-picker, csharp, dropbox |
-| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41552 | Java | 4k, android, bandcamp, download-videos, newpipe |
-| [hehonghui/awesome-english-ebooks](../repos/hehonghui-awesome-english-ebooks.md) | 7.0 | 40642 | CSS | download, ebooks, economist, economist-ebooks, new-yorker |
-| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39538 | TypeScript | ai, reader, rss, rss-reader, rsshub |
-| [PDFMathTranslate/PDFMathTranslate](../repos/pdfmathtranslate-pdfmathtranslate.md) | 7.0 | 39173 | Python | chinese, document, edit, english, japanese |
-| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38721 | C | audio, c, ffmpeg, mplayer, mpv |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37451 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [babysor/MockingBird](../repos/babysor-mockingbird.md) | 7.0 | 36843 | Python | ai, deep-learning, pytorch, speech, text-to-speech |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34872 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 33126 | — | adblock, gfw, proxy, shadowrocket, v2ray |
-| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32866 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
-| [XIU2/TrackersListCollection](../repos/xiu2-trackerslistcollection.md) | 7.0 | 32579 | — | aria2, aria2-format-tracker, bittorrent, bittorrent-trackers, qbittorrent |
-| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31896 | Go | bilibili, crawler, download, downloader, go |
-| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31874 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
-| [imDazui/Tvlist-awesome-m3u-m3u8](../repos/imdazui-tvlist-awesome-m3u-m3u8.md) | 7.0 | 30706 | — | awesome, iptv, iptv-channels, iptv-free, iptv-m3u8 |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30308 | Go | android, bittorrent, cross-platform, debian, downloader |
-| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29956 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
-| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29834 | — | adblock, adguard, anticensorship, chinalist, clash |
-| [koodo-reader/koodo-reader](../repos/koodo-reader-koodo-reader.md) | 7.0 | 29254 | JavaScript | book, cb7, cbr, cbt, cbz |
-| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29198 | JavaScript | china, converter, epg, iptv, ipv6 |
-| [ungoogled-software/ungoogled-chromium](../repos/ungoogled-software-ungoogled-chromium.md) | 7.0 | 28546 | Python | chromium, control, google-chromium, inox, iridium |
-| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28273 | — | algorithms, c, cpp, cs-books, database |
-| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28102 | C# | editor, gif, recorder, sketchboard, video |
-| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27589 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
-| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26822 | TypeScript | apify, automation, crawler, crawling, headless |
-| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26714 | Python | auto-update, awesome, epg, iptv, iptv-api |
-| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24561 | — | brave, browser, chromium, linux, macos |
-| [node-red/node-red](../repos/node-red-node-red.md) | 7.0 | 24010 | JavaScript | flow-based-programming, javascript, low-code, node-red, openjs-foundation |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23782 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [BCUninstaller/Bulk-Crap-Uninstaller](../repos/bcuninstaller-bulk-crap-uninstaller.md) | 7.0 | 23532 | C# | application-manager, application-uninstaller, bloatware, bulk-actions, bulk-uninstall |
-| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22774 | Vue | freetube, privacy, subscriptions, video, videos |
-| [Atlas-OS/Atlas](../repos/atlas-os-atlas.md) | 7.0 | 22734 | PowerShell | ame-wizard, atlas, atlasos, debloat, fps |
-| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22708 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
-| [putyy/res-downloader](../repos/putyy-res-downloader.md) | 7.0 | 21979 | Go | douyin, kuaishou, res-downloader, wechat, wechat-video |
-| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 21929 | Python | cnn, demo, docker, face-recognition, fastapi |
-| [Rem0o/FanControl.Releases](../repos/rem0o-fancontrol-releases.md) | 7.0 | 21804 | — | control, cpu, curves, fan, fancontrol |
-| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21656 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
-| [TranslucentTB/TranslucentTB](../repos/translucenttb-translucenttb.md) | 7.0 | 21257 | C++ | acrylic, aero, blur, customization, discord |
-| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20669 | C++ | assembly-language, c, cpp, emulation, emulator |
-| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20516 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
+| [sindresorhus/awesome](../repos/sindresorhus-awesome.md) | 7.0 | 558229 | — | awesome, awesome-list, lists, resources, unicorns |
+| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 404316 | Python | books, education, hacktoberfest, list, resource |
+| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 396779 | TypeScript | ai, assistant, crustacean, molty, openclaw |
+| [vinta/awesome-python](../repos/vinta-awesome-python.md) | 7.0 | 342297 | Python | awesome, awesome-list, python, python-frameworks, python-libraries |
+| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292269 | Python | beginner-project, cpp, golang, javascript, project |
+| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 226975 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
+| [massgravel/Microsoft-Activation-Scripts](../repos/massgravel-microsoft-activation-scripts.md) | 7.0 | 204498 | Batchfile | activator, hwid, kms, kms38, massgrave |
+| [microsoft/markitdown](../repos/microsoft-markitdown.md) | 7.0 | 204336 | Python | autogen, autogen-extension, langchain, markdown, microsoft-office |
+| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194648 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
+| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 167482 | Rust | clash, clash-meta, clash-verge, linux, mac |
+| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165508 | Python | ai, ai-art, deep-learning, diffusion, gradio |
+| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 162980 | — | bash, documentation, linux, macos, unix |
+| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 147554 | TypeScript | iptv, m3u, playlist, streams, tv |
+| [VoltAgent/awesome-design-md](../repos/voltagent-awesome-design-md.md) | 7.0 | 146052 | — | awesome-list, design-md, design-system, design-tokens, figma |
+| [microsoft/PowerToys](../repos/microsoft-powertoys.md) | 7.0 | 142939 | C | advanced-paste, color-picker, command-palette, desktop, fancyzones |
+| [excalidraw/excalidraw](../repos/excalidraw-excalidraw.md) | 7.0 | 138044 | TypeScript | canvas, collaboration, diagrams, drawing, hacktoberfest |
+| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133595 | Python | algo, algorithm, algorithms, book, data-structure |
+| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 123982 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
+| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 123704 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 99798 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [gohugoio/hugo](../repos/gohugoio-hugo.md) | 7.0 | 91049 | Go | blog-engine, cms, content-management-system, documentation-tool, go |
+| [Z4nzu/hackingtool](../repos/z4nzu-hackingtool.md) | 7.0 | 82912 | Python | allinonehackingtool, besthackingtool, ctf-tools, ddos-attack-tool, hacker |
+| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82416 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
+| [obsproject/obs-studio](../repos/obsproject-obs-studio.md) | 7.0 | 81665 | C | c, c-plus-plus, directshow, facebook-live, ffmpeg |
+| [AppFlowy-IO/AppFlowy](../repos/appflowy-io-appflowy.md) | 7.0 | 80890 | Dart | blog, confluence-alternative, content-management, content-services, documentation |
+| [concord-net/FlClash](../repos/concord-net-flclash.md) | 7.0 | 73060 | Dart | clash, clash-meta, flutter, hysteria, multi-platform |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70518 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [FFmpeg/FFmpeg](../repos/ffmpeg-ffmpeg.md) | 7.0 | 70406 | C | audio, c, ffmpeg, fft, hevc |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68464 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 60099 | TypeScript | aria2, bt, download, electron, linux |
+| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57321 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
+| [upscayl/upscayl](../repos/upscayl-upscayl.md) | 7.0 | 54877 | TypeScript | ai, electron, esrgan, gigapixel, gigapixel-images |
+| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 51305 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
+| [hiroi-sora/Umi-OCR](../repos/hiroi-sora-umi-ocr.md) | 7.0 | 49706 | Python | ocr, ocr-python, paddleocr, qml, qt |
+| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47795 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47683 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46876 | Go | golang, http-proxy, proxy, shadowsocks, socks |
+| [aria2/aria2](../repos/aria2-aria2.md) | 7.0 | 43898 | C++ | bittorrent, cpp11, download, ftp, http |
+| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43688 | Go | anticensorship, dns, network, proxy, reality |
+| [ShareX/ShareX](../repos/sharex-sharex.md) | 7.0 | 42661 | C# | avalonia, capture, color-picker, csharp, dropbox |
+| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41613 | Java | 4k, android, bandcamp, download-videos, newpipe |
+| [hehonghui/awesome-english-ebooks](../repos/hehonghui-awesome-english-ebooks.md) | 7.0 | 40695 | CSS | download, ebooks, economist, economist-ebooks, new-yorker |
+| [RSSNext/Folo](../repos/rssnext-folo.md) | 7.0 | 39564 | TypeScript | ai, reader, rss, rss-reader, rsshub |
+| [PDFMathTranslate/PDFMathTranslate](../repos/pdfmathtranslate-pdfmathtranslate.md) | 7.0 | 39235 | Python | chinese, document, edit, english, japanese |
+| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38765 | C | audio, c, ffmpeg, mplayer, mpv |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37544 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36837 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34871 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 33231 | — | adblock, gfw, proxy, shadowrocket, v2ray |
+| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32865 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
+| [XIU2/TrackersListCollection](../repos/xiu2-trackerslistcollection.md) | 7.0 | 32584 | — | aria2, aria2-format-tracker, bittorrent, bittorrent-trackers, qbittorrent |
+| [JunkFood02/Seal](../repos/junkfood02-seal.md) | 7.0 | 31971 | Kotlin | android, f-droid, jetpack-compose, kotlin, material-design |
+| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31917 | Go | bilibili, crawler, download, downloader, go |
+| [imDazui/Tvlist-awesome-m3u-m3u8](../repos/imdazui-tvlist-awesome-m3u-m3u8.md) | 7.0 | 30707 | — | awesome, iptv, iptv-channels, iptv-free, iptv-m3u8 |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30473 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29954 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
+| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29874 | — | adblock, adguard, anticensorship, chinalist, clash |
+| [koodo-reader/koodo-reader](../repos/koodo-reader-koodo-reader.md) | 7.0 | 29289 | JavaScript | book, cb7, cbr, cbt, cbz |
+| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29225 | JavaScript | china, converter, epg, iptv, ipv6 |
+| [ungoogled-software/ungoogled-chromium](../repos/ungoogled-software-ungoogled-chromium.md) | 7.0 | 28576 | Python | chromium, control, google-chromium, inox, iridium |
+| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28286 | — | algorithms, c, cpp, cs-books, database |
+| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28115 | C# | editor, gif, recorder, sketchboard, video |
+| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27613 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
+| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26838 | TypeScript | apify, automation, crawler, crawling, headless |
+| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26753 | Python | auto-update, awesome, epg, iptv, iptv-api |
+| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24595 | — | brave, browser, chromium, linux, macos |
+| [node-red/node-red](../repos/node-red-node-red.md) | 7.0 | 24024 | JavaScript | flow-based-programming, javascript, low-code, node-red, openjs-foundation |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23868 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [BCUninstaller/Bulk-Crap-Uninstaller](../repos/bcuninstaller-bulk-crap-uninstaller.md) | 7.0 | 23636 | C# | application-manager, application-uninstaller, bloatware, bulk-actions, bulk-uninstall |
+| [Atlas-OS/Atlas](../repos/atlas-os-atlas.md) | 7.0 | 22824 | PowerShell | ame-wizard, atlas, atlasos, debloat, fps |
+| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22794 | Vue | freetube, privacy, subscriptions, video, videos |
+| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22718 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
+| [putyy/res-downloader](../repos/putyy-res-downloader.md) | 7.0 | 22008 | Go | douyin, kuaishou, res-downloader, wechat, wechat-video |
+| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 21950 | Python | cnn, demo, docker, face-recognition, fastapi |
+| [Rem0o/FanControl.Releases](../repos/rem0o-fancontrol-releases.md) | 7.0 | 21864 | — | control, cpu, curves, fan, fancontrol |
+| [xbmc/xbmc](../repos/xbmc-xbmc.md) | 7.0 | 21665 | C++ | android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater |
+| [TranslucentTB/TranslucentTB](../repos/translucenttb-translucenttb.md) | 7.0 | 21289 | C++ | acrylic, aero, blur, customization, discord |
+| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20680 | C++ | assembly-language, c, cpp, emulation, emulator |
+| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20534 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
+| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 20211 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
 | [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20206 | — | anytls, clash, mac, macos, native |
-| [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md) | 7.0 | 20175 | Python | speech-to-text, stt, subtitle-translation, text-to-speech, tts |
-| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20003 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
-| [Huanshere/VideoLingo](../repos/huanshere-videolingo.md) | 7.0 | 19765 | Python | ai-translation, dubbing, localization, video-translation, voice-cloning |
-| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19422 | Python | android, android-emulator, google-apps, kernelsu, magisk |
-| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19275 | JavaScript | linux, macos, ocr, pot, pot-app |
-| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 18929 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
-| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18322 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
-| [yihui-dev/awesome-opus5-5-videos](../repos/yihui-dev-awesome-opus5-5-videos.md) | 7.0 | 18075 | — | ai-video, awesome, awesome-list, claude, claude-opus |
-| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18012 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
-| [tindy2013/subconverter](../repos/tindy2013-subconverter.md) | 7.0 | 17133 | C++ | clash, clashr, emoji, gist, quantumult |
-| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17030 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
-| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16829 | PHP | feed, freshrss, news-aggregator, php, rss |
-| [winsiderss/systeminformer](../repos/winsiderss-systeminformer.md) | 7.0 | 16812 | C | administrator, benchmarking, debugger, monitor, monitor-performance |
-| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16737 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
-| [DIYgod/DPlayer](../repos/diygod-dplayer.md) | 7.0 | 16577 | JavaScript | danmaku, dash, dplayer, flv, hls |
-| [omnivore-app/omnivore](../repos/omnivore-app-omnivore.md) | 7.0 | 16461 | TypeScript | bookmarks, logseq, logseq-plugin, productivity, read-it-later |
-| [Flow-Launcher/Flow.Launcher](../repos/flow-launcher-flow-launcher.md) | 7.0 | 16405 | C# | alfred, application-launcher, desktop, finder, flow-launcher |
-| [tgbot-collection/YYeTsBot](../repos/tgbot-collection-yyetsbot.md) | 7.0 | 16371 | Python | bot, movies, telegram-bot, tv-shows, yyets |
-| [tisfeng/Easydict](../repos/tisfeng-easydict.md) | 7.0 | 15704 | Swift | app, baidu, bing, deepl, dictionary |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15400 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [librespeed/speedtest](../repos/librespeed-speedtest.md) | 7.0 | 15397 | JavaScript | hacktoberfest, html5-speedtest, internet-speed, internet-speed-checker, librespeed |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15092 | Go | browser, browser-extension, chrome, edge, firefox |
-| [YerongAI/Office-Tool](../repos/yerongai-office-tool.md) | 7.0 | 14991 | PowerShell | msoffice, msproject, office, office-365, office-tools |
-| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14924 | C++ | desktop, editor, linux, macos, notepad |
-| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14404 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
-| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14306 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
-| [adityatelange/hugo-PaperMod](../repos/adityatelange-hugo-papermod.md) | 7.0 | 14099 | HTML | blog, blog-theme, clean, fast, feature-rich |
-| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13858 | JavaScript | extension, translate, translation, translator, userscript |
-| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13222 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
+| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20059 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
+| [Huanshere/VideoLingo](../repos/huanshere-videolingo.md) | 7.0 | 19809 | Python | ai-translation, dubbing, localization, video-translation, voice-cloning |
+| [MustardChef/WSABuilds](../repos/mustardchef-wsabuilds.md) | 7.0 | 19445 | Python | android, android-emulator, google-apps, kernelsu, magisk |
+| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19269 | JavaScript | linux, macos, ocr, pot, pot-app |
+| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 19016 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
+| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18351 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
+| [yihui-dev/awesome-opus5-5-videos](../repos/yihui-dev-awesome-opus5-5-videos.md) | 7.0 | 18156 | — | ai-video, awesome, awesome-list, claude, claude-opus |
+| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18021 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
+| [tindy2013/subconverter](../repos/tindy2013-subconverter.md) | 7.0 | 17129 | C++ | clash, clashr, emoji, gist, quantumult |
+| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17115 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
+| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16860 | PHP | feed, freshrss, news-aggregator, php, rss |
+| [winsiderss/systeminformer](../repos/winsiderss-systeminformer.md) | 7.0 | 16832 | C | administrator, benchmarking, debugger, monitor, monitor-performance |
+| [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16741 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
+| [DIYgod/DPlayer](../repos/diygod-dplayer.md) | 7.0 | 16579 | JavaScript | danmaku, dash, dplayer, flv, hls |
+| [omnivore-app/omnivore](../repos/omnivore-app-omnivore.md) | 7.0 | 16464 | TypeScript | bookmarks, logseq, logseq-plugin, productivity, read-it-later |
+| [Flow-Launcher/Flow.Launcher](../repos/flow-launcher-flow-launcher.md) | 7.0 | 16443 | C# | alfred, application-launcher, desktop, finder, flow-launcher |
+| [tgbot-collection/YYeTsBot](../repos/tgbot-collection-yyetsbot.md) | 7.0 | 16375 | Python | bot, movies, telegram-bot, tv-shows, yyets |
+| [tisfeng/Easydict](../repos/tisfeng-easydict.md) | 7.0 | 15745 | Swift | app, baidu, bing, deepl, dictionary |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15437 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [librespeed/speedtest](../repos/librespeed-speedtest.md) | 7.0 | 15410 | JavaScript | hacktoberfest, html5-speedtest, internet-speed, internet-speed-checker, librespeed |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15122 | Go | browser, browser-extension, chrome, edge, firefox |
+| [YerongAI/Office-Tool](../repos/yerongai-office-tool.md) | 7.0 | 15011 | PowerShell | msoffice, msproject, office, office-365, office-tools |
+| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14932 | C++ | desktop, editor, linux, macos, notepad |
+| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14421 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
+| [pandao/editor.md](../repos/pandao-editor-md.md) | 7.0 | 14304 | JavaScript | codemirror, commonmark, documentation, editor, flowchart |
+| [adityatelange/hugo-PaperMod](../repos/adityatelange-hugo-papermod.md) | 7.0 | 14097 | HTML | blog, blog-theme, clean, fast, feature-rich |
+| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13890 | JavaScript | extension, translate, translation, translator, userscript |
+| [libre-tube/LibreTube](../repos/libre-tube-libretube.md) | 7.0 | 13233 | Kotlin | android, kotlin, material-design, material-design-3-expressive, material-you |
 | [wallabag/wallabag](../repos/wallabag-wallabag.md) | 7.0 | 13114 | PHP | hacktoberfest, php, read-it-later, self-hosted, symfony |
-| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13034 | — | books, nginx, pdf, redis, software-architecture |
-| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12614 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
-| [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md) | 7.0 | 11175 | JavaScript | clash, clashx, gfw, gfwlist, hackl0us |
-| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11146 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11064 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
-| [privacy-protection-tools/anti-AD](../repos/privacy-protection-tools-anti-ad.md) | 7.0 | 11064 | — | adblock, adguardhome, dnsmasq, easylist, neohosts |
-| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10835 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
-| [taojy123/KeymouseGo](../repos/taojy123-keymousego.md) | 7.0 | 10710 | Python | automate, keyboard, mouse, python, simulation |
-| [NSRingo/iRingo](../repos/nsringo-iringo.md) | 7.0 | 10682 | — | apple-maps, apple-news, apple-weather-app, geolocation, ios |
-| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10680 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
-| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10629 | Swift | feed-reader, ios, json-feed, macos, rss |
-| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10305 | JavaScript | github, release, steam, tampermonkey, userscript |
-| [cooderl/wewe-rss](../repos/cooderl-wewe-rss.md) | 7.0 | 9603 | TypeScript | mysql, nestjs, rss, rsshub, sqlite |
-| [Open-Shell/Open-Shell-Menu](../repos/open-shell-open-shell-menu.md) | 7.0 | 9561 | C++ | classic-menu, classic-shell, classic-start, microsoft-windows, open-shell |
-| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9518 | C | arm64, firewall, foss, network, simplewall |
-| [community/community](../repos/community-community.md) | 7.0 | 9036 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
-| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8802 | Dart | android, flac, flutter, golang, ios |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8716 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
-| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8555 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
-| [NobyDa/Script](../repos/nobyda-script.md) | 7.0 | 8433 | JavaScript | jsbox, loon, nobyda, quantumultx, shadowrocket |
+| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13045 | — | books, nginx, pdf, redis, software-architecture |
+| [jason5ng32/MyIP](../repos/jason5ng32-myip.md) | 7.0 | 12634 | JavaScript | awesome, censorship, dns, dnsleak, hacktoberfest |
+| [Hackl0us/SS-Rule-Snippet](../repos/hackl0us-ss-rule-snippet.md) | 7.0 | 11176 | JavaScript | clash, clashx, gfw, gfwlist, hackl0us |
+| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11163 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11072 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [privacy-protection-tools/anti-AD](../repos/privacy-protection-tools-anti-ad.md) | 7.0 | 11070 | — | adblock, adguardhome, dnsmasq, easylist, neohosts |
+| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10854 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
+| [taojy123/KeymouseGo](../repos/taojy123-keymousego.md) | 7.0 | 10719 | Python | automate, keyboard, mouse, python, simulation |
+| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10692 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
+| [NSRingo/iRingo](../repos/nsringo-iringo.md) | 7.0 | 10688 | — | apple-maps, apple-news, apple-weather-app, geolocation, ios |
+| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10642 | Swift | feed-reader, ios, json-feed, macos, rss |
+| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10308 | JavaScript | github, release, steam, tampermonkey, userscript |
+| [cooderl/wewe-rss](../repos/cooderl-wewe-rss.md) | 7.0 | 9604 | TypeScript | mysql, nestjs, rss, rsshub, sqlite |
+| [Open-Shell/Open-Shell-Menu](../repos/open-shell-open-shell-menu.md) | 7.0 | 9571 | C++ | classic-menu, classic-shell, classic-start, microsoft-windows, open-shell |
+| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9542 | C | arm64, firewall, foss, network, simplewall |
+| [community/community](../repos/community-community.md) | 7.0 | 9044 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
+| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8879 | Dart | android, flac, flutter, golang, ios |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8714 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8561 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
+| [NobyDa/Script](../repos/nobyda-script.md) | 7.0 | 8437 | JavaScript | jsbox, loon, nobyda, quantumultx, shadowrocket |
 | [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8275 | Python | automation, chrome, crawl, csdn, hotmail |
-| [217heidai/adblockfilters](../repos/217heidai-adblockfilters.md) | 7.0 | 7995 | Python | adblock, adguard, adguardhome, clash, dnsmasq |
-| [hooke007/mpv_PlayKit](../repos/hooke007-mpv_playkit.md) | 7.0 | 7938 | GLSL | mpv, mpv-config, mpv-player, mpv-script, mpv-shader |
-| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7726 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [217heidai/adblockfilters](../repos/217heidai-adblockfilters.md) | 7.0 | 8004 | Python | adblock, adguard, adguardhome, clash, dnsmasq |
+| [hooke007/mpv_PlayKit](../repos/hooke007-mpv_playkit.md) | 7.0 | 7945 | GLSL | mpv, mpv-config, mpv-player, mpv-script, mpv-shader |
+| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7730 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
 | [DIYgod/APlayer](../repos/diygod-aplayer.md) | 7.0 | 7696 | JavaScript | aplayer, html, html5, music, player |
-| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7487 | Go | clash, geoip, geoip2, proxy, quantumultx |
-| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7454 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
-| [imgly/background-removal-js](../repos/imgly-background-removal-js.md) | 7.0 | 7409 | TypeScript | background-removal, image-matting, image-segmentation, javascript, onnx |
-| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7349 | Python | plugin, python, qbittorrent, search, search-engine |
-| [TG-Twilight/AWAvenue-Ads-Rule](../repos/tg-twilight-awavenue-ads-rule.md) | 7.0 | 7054 | Adblock Filter List | adblock, adblock-list, adguard, adguard-blocklist, adguardhome |
-| [doocs/technical-books](../repos/doocs-technical-books.md) | 7.0 | 7030 | TypeScript | architecture, back-end, book-list, database, doocs |
+| [Hackl0us/GeoIP2-CN](../repos/hackl0us-geoip2-cn.md) | 7.0 | 7489 | Go | clash, geoip, geoip2, proxy, quantumultx |
+| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7457 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
+| [imgly/background-removal-js](../repos/imgly-background-removal-js.md) | 7.0 | 7413 | TypeScript | background-removal, image-matting, image-segmentation, javascript, onnx |
+| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7355 | Python | plugin, python, qbittorrent, search, search-engine |
+| [TG-Twilight/AWAvenue-Ads-Rule](../repos/tg-twilight-awavenue-ads-rule.md) | 7.0 | 7092 | Adblock Filter List | adblock, adblock-list, adguard, adguard-blocklist, adguardhome |
+| [doocs/technical-books](../repos/doocs-technical-books.md) | 7.0 | 7028 | TypeScript | architecture, back-end, book-list, database, doocs |
+| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 7000 | — | alternatives, awesome, awesome-list, curated-list, foss |
 | [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6990 | Python | dlna, linux, macos, media-renderer, mpv |
-| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 6990 | — | alternatives, awesome, awesome-list, curated-list, foss |
-| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6981 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
-| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6906 | Python | elevenlabs, gemini, genai, notebooklm, openai |
-| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6832 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6713 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 6990 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
+| [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6905 | Python | elevenlabs, gemini, genai, notebooklm, openai |
+| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6840 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6722 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
 | [iorate/ublacklist](../repos/iorate-ublacklist.md) | 7.0 | 6710 | TypeScript | blocker, blocklist, browser-extension, chrome-extension, edge-addon |
-| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6145 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
-| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5970 | Python | all-in-one, apps, atom-feed, atomfeed, community |
-| [TheRealJoelmatic/RemoveAdblockThing](../repos/therealjoelmatic-removeadblockthing.md) | 7.0 | 5967 | JavaScript | adblock, remove-not-allowed, tampermonkey, tampermonkey-userscript, undetected |
-| [rcmaehl/MSEdgeRedirect](../repos/rcmaehl-msedgeredirect.md) | 7.0 | 5961 | AutoIt | edge, image-file-execution-options, msedge, uri, uri-manipulations |
-| [LOWERTOP/Shadowrocket-First](../repos/lowertop-shadowrocket-first.md) | 7.0 | 5905 | — | giffgaff, okx, proxy, shadowrocket, t-mobile |
-| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5868 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
-| [the1812/Malware-Patch](../repos/the1812-malware-patch.md) | 7.0 | 5665 | C# | csharp, malware-protection, uac-authorization, windows, wpf |
-| [ShadowWhisperer/Remove-MS-Edge](../repos/shadowwhisperer-remove-ms-edge.md) | 7.0 | 5603 | Batchfile | batch, edge, microsoft, removal, remove |
-| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5429 | Lua | dicts, ime, pinyin, rime, rime-config |
-| [blinkfox/hexo-theme-matery](../repos/blinkfox-hexo-theme-matery.md) | 7.0 | 5357 | JavaScript | featured-pictures, hexo-blog-theme, hexo-theme, hexo-theme-matery, material-design |
-| [MicaForEveryone/MicaForEveryone](../repos/micaforeveryone-micaforeveryone.md) | 7.0 | 5307 | C# | acrylic, backdrop, mica, win32, windows |
-| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5255 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
-| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5027 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
-| [HotCakeX/Harden-Windows-Security](../repos/hotcakex-harden-windows-security.md) | 7.0 | 4926 | C# | 1st-party-security, applicationcontrol, audit, bitlocker, compliance |
-| [Maplespe/DWMBlurGlass](../repos/maplespe-dwmblurglass.md) | 7.0 | 4747 | C++ | acrylic, aero, aeroglass, dwm, mica |
-| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4616 | Kotlin | album, android, androidx, audio, exoplayer |
+| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6159 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
+| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5972 | Python | all-in-one, apps, atom-feed, atomfeed, community |
+| [TheRealJoelmatic/RemoveAdblockThing](../repos/therealjoelmatic-removeadblockthing.md) | 7.0 | 5968 | JavaScript | adblock, remove-not-allowed, tampermonkey, tampermonkey-userscript, undetected |
+| [rcmaehl/MSEdgeRedirect](../repos/rcmaehl-msedgeredirect.md) | 7.0 | 5965 | AutoIt | edge, image-file-execution-options, msedge, uri, uri-manipulations |
+| [LOWERTOP/Shadowrocket-First](../repos/lowertop-shadowrocket-first.md) | 7.0 | 5925 | — | giffgaff, okx, proxy, shadowrocket, t-mobile |
+| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5876 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
+| [the1812/Malware-Patch](../repos/the1812-malware-patch.md) | 7.0 | 5667 | C# | csharp, malware-protection, uac-authorization, windows, wpf |
+| [ShadowWhisperer/Remove-MS-Edge](../repos/shadowwhisperer-remove-ms-edge.md) | 7.0 | 5607 | Batchfile | batch, edge, microsoft, removal, remove |
+| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5463 | Lua | dicts, ime, pinyin, rime, rime-config |
+| [blinkfox/hexo-theme-matery](../repos/blinkfox-hexo-theme-matery.md) | 7.0 | 5356 | JavaScript | featured-pictures, hexo-blog-theme, hexo-theme, hexo-theme-matery, material-design |
+| [MicaForEveryone/MicaForEveryone](../repos/micaforeveryone-micaforeveryone.md) | 7.0 | 5308 | C# | acrylic, backdrop, mica, win32, windows |
+| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5267 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
+| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5037 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
+| [HotCakeX/Harden-Windows-Security](../repos/hotcakex-harden-windows-security.md) | 7.0 | 4930 | C# | 1st-party-security, applicationcontrol, audit, bitlocker, compliance |
+| [Maplespe/DWMBlurGlass](../repos/maplespe-dwmblurglass.md) | 7.0 | 4749 | C++ | acrylic, aero, aeroglass, dwm, mica |
+| [OxygenCobalt/Auxio](../repos/oxygencobalt-auxio.md) | 7.0 | 4623 | Kotlin | album, android, androidx, audio, exoplayer |
 | [limbopro/Adblock4limbo](../repos/limbopro-adblock4limbo.md) | 7.0 | 4609 | JavaScript | adblock, adblocker, adguard, ios, javascript |
-| [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4597 | Kotlin | android, dalvik, kotlin, patches, revanced |
-| [Maplespe/ExplorerBlurMica](../repos/maplespe-explorerblurmica.md) | 7.0 | 4352 | C++ | acrylic, blur, explorer, mica, shell |
-| [esbatmop/MNBVC](../repos/esbatmop-mnbvc.md) | 7.0 | 4333 | — | chinese, chinese-language, chinese-nlp, chinese-simplified, corpus-data |
-| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4263 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
-| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4148 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
-| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4136 | TypeScript | api, daily-hot, list, rss, vercel |
-| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3918 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
-| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3874 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
-| [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3811 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
-| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3784 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
+| [ReVanced/revanced-patches-template](../repos/revanced-revanced-patches-template.md) | 7.0 | 4596 | Kotlin | android, dalvik, kotlin, patches, revanced |
+| [Maplespe/ExplorerBlurMica](../repos/maplespe-explorerblurmica.md) | 7.0 | 4355 | C++ | acrylic, blur, explorer, mica, shell |
+| [esbatmop/MNBVC](../repos/esbatmop-mnbvc.md) | 7.0 | 4332 | — | chinese, chinese-language, chinese-nlp, chinese-simplified, corpus-data |
+| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4261 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
+| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4149 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
+| [imsyy/DailyHotApi](../repos/imsyy-dailyhotapi.md) | 7.0 | 4137 | TypeScript | api, daily-hot, list, rss, vercel |
+| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3922 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
+| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3878 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
+| [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3813 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
+| [sve1r/Rules-For-Quantumult-X](../repos/sve1r-rules-for-quantumult-x.md) | 7.0 | 3783 | JavaScript | quantumult, quantumult-x, quantumultx, qx, rules |
 | [phodal/ideabook](../repos/phodal-ideabook.md) | 7.0 | 3749 | HTML | ebook, github-books, growth, idea, ideabook |
-| [limbopro/Profiles4limbo](../repos/limbopro-profiles4limbo.md) | 7.0 | 3593 | JavaScript | adblock, blackmatrix7, clash, quantumultx, tiktok |
-| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3375 | TypeScript | ai, exe, macos, ocr, pc |
-| [guanguans/favorite-link](../repos/guanguans-favorite-link.md) | 7.0 | 3368 | PHP | awesome, awesome-links, awesome-list, awesome-lists, feed |
-| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3183 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
-| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2875 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
-| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2796 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
-| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2754 | C# | db, ffmpeg, gif, image, library |
-| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2709 | Go | ai, atom, feed-reader, feeds, rss |
-| [revezone/revezone](../repos/revezone-revezone.md) | 7.0 | 2663 | TypeScript | brain-storms, canvas, capture-organize-distill-express, excalidraw, knowledge-management |
+| [limbopro/Profiles4limbo](../repos/limbopro-profiles4limbo.md) | 7.0 | 3595 | JavaScript | adblock, blackmatrix7, clash, quantumultx, tiktok |
+| [InkTimeRecord/TTime](../repos/inktimerecord-ttime.md) | 7.0 | 3373 | TypeScript | ai, exe, macos, ocr, pc |
+| [guanguans/favorite-link](../repos/guanguans-favorite-link.md) | 7.0 | 3370 | PHP | awesome, awesome-links, awesome-list, awesome-lists, feed |
+| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3188 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
+| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2878 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
+| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2795 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
+| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2752 | C# | db, ffmpeg, gif, image, library |
+| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2708 | Go | ai, atom, feed-reader, feeds, rss |
+| [revezone/revezone](../repos/revezone-revezone.md) | 7.0 | 2664 | TypeScript | brain-storms, canvas, capture-organize-distill-express, excalidraw, knowledge-management |
+| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2640 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
 | [dongyuwei/hallelujahIM](../repos/dongyuwei-hallelujahim.md) | 7.0 | 2616 | Objective-C++ | autocomplete, english, input-method, inputmethod, inputmethodkit |
-| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2610 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
-| [dnakov/little-rat](../repos/dnakov-little-rat.md) | 7.0 | 2332 | JavaScript | browser, chrome-extension, chromium, javascript, security-audit |
-| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2308 | Swift | audiobook, ios, open-source, player, swift |
+| [dnakov/little-rat](../repos/dnakov-little-rat.md) | 7.0 | 2331 | JavaScript | browser, chrome-extension, chromium, javascript, security-audit |
+| [TortugaPower/BookPlayer](../repos/tortugapower-bookplayer.md) | 7.0 | 2309 | Swift | audiobook, ios, open-source, player, swift |
 | [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2083 | — | algorithms, elasticsearch, java, jvm, kafka |
-| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2070 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
-| [diana7127/mpv.net-DW](../repos/diana7127-mpv-net-dw.md) | 7.0 | 2012 | — | audio-player, media-player, mediainfo, mpv, mpv-config |
-| [8680/GOODBYEADS](../repos/8680-goodbyeads.md) | 7.0 | 1979 | Python | adblock, adblock-list, adblock-plus, adguard, adguard-list |
+| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2069 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
+| [diana7127/mpv.net-DW](../repos/diana7127-mpv-net-dw.md) | 7.0 | 2011 | — | audio-player, media-player, mediainfo, mpv, mpv-config |
+| [8680/GOODBYEADS](../repos/8680-goodbyeads.md) | 7.0 | 1981 | Python | adblock, adblock-list, adblock-plus, adguard, adguard-list |
 | [SathyaBhat/spotify-dl](../repos/sathyabhat-spotify-dl.md) | 7.0 | 1959 | Python | downloads-songs, mp3, playlist, spotify, spotify-dl |
-| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1925 | Kotlin | android, image, image-watermark, tools, watermark |
-| [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1788 | Dart | android, flutter, ios, rss, rss-reader |
-| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1565 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
-| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1429 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
-| [yzane/vscode-markdown-pdf](../repos/yzane-vscode-markdown-pdf.md) | 7.0 | 1351 | HTML | markdown, mermaid, pdf, plantuml, visual-studio-code |
+| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1926 | Kotlin | android, image, image-watermark, tools, watermark |
+| [yang991178/fluent-reader-lite](../repos/yang991178-fluent-reader-lite.md) | 7.0 | 1789 | Dart | android, flutter, ios, rss, rss-reader |
+| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1566 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
+| [DualSubs/Universal](../repos/dualsubs-universal.md) | 7.0 | 1431 | JavaScript | dual-subtitles, streaming, streaming-services, subtitles, video |
+| [yzane/vscode-markdown-pdf](../repos/yzane-vscode-markdown-pdf.md) | 7.0 | 1352 | HTML | markdown, mermaid, pdf, plantuml, visual-studio-code |
 | [WhatTheBlock/WindowsSimplify](../repos/whattheblock-windowssimplify.md) | 7.0 | 1276 | — | arm, arm64, lite, ltsb, ltsc |
-| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1247 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
+| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1272 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
 | [howie6879/weekly](../repos/howie6879-weekly.md) | 7.0 | 1043 | Python | awesome, backend, front-end, github, rss |
-| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 804 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
+| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 807 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
 | [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 772 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
-| [versun/RSSBox](../repos/versun-rssbox.md) | 7.0 | 687 | Python | ai, digest, django, feed, filter |
-| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 600 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
-| [axetroy/anti-redirect](../repos/axetroy-anti-redirect.md) | 7.0 | 491 | TypeScript | axetroy, greasy, javascript, redirect, script |
-| [kubai087/lumno-extension](../repos/kubai087-lumno-extension.md) | 7.0 | 395 | TypeScript | arc-browser, bookmarks, browser-extension, browser-history, chrome-extension |
-| [said7388/github-portfolio](../repos/said7388-github-portfolio.md) | 7.0 | 270 | JavaScript | developer-portfolio, gitfolio, github, github-pages, github-portfolio |
+| [versun/RSSBox](../repos/versun-rssbox.md) | 7.0 | 686 | Python | ai, digest, django, feed, filter |
+| [kkebo/DNSecure](../repos/kkebo-dnsecure.md) | 7.0 | 602 | Swift | dns, dns-over-https, dns-over-tls, doh, dot |
+| [axetroy/anti-redirect](../repos/axetroy-anti-redirect.md) | 7.0 | 489 | TypeScript | axetroy, greasy, javascript, redirect, script |
+| [kubai087/lumno-extension](../repos/kubai087-lumno-extension.md) | 7.0 | 397 | TypeScript | arc-browser, bookmarks, browser-extension, browser-history, chrome-extension |
+| [said7388/github-portfolio](../repos/said7388-github-portfolio.md) | 7.0 | 269 | JavaScript | developer-portfolio, gitfolio, github, github-pages, github-portfolio |
+| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 263 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
 | [joeseesun/lexfridman-cn](../repos/joeseesun-lexfridman-cn.md) | 7.0 | 256 | HTML | ai-translation, chinese, lex-fridman, podcast, python |
-| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 253 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
-| [blixvip/easyedit](../repos/blixvip-easyedit.md) | 7.0 | 172 | Python | beat-detection, captions, ffmpeg, python, video-editing |
+| [blixvip/easyedit](../repos/blixvip-easyedit.md) | 7.0 | 173 | Python | beat-detection, captions, ffmpeg, python, video-editing |
 | [LHRUN/one-space](../repos/lhrun-one-space.md) | 7.0 | 123 | TypeScript | portfolio, portfolio-page, portfolio-site, portfolio-template, portfolio-website |
 | [joeseesun/qiaomu-publish](../repos/joeseesun-qiaomu-publish.md) | 7.0 | 51 | TypeScript | markdown, obsidian-plugin, publishing, typescript, wechat |
 | [dafengzhen/infoharvest](../repos/dafengzhen-infoharvest.md) | 7.0 | 20 | TypeScript | bookmark, harvest, info, infoharvest, information-tool |
-| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 197075 | Python | awesome, github, hellogithub, python |
-| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 105524 | Dart | dart, file-sharing, flutter, flutter-apps |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60795 | C# | csharp, dotnet, hacktoberfest, jellyfin |
-| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46497 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
-| [vim/vim](../repos/vim-vim.md) | 6.5 | 41488 | Vim Script | c, cross-platform, text-editor, vim |
-| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 36864 | Python | honkai-star-rail, mihomo, python, star-rail-api |
-| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 34962 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
-| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27667 | TypeScript | clash, clash-meta, electron, mihomo |
-| [microsoft/winget-cli](../repos/microsoft-winget-cli.md) | 6.5 | 26760 | C++ | command-line, package-manager, windows, winget |
-| [ScoopInstaller/Scoop](../repos/scoopinstaller-scoop.md) | 6.5 | 24914 | PowerShell | installer, powershell, scoop, windows |
+| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 198059 | Python | awesome, github, hellogithub, python |
+| [localsend/localsend](../repos/localsend-localsend.md) | 6.5 | 106189 | Dart | dart, file-sharing, flutter, flutter-apps |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 60899 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46592 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
+| [vim/vim](../repos/vim-vim.md) | 6.5 | 41554 | Vim Script | c, cross-platform, text-editor, vim |
+| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 36949 | Python | honkai-star-rail, mihomo, python, star-rail-api |
+| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 34982 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
+| [mihomo-party-org/clash-party](../repos/mihomo-party-org-clash-party.md) | 6.5 | 27724 | TypeScript | clash, clash-meta, electron, mihomo |
+| [microsoft/winget-cli](../repos/microsoft-winget-cli.md) | 6.5 | 26774 | C++ | command-line, package-manager, windows, winget |
+| [ScoopInstaller/Scoop](../repos/scoopinstaller-scoop.md) | 6.5 | 24925 | PowerShell | installer, powershell, scoop, windows |
 | [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md) | 6.5 | 22232 | — | chinese-translation, teachyourselfcs, translation, tutorial |
-| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16630 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
-| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12066 | C++ | directwrite, font, font-rendering, mactype |
-| [ACL4SSR/ACL4SSR](../repos/acl4ssr-acl4ssr.md) | 6.5 | 7090 | Python | acl, acl4ssr, clash, gfwlist |
-| [ginobefun/BestBlogs](../repos/ginobefun-bestblogs.md) | 6.5 | 4115 | TypeScript | ai, business, product, programming |
+| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16631 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
+| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12077 | C++ | directwrite, font, font-rendering, mactype |
+| [ACL4SSR/ACL4SSR](../repos/acl4ssr-acl4ssr.md) | 6.5 | 7106 | Python | acl, acl4ssr, clash, gfwlist |
+| [ginobefun/BestBlogs](../repos/ginobefun-bestblogs.md) | 6.5 | 4121 | TypeScript | ai, business, product, programming |
 | [ShirasawaSama/CefDetectorX](../repos/shirasawasama-cefdetectorx.md) | 6.5 | 2599 | JavaScript | cef, cefsharp, electron, miniblink |
-| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2479 | Go | rss, rss-aggregator, rss-reader, self-hosted |
+| [0x2E/fusion](../repos/0x2e-fusion.md) | 6.5 | 2482 | Go | rss, rss-aggregator, rss-reader, self-hosted |
 | [alaskasquirrel/Chinese-Podcasts](../repos/alaskasquirrel-chinese-podcasts.md) | 6.5 | 2082 | — | china, chinese, chinese-podcasts, podcast |
-| [sxzxs/Real-time-translation-typing](../repos/sxzxs-real-time-translation-typing.md) | 6.5 | 1878 | AutoHotkey | autohotkey, lol, translators, windows |
+| [sxzxs/Real-time-translation-typing](../repos/sxzxs-real-time-translation-typing.md) | 6.5 | 1879 | AutoHotkey | autohotkey, lol, translators, windows |
 | [Bush2021/chrome_installer](../repos/bush2021-chrome_installer.md) | 6.5 | 1775 | Go | github-actions, google-chrome, offline-installer, windows |
-| [alaskasquirrel/Email-newsletter-RSS](../repos/alaskasquirrel-email-newsletter-rss.md) | 6.5 | 1646 | — | chinese, email, newsletter, rss |
-| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1633 | — | ad, adblock, android, hosts |
-| [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md) | 6.5 | 676 | TypeScript | bewly, bewlybewly, bili, bilibili |
+| [alaskasquirrel/Email-newsletter-RSS](../repos/alaskasquirrel-email-newsletter-rss.md) | 6.5 | 1647 | — | chinese, email, newsletter, rss |
+| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1634 | — | ad, adblock, android, hosts |
+| [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md) | 6.5 | 677 | TypeScript | bewly, bewlybewly, bili, bilibili |
 | [machsix/Super-preloader](../repos/machsix-super-preloader.md) | 6.5 | 648 | JavaScript | greasemonkey, tampermonkey, userscript, violentmonkey |
-| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 462 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
+| [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 465 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
 | [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 183 | JavaScript | chrome, firefox, webextension, xstyle |
 | [BlackGlory/extension-binary-search](../repos/blackglory-extension-binary-search.md) | 6.5 | 49 | TypeScript | chrome-extension, edge-extension, manifest-v3, typescript |
-| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 62884 | — | china, indie, indie-developer |
-| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59438 | C# | c-sharp, proxy, shadowsocks |
-| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31450 | TypeScript | bilibili, tampermonkey, userscript |
-| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30210 | Python | deep-learning, instruction-following, language-model |
-| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24832 | JavaScript | blog, china, rss |
-| [PicoTrex/Awesome-Nano-Banana-images](../repos/picotrex-awesome-nano-banana-images.md) | 6.0 | 24287 | — | awesome, gemini-2-5-flash-image, nano-banana |
-| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19699 | JavaScript | pwa, snapdrop, webrtc |
-| [CopyTranslator/CopyTranslator](../repos/copytranslator-copytranslator.md) | 6.0 | 18174 | TypeScript | copytranslator, dictionary, translate |
-| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17591 | — | app, mac, macos |
-| [pytube/pytube](../repos/pytube-pytube.md) | 6.0 | 13207 | Python | python, youtube, youtube-downloader |
-| [KaringX/clashmi](../repos/karingx-clashmi.md) | 6.0 | 11314 | Dart | clash, clashmi, mihomo |
-| [stanzhai/be-a-professional-programmer](../repos/stanzhai-be-a-professional-programmer.md) | 6.0 | 9927 | — | awesome, programmer, programmer-tool |
-| [mulaRahul/keyviz](../repos/mularahul-keyviz.md) | 6.0 | 9864 | TypeScript | keypress, keystroke, tauri-rust |
-| [violentmonkey/violentmonkey](../repos/violentmonkey-violentmonkey.md) | 6.0 | 9379 | JavaScript | userscripts-support, violentmonkey, webextensions |
+| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 62974 | — | china, indie, indie-developer |
+| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59428 | C# | c-sharp, proxy, shadowsocks |
+| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31475 | TypeScript | bilibili, tampermonkey, userscript |
+| [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30209 | Python | deep-learning, instruction-following, language-model |
+| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24835 | JavaScript | blog, china, rss |
+| [PicoTrex/Awesome-Nano-Banana-images](../repos/picotrex-awesome-nano-banana-images.md) | 6.0 | 24309 | — | awesome, gemini-2-5-flash-image, nano-banana |
+| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19702 | JavaScript | pwa, snapdrop, webrtc |
+| [CopyTranslator/CopyTranslator](../repos/copytranslator-copytranslator.md) | 6.0 | 18165 | TypeScript | copytranslator, dictionary, translate |
+| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17590 | — | app, mac, macos |
+| [pytube/pytube](../repos/pytube-pytube.md) | 6.0 | 13211 | Python | python, youtube, youtube-downloader |
+| [KaringX/clashmi](../repos/karingx-clashmi.md) | 6.0 | 11391 | Dart | clash, clashmi, mihomo |
+| [stanzhai/be-a-professional-programmer](../repos/stanzhai-be-a-professional-programmer.md) | 6.0 | 9928 | — | awesome, programmer, programmer-tool |
+| [mulaRahul/keyviz](../repos/mularahul-keyviz.md) | 6.0 | 9872 | TypeScript | keypress, keystroke, tauri-rust |
+| [violentmonkey/violentmonkey](../repos/violentmonkey-violentmonkey.md) | 6.0 | 9390 | JavaScript | userscripts-support, violentmonkey, webextensions |
 | [theme-next/hexo-theme-next](../repos/theme-next-hexo-theme-next.md) | 6.0 | 8194 | Stylus | hexo, hexo-theme, theme-next |
-| [langren1353/GM_script](../repos/langren1353-gm_script.md) | 6.0 | 6059 | JavaScript | gm-scripts, greasemonkey, tampermonkey |
-| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5581 | TypeScript | any-listen, music-player, nas |
-| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5122 | Vue | csharp, tai, wpf |
-| [keleus/BewlyCat](../repos/keleus-bewlycat.md) | 6.0 | 4886 | TypeScript | bewlybewly, bili, bilibili |
+| [langren1353/GM_script](../repos/langren1353-gm_script.md) | 6.0 | 6061 | JavaScript | gm-scripts, greasemonkey, tampermonkey |
+| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5624 | TypeScript | any-listen, music-player, nas |
+| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5142 | Rust | csharp, tai, wpf |
+| [keleus/BewlyCat](../repos/keleus-bewlycat.md) | 6.0 | 4903 | TypeScript | bewlybewly, bili, bilibili |
 | [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4295 | JavaScript | csdn, tampermonkey, userscript |
-| [NeverDecaf/chromium-web-store](../repos/neverdecaf-chromium-web-store.md) | 6.0 | 3398 | JavaScript | chrome-extension, chromium, ungoogled-chromium |
-| [BookerLiu/GeekDesk](../repos/bookerliu-geekdesk.md) | 6.0 | 2840 | C# | desktop-app, desktop-tool, geekdesk |
-| [next-theme/hexo-theme-next](../repos/next-theme-hexo-theme-next.md) | 6.0 | 2775 | JavaScript | hexo, hexo-theme, theme-next |
-| [ungoogled-software/ungoogled-chromium-windows](../repos/ungoogled-software-ungoogled-chromium-windows.md) | 6.0 | 2709 | Python | chromium, ungoogled-chromium, windows |
+| [NeverDecaf/chromium-web-store](../repos/neverdecaf-chromium-web-store.md) | 6.0 | 3400 | JavaScript | chrome-extension, chromium, ungoogled-chromium |
+| [BookerLiu/GeekDesk](../repos/bookerliu-geekdesk.md) | 6.0 | 2837 | C# | desktop-app, desktop-tool, geekdesk |
+| [next-theme/hexo-theme-next](../repos/next-theme-hexo-theme-next.md) | 6.0 | 2776 | JavaScript | hexo, hexo-theme, theme-next |
+| [ungoogled-software/ungoogled-chromium-windows](../repos/ungoogled-software-ungoogled-chromium-windows.md) | 6.0 | 2717 | Python | chromium, ungoogled-chromium, windows |
 | [tufu9441/maupassant-hexo](../repos/tufu9441-maupassant-hexo.md) | 6.0 | 2672 | SCSS | hexo, hexo-site, hexo-theme |
 | [Pintree-io/pintree](../repos/pintree-io-pintree.md) | 6.0 | 2591 | TypeScript | bookmark, directory, directory-website |
-| [vim/vim-win32-installer](../repos/vim-vim-win32-installer.md) | 6.0 | 2309 | NSIS | installer, vim, windows |
+| [vim/vim-win32-installer](../repos/vim-vim-win32-installer.md) | 6.0 | 2308 | NSIS | installer, vim, windows |
 | [Xatta-Trone/medium-parser-extension](../repos/xatta-trone-medium-parser-extension.md) | 6.0 | 1600 | JavaScript | medium, medium-article, medium-com |
-| [coolpace/V2EX_Polish](../repos/coolpace-v2ex_polish.md) | 6.0 | 1240 | TypeScript | extension, v2ex, v2ex-community |
-| [daizhige-org/daizhigev20](../repos/daizhige-org-daizhigev20.md) | 6.0 | 700 | HTML | china-history, chinese-classi, chinese-nlp |
+| [coolpace/V2EX_Polish](../repos/coolpace-v2ex_polish.md) | 6.0 | 1243 | TypeScript | extension, v2ex, v2ex-community |
+| [daizhige-org/daizhigev20](../repos/daizhige-org-daizhigev20.md) | 6.0 | 701 | HTML | china-history, chinese-classi, chinese-nlp |
 | [DualSubs/YouTube](../repos/dualsubs-youtube.md) | 6.0 | 546 | HTML | dual-subtitles, subtitles, youtube |
-| [ripienaar/free-for-dev](../repos/ripienaar-free-for-dev.md) | 5.5 | 146290 | HTML | awesome-list, free-for-developers |
-| [deepseek-ai/awesome-deepseek-integration](../repos/deepseek-ai-awesome-deepseek-integration.md) | 5.5 | 40236 | — | awesome, deepseek |
-| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36900 | Kotlin | android, shadowsocks |
-| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32456 | Python | openai, python |
-| [newsnext/newsnow](../repos/newsnext-newsnow.md) | 5.5 | 22802 | TypeScript | elegant, news |
-| [XIU2/Yuedu](../repos/xiu2-yuedu.md) | 5.5 | 12923 | — | legado, xiaoshuo |
-| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11468 | JavaScript | desktop-app, music-player |
-| [rwv/chinese-dos-games](../repos/rwv-chinese-dos-games.md) | 5.5 | 10388 | Python | dos, game |
-| [KenneyNL/Adobe-Alternatives](../repos/kenneynl-adobe-alternatives.md) | 5.5 | 10108 | — | alternatives, list |
+| [ripienaar/free-for-dev](../repos/ripienaar-free-for-dev.md) | 5.5 | 146465 | HTML | awesome-list, free-for-developers |
+| [deepseek-ai/awesome-deepseek-integration](../repos/deepseek-ai-awesome-deepseek-integration.md) | 5.5 | 40267 | — | awesome, deepseek |
+| [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36907 | Kotlin | android, shadowsocks |
+| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32446 | Python | openai, python |
+| [newsnext/newsnow](../repos/newsnext-newsnow.md) | 5.5 | 22827 | TypeScript | elegant, news |
+| [XIU2/Yuedu](../repos/xiu2-yuedu.md) | 5.5 | 12949 | — | legado, xiaoshuo |
+| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11466 | JavaScript | desktop-app, music-player |
+| [rwv/chinese-dos-games](../repos/rwv-chinese-dos-games.md) | 5.5 | 10386 | Python | dos, game |
+| [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md) | 5.5 | 10214 | Go | geosite, v2ray |
+| [KenneyNL/Adobe-Alternatives](../repos/kenneynl-adobe-alternatives.md) | 5.5 | 10110 | — | alternatives, list |
 | [imsyy/home](../repos/imsyy-home.md) | 5.5 | 4528 | Vue | home, homepage |
-| [tomasklaen/uosc](../repos/tomasklaen-uosc.md) | 5.5 | 3587 | Lua | mpv, mpv-script |
-| [Orz-3/mini](../repos/orz-3-mini.md) | 5.5 | 2214 | — | icon, mini |
-| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1788 | Python | ai, ilya-sutskever |
-| [aculix/bitplay](../repos/aculix-bitplay.md) | 5.5 | 1727 | Go | streaming-video, torrents |
+| [tomasklaen/uosc](../repos/tomasklaen-uosc.md) | 5.5 | 3597 | Lua | mpv, mpv-script |
+| [Orz-3/mini](../repos/orz-3-mini.md) | 5.5 | 2212 | — | icon, mini |
+| [Ojhaharsh/30u30](../repos/ojhaharsh-30u30.md) | 5.5 | 1789 | Python | ai, ilya-sutskever |
+| [aculix/bitplay](../repos/aculix-bitplay.md) | 5.5 | 1726 | Go | streaming-video, torrents |
 | [danny0838/content-farm-terminator](../repos/danny0838-content-farm-terminator.md) | 5.5 | 1417 | JavaScript | chrome-extension, firefox-addon |
-| [mattpocock/skills](../repos/mattpocock-skills.md) | 5.0 | 355046 | Shell | (none) |
-| [anomalyco/opencode](../repos/anomalyco-opencode.md) | 5.0 | 235229 | Rust | (none) |
-| [jackfrued/Python-100-Days](../repos/jackfrued-python-100-days.md) | 5.0 | 188223 | Jupyter Notebook | (none) |
-| [msitarzewski/agency-agents](../repos/msitarzewski-agency-agents.md) | 5.0 | 177263 | Shell | (none) |
-| [anthropics/claude-code](../repos/anthropics-claude-code.md) | 5.0 | 160090 | TypeScript | (none) |
-| [ytdl-org/youtube-dl](../repos/ytdl-org-youtube-dl.md) | 5.0 | 141835 | Python | (none) |
-| [openai/codex](../repos/openai-codex.md) | 5.0 | 139605 | Rust | (none) |
-| [pbakaus/impeccable](../repos/pbakaus-impeccable.md) | 5.0 | 129480 | Rust | (none) |
-| [ruanyf/weekly](../repos/ruanyf-weekly.md) | 5.0 | 110881 | — | (none) |
-| [pingdotgg/t3code](../repos/pingdotgg-t3code.md) | 5.0 | 108227 | TypeScript | (none) |
-| [deepseek-ai/DeepSeek-V3](../repos/deepseek-ai-deepseek-v3.md) | 5.0 | 105052 | Python | (none) |
-| [deepseek-ai/DeepSeek-R1](../repos/deepseek-ai-deepseek-r1.md) | 5.0 | 92109 | — | (none) |
-| [abi/screenshot-to-code](../repos/abi-screenshot-to-code.md) | 5.0 | 81892 | Python | (none) |
-| [PKUFlyingPig/cs-self-learning](../repos/pkuflyingpig-cs-self-learning.md) | 5.0 | 77133 | HTML | (none) |
-| [python/cpython](../repos/python-cpython.md) | 5.0 | 76925 | Python | (none) |
-| [CompVis/stable-diffusion](../repos/compvis-stable-diffusion.md) | 5.0 | 73632 | Jupyter Notebook | (none) |
-| [cline/cline](../repos/cline-cline.md) | 5.0 | 72292 | TypeScript | (none) |
-| [ChrisTitusTech/winutil](../repos/christitustech-winutil.md) | 5.0 | 68596 | PowerShell | (none) |
-| [emilkowalski/skills](../repos/emilkowalski-skills.md) | 5.0 | 67320 | Markdown | (none) |
-| [multica-ai/multica](../repos/multica-ai-multica.md) | 5.0 | 61304 | Go | (none) |
-| [adam-p/markdown-here](../repos/adam-p-markdown-here.md) | 5.0 | 60230 | JavaScript | (none) |
-| [soimort/you-get](../repos/soimort-you-get.md) | 5.0 | 56835 | Python | (none) |
-| [lllyasviel/Fooocus](../repos/lllyasviel-fooocus.md) | 5.0 | 54145 | Python | (none) |
-| [MetaCubeX/ClashMetaForAndroid](../repos/metacubex-clashmetaforandroid.md) | 5.0 | 51986 | Kotlin | (none) |
-| [zhongyang219/TrafficMonitor](../repos/zhongyang219-trafficmonitor.md) | 5.0 | 47452 | C++ | (none) |
-| [gedoor/legado](../repos/gedoor-legado.md) | 5.0 | 47434 | Kotlin | (none) |
-| [zbezj/HEU_KMS_Activator](../repos/zbezj-heu_kms_activator.md) | 5.0 | 45086 | — | (none) |
-| [QSCTech/zju-icicles](../repos/qsctech-zju-icicles.md) | 5.0 | 41579 | HTML | (none) |
-| [SagerNet/sing-box](../repos/sagernet-sing-box.md) | 5.0 | 41187 | Go | (none) |
-| [zai-org/ChatGLM-6B](../repos/zai-org-chatglm-6b.md) | 5.0 | 40795 | Python | (none) |
-| [wg/wrk](../repos/wg-wrk.md) | 5.0 | 40421 | C | (none) |
-| [karpathy/LLM101n](../repos/karpathy-llm101n.md) | 5.0 | 37491 | — | (none) |
-| [jqlang/jq](../repos/jqlang-jq.md) | 5.0 | 36646 | C | jq |
-| [valinet/ExplorerPatcher](../repos/valinet-explorerpatcher.md) | 5.0 | 34609 | C | (none) |
-| [chenfei-wu/TaskMatrix](../repos/chenfei-wu-taskmatrix.md) | 5.0 | 33850 | Python | (none) |
-| [linexjlin/GPTs](../repos/linexjlin-gpts.md) | 5.0 | 32001 | — | (none) |
-| [meta-llama/llama3](../repos/meta-llama-llama3.md) | 5.0 | 29106 | Python | (none) |
-| [blackmatrix7/ios_rule_script](../repos/blackmatrix7-ios_rule_script.md) | 5.0 | 28789 | JavaScript | (none) |
+| [mattpocock/skills](../repos/mattpocock-skills.md) | 5.0 | 357218 | Shell | (none) |
+| [anomalyco/opencode](../repos/anomalyco-opencode.md) | 5.0 | 236168 | Rust | (none) |
+| [jackfrued/Python-100-Days](../repos/jackfrued-python-100-days.md) | 5.0 | 188228 | Jupyter Notebook | (none) |
+| [msitarzewski/agency-agents](../repos/msitarzewski-agency-agents.md) | 5.0 | 177955 | Shell | (none) |
+| [anthropics/claude-code](../repos/anthropics-claude-code.md) | 5.0 | 160399 | TypeScript | (none) |
+| [ytdl-org/youtube-dl](../repos/ytdl-org-youtube-dl.md) | 5.0 | 141858 | Python | (none) |
+| [openai/codex](../repos/openai-codex.md) | 5.0 | 140006 | Rust | (none) |
+| [pbakaus/impeccable](../repos/pbakaus-impeccable.md) | 5.0 | 130774 | Rust | (none) |
+| [pingdotgg/t3code](../repos/pingdotgg-t3code.md) | 5.0 | 111555 | TypeScript | (none) |
+| [ruanyf/weekly](../repos/ruanyf-weekly.md) | 5.0 | 111280 | — | (none) |
+| [deepseek-ai/DeepSeek-V3](../repos/deepseek-ai-deepseek-v3.md) | 5.0 | 105058 | Python | (none) |
+| [deepseek-ai/DeepSeek-R1](../repos/deepseek-ai-deepseek-r1.md) | 5.0 | 92118 | — | (none) |
+| [abi/screenshot-to-code](../repos/abi-screenshot-to-code.md) | 5.0 | 81935 | Python | (none) |
+| [PKUFlyingPig/cs-self-learning](../repos/pkuflyingpig-cs-self-learning.md) | 5.0 | 77161 | HTML | (none) |
+| [python/cpython](../repos/python-cpython.md) | 5.0 | 76867 | Python | (none) |
+| [CompVis/stable-diffusion](../repos/compvis-stable-diffusion.md) | 5.0 | 73633 | Jupyter Notebook | (none) |
+| [cline/cline](../repos/cline-cline.md) | 5.0 | 72346 | TypeScript | (none) |
+| [ChrisTitusTech/winutil](../repos/christitustech-winutil.md) | 5.0 | 69026 | PowerShell | (none) |
+| [emilkowalski/skills](../repos/emilkowalski-skills.md) | 5.0 | 68058 | Markdown | (none) |
+| [multica-ai/multica](../repos/multica-ai-multica.md) | 5.0 | 61762 | Go | (none) |
+| [adam-p/markdown-here](../repos/adam-p-markdown-here.md) | 5.0 | 60225 | JavaScript | (none) |
+| [soimort/you-get](../repos/soimort-you-get.md) | 5.0 | 56830 | Python | (none) |
+| [lllyasviel/Fooocus](../repos/lllyasviel-fooocus.md) | 5.0 | 54150 | Python | (none) |
+| [MetaCubeX/ClashMetaForAndroid](../repos/metacubex-clashmetaforandroid.md) | 5.0 | 52220 | Kotlin | (none) |
+| [zhongyang219/TrafficMonitor](../repos/zhongyang219-trafficmonitor.md) | 5.0 | 47473 | C++ | (none) |
+| [gedoor/legado](../repos/gedoor-legado.md) | 5.0 | 47455 | Kotlin | (none) |
+| [zbezj/HEU_KMS_Activator](../repos/zbezj-heu_kms_activator.md) | 5.0 | 45164 | — | (none) |
+| [QSCTech/zju-icicles](../repos/qsctech-zju-icicles.md) | 5.0 | 41594 | HTML | (none) |
+| [SagerNet/sing-box](../repos/sagernet-sing-box.md) | 5.0 | 41292 | Go | (none) |
+| [zai-org/ChatGLM-6B](../repos/zai-org-chatglm-6b.md) | 5.0 | 40796 | Python | (none) |
+| [wg/wrk](../repos/wg-wrk.md) | 5.0 | 40416 | C | (none) |
+| [karpathy/LLM101n](../repos/karpathy-llm101n.md) | 5.0 | 37492 | — | (none) |
+| [jqlang/jq](../repos/jqlang-jq.md) | 5.0 | 36539 | C | jq |
+| [valinet/ExplorerPatcher](../repos/valinet-explorerpatcher.md) | 5.0 | 34623 | C | (none) |
+| [chenfei-wu/TaskMatrix](../repos/chenfei-wu-taskmatrix.md) | 5.0 | 33848 | Python | (none) |
+| [linexjlin/GPTs](../repos/linexjlin-gpts.md) | 5.0 | 31995 | — | (none) |
+| [meta-llama/llama3](../repos/meta-llama-llama3.md) | 5.0 | 29107 | Python | (none) |
+| [blackmatrix7/ios_rule_script](../repos/blackmatrix7-ios_rule_script.md) | 5.0 | 28785 | JavaScript | (none) |
 | [microsoft/cascadia-code](../repos/microsoft-cascadia-code.md) | 5.0 | 27984 | Python | (none) |
-| [Dujltqzv/Some-Many-Books](../repos/dujltqzv-some-many-books.md) | 5.0 | 27632 | — | (none) |
-| [philc/vimium](../repos/philc-vimium.md) | 5.0 | 27181 | JavaScript | (none) |
-| [Vision-CAIR/MiniGPT-4](../repos/vision-cair-minigpt-4.md) | 5.0 | 25527 | Python | (none) |
-| [op7418/Humanizer-zh](../repos/op7418-humanizer-zh.md) | 5.0 | 25395 | Python | (none) |
-| [Gar-b-age/CookLikeHOC](../repos/gar-b-age-cooklikehoc.md) | 5.0 | 24942 | JavaScript | (none) |
-| [leiurayer/downkyi](../repos/leiurayer-downkyi.md) | 5.0 | 24291 | — | (none) |
-| [dracula/dracula-theme](../repos/dracula-dracula-theme.md) | 5.0 | 23634 | — | (none) |
-| [ntdevlabs/tiny11builder](../repos/ntdevlabs-tiny11builder.md) | 5.0 | 23134 | C# | (none) |
-| [FelisCatus/SwitchyOmega](../repos/feliscatus-switchyomega.md) | 5.0 | 22591 | CoffeeScript | (none) |
-| [Chuyu-Team/Dism-Multi-language](../repos/chuyu-team-dism-multi-language.md) | 5.0 | 20972 | HTML | (none) |
-| [BluePointLilac/ContextMenuManager](../repos/bluepointlilac-contextmenumanager.md) | 5.0 | 20607 | C# | (none) |
-| [programthink/books](../repos/programthink-books.md) | 5.0 | 20576 | — | (none) |
-| [googlehosts/hosts](../repos/googlehosts-hosts.md) | 5.0 | 20505 | — | hosts |
-| [sandboxie-plus/Sandboxie](../repos/sandboxie-plus-sandboxie.md) | 5.0 | 20382 | C++ | (none) |
-| [ruanyf/jstraining](../repos/ruanyf-jstraining.md) | 5.0 | 20042 | — | (none) |
-| [KaringX/karing](../repos/karingx-karing.md) | 5.0 | 16746 | Dart | (none) |
-| [zhaoolee/ChineseBQB](../repos/zhaoolee-chinesebqb.md) | 5.0 | 16698 | TypeScript | (none) |
-| [clsid2/mpc-hc](../repos/clsid2-mpc-hc.md) | 5.0 | 16467 | C++ | (none) |
+| [Dujltqzv/Some-Many-Books](../repos/dujltqzv-some-many-books.md) | 5.0 | 27860 | — | (none) |
+| [philc/vimium](../repos/philc-vimium.md) | 5.0 | 27189 | JavaScript | (none) |
+| [op7418/Humanizer-zh](../repos/op7418-humanizer-zh.md) | 5.0 | 25576 | Python | (none) |
+| [Vision-CAIR/MiniGPT-4](../repos/vision-cair-minigpt-4.md) | 5.0 | 25528 | Python | (none) |
+| [Gar-b-age/CookLikeHOC](../repos/gar-b-age-cooklikehoc.md) | 5.0 | 24947 | JavaScript | (none) |
+| [leiurayer/downkyi](../repos/leiurayer-downkyi.md) | 5.0 | 24287 | — | (none) |
+| [dracula/dracula-theme](../repos/dracula-dracula-theme.md) | 5.0 | 23629 | — | (none) |
+| [ntdevlabs/tiny11builder](../repos/ntdevlabs-tiny11builder.md) | 5.0 | 23221 | C# | (none) |
+| [FelisCatus/SwitchyOmega](../repos/feliscatus-switchyomega.md) | 5.0 | 22596 | CoffeeScript | (none) |
+| [Chuyu-Team/Dism-Multi-language](../repos/chuyu-team-dism-multi-language.md) | 5.0 | 20988 | HTML | (none) |
+| [BluePointLilac/ContextMenuManager](../repos/bluepointlilac-contextmenumanager.md) | 5.0 | 20621 | C# | (none) |
+| [programthink/books](../repos/programthink-books.md) | 5.0 | 20584 | — | (none) |
+| [googlehosts/hosts](../repos/googlehosts-hosts.md) | 5.0 | 20500 | — | hosts |
+| [sandboxie-plus/Sandboxie](../repos/sandboxie-plus-sandboxie.md) | 5.0 | 20421 | C++ | (none) |
+| [ruanyf/jstraining](../repos/ruanyf-jstraining.md) | 5.0 | 20040 | — | (none) |
+| [KaringX/karing](../repos/karingx-karing.md) | 5.0 | 16801 | Dart | (none) |
+| [zhaoolee/ChineseBQB](../repos/zhaoolee-chinesebqb.md) | 5.0 | 16701 | TypeScript | (none) |
+| [clsid2/mpc-hc](../repos/clsid2-mpc-hc.md) | 5.0 | 16492 | C++ | (none) |
 | [meta-llama/codellama](../repos/meta-llama-codellama.md) | 5.0 | 16178 | Python | (none) |
-| [ruanyf/free-books](../repos/ruanyf-free-books.md) | 5.0 | 16116 | — | (none) |
+| [ruanyf/free-books](../repos/ruanyf-free-books.md) | 5.0 | 16112 | — | (none) |
 | [jobbole/awesome-programming-books](../repos/jobbole-awesome-programming-books.md) | 5.0 | 15635 | — | (none) |
-| [CodebuffAI/freebuff](../repos/codebuffai-freebuff.md) | 5.0 | 15033 | TypeScript | (none) |
-| [petergyang/no-ai-slop](../repos/petergyang-no-ai-slop.md) | 5.0 | 14368 | Python | (none) |
-| [programthink/zhao](../repos/programthink-zhao.md) | 5.0 | 14193 | Python | (none) |
-| [CyberCommy/geektime-books](../repos/cybercommy-geektime-books.md) | 5.0 | 13501 | — | (none) |
-| [tw93/Kami](../repos/tw93-kami.md) | 5.0 | 12879 | HTML | (none) |
-| [AnInsomniacy/rayburst](../repos/aninsomniacy-rayburst.md) | 5.0 | 12122 | TypeScript | (none) |
-| [FluentRead/FluentRead](../repos/fluentread-fluentread.md) | 5.0 | 11642 | TypeScript | (none) |
-| [hectorqin/reader](../repos/hectorqin-reader.md) | 5.0 | 11134 | TypeScript | (none) |
+| [CodebuffAI/freebuff](../repos/codebuffai-freebuff.md) | 5.0 | 15136 | TypeScript | (none) |
+| [petergyang/no-ai-slop](../repos/petergyang-no-ai-slop.md) | 5.0 | 14401 | Python | (none) |
+| [programthink/zhao](../repos/programthink-zhao.md) | 5.0 | 14186 | Python | (none) |
+| [CyberCommy/geektime-books](../repos/cybercommy-geektime-books.md) | 5.0 | 13510 | — | (none) |
+| [tw93/Kami](../repos/tw93-kami.md) | 5.0 | 12894 | HTML | (none) |
+| [AnInsomniacy/rayburst](../repos/aninsomniacy-rayburst.md) | 5.0 | 12175 | TypeScript | (none) |
+| [FluentRead/FluentRead](../repos/fluentread-fluentread.md) | 5.0 | 11715 | TypeScript | (none) |
+| [hectorqin/reader](../repos/hectorqin-reader.md) | 5.0 | 11140 | TypeScript | (none) |
 | [Yu9191/wloc](../repos/yu9191-wloc.md) | 5.0 | 11020 | JavaScript | (none) |
-| [cxasm/notepad--](../repos/cxasm-notepad.md) | 5.0 | 10833 | C++ | (none) |
-| [ziahamza/webui-aria2](../repos/ziahamza-webui-aria2.md) | 5.0 | 10353 | JavaScript | (none) |
-| [funstory-ai/BabelDOC](../repos/funstory-ai-babeldoc.md) | 5.0 | 10010 | Rust | (none) |
-| [rooktwo/rectg](../repos/rooktwo-rectg.md) | 5.0 | 9685 | Python | telegram |
-| [felixse/FluentTerminal](../repos/felixse-fluentterminal.md) | 5.0 | 9593 | C# | (none) |
-| [Nevcairiel/LAVFilters](../repos/nevcairiel-lavfilters.md) | 5.0 | 9321 | C++ | (none) |
-| [getsurfboard/surfboard](../repos/getsurfboard-surfboard.md) | 5.0 | 8793 | — | (none) |
-| [nashsu/FreeAskInternet](../repos/nashsu-freeaskinternet.md) | 5.0 | 8727 | Python | (none) |
-| [zgwl/chinese-buy-us-stock-guide](../repos/zgwl-chinese-buy-us-stock-guide.md) | 5.0 | 8622 | — | (none) |
-| [rime/weasel](../repos/rime-weasel.md) | 5.0 | 8615 | C++ | (none) |
-| [lijigang/ljg-skills](../repos/lijigang-ljg-skills.md) | 5.0 | 7930 | TypeScript | (none) |
-| [Moriafly/SaltPlayerSource](../repos/moriafly-saltplayersource.md) | 5.0 | 7872 | — | (none) |
-| [kska32/ebooks](../repos/kska32-ebooks.md) | 5.0 | 7643 | JavaScript | (none) |
-| [Cenmrev/V2RayX](../repos/cenmrev-v2rayx.md) | 5.0 | 7595 | Objective-C | (none) |
-| [xM4ddy/OFGB](../repos/xm4ddy-ofgb.md) | 5.0 | 7515 | C# | (none) |
-| [luolangaga/tubatools](../repos/luolangaga-tubatools.md) | 5.0 | 7116 | C# | (none) |
-| [Tatsu-syo/noMeiryoUI](../repos/tatsu-syo-nomeiryoui.md) | 5.0 | 6848 | C++ | (none) |
-| [twostraws/SwiftUI-Agent-Skill](../repos/twostraws-swiftui-agent-skill.md) | 5.0 | 6812 | — | (none) |
-| [OpenMinis/OpenMinis](../repos/openminis-openminis.md) | 5.0 | 6808 | Swift | (none) |
-| [deepseek-ai/awesome-deepseek-agent](../repos/deepseek-ai-awesome-deepseek-agent.md) | 5.0 | 6553 | — | (none) |
-| [MetaCubeX/ClashX.Meta](../repos/metacubex-clashx-meta.md) | 5.0 | 6416 | — | (none) |
-| [rileytestut/Delta](../repos/rileytestut-delta.md) | 5.0 | 6330 | Swift | (none) |
+| [cxasm/notepad--](../repos/cxasm-notepad.md) | 5.0 | 10843 | C++ | (none) |
+| [ziahamza/webui-aria2](../repos/ziahamza-webui-aria2.md) | 5.0 | 10352 | JavaScript | (none) |
+| [funstory-ai/BabelDOC](../repos/funstory-ai-babeldoc.md) | 5.0 | 10025 | Rust | (none) |
+| [rooktwo/rectg](../repos/rooktwo-rectg.md) | 5.0 | 9697 | Python | telegram |
+| [felixse/FluentTerminal](../repos/felixse-fluentterminal.md) | 5.0 | 9594 | C# | (none) |
+| [Nevcairiel/LAVFilters](../repos/nevcairiel-lavfilters.md) | 5.0 | 9324 | C++ | (none) |
+| [getsurfboard/surfboard](../repos/getsurfboard-surfboard.md) | 5.0 | 8798 | — | (none) |
+| [nashsu/FreeAskInternet](../repos/nashsu-freeaskinternet.md) | 5.0 | 8724 | Python | (none) |
+| [rime/weasel](../repos/rime-weasel.md) | 5.0 | 8681 | C++ | (none) |
+| [zgwl/chinese-buy-us-stock-guide](../repos/zgwl-chinese-buy-us-stock-guide.md) | 5.0 | 8632 | — | (none) |
+| [lijigang/ljg-skills](../repos/lijigang-ljg-skills.md) | 5.0 | 7945 | TypeScript | (none) |
+| [Moriafly/SaltPlayerSource](../repos/moriafly-saltplayersource.md) | 5.0 | 7911 | — | (none) |
+| [kska32/ebooks](../repos/kska32-ebooks.md) | 5.0 | 7646 | JavaScript | (none) |
+| [Cenmrev/V2RayX](../repos/cenmrev-v2rayx.md) | 5.0 | 7596 | Objective-C | (none) |
+| [xM4ddy/OFGB](../repos/xm4ddy-ofgb.md) | 5.0 | 7517 | C# | (none) |
+| [luolangaga/tubatools](../repos/luolangaga-tubatools.md) | 5.0 | 7174 | C# | (none) |
+| [Tatsu-syo/noMeiryoUI](../repos/tatsu-syo-nomeiryoui.md) | 5.0 | 6852 | C++ | (none) |
+| [OpenMinis/OpenMinis](../repos/openminis-openminis.md) | 5.0 | 6841 | Swift | (none) |
+| [twostraws/SwiftUI-Agent-Skill](../repos/twostraws-swiftui-agent-skill.md) | 5.0 | 6823 | — | (none) |
+| [deepseek-ai/awesome-deepseek-agent](../repos/deepseek-ai-awesome-deepseek-agent.md) | 5.0 | 6563 | — | (none) |
+| [MetaCubeX/ClashX.Meta](../repos/metacubex-clashx-meta.md) | 5.0 | 6424 | — | (none) |
+| [rileytestut/Delta](../repos/rileytestut-delta.md) | 5.0 | 6336 | Swift | (none) |
 | [zu1k/book-searcher](../repos/zu1k-book-searcher.md) | 5.0 | 6287 | TypeScript | (none) |
-| [fmz200/wool_scripts](../repos/fmz200-wool_scripts.md) | 5.0 | 6244 | Vim Snippet | (none) |
-| [felixonmars/dnsmasq-china-list](../repos/felixonmars-dnsmasq-china-list.md) | 5.0 | 6172 | Ruby | (none) |
-| [mattpocock/dictionary-of-ai-coding](../repos/mattpocock-dictionary-of-ai-coding.md) | 5.0 | 5996 | TypeScript | (none) |
-| [kuafuai/DevOpsGPT](../repos/kuafuai-devopsgpt.md) | 5.0 | 5970 | HTML | (none) |
-| [MetaCubeX/meta-rules-dat](../repos/metacubex-meta-rules-dat.md) | 5.0 | 5938 | Shell | (none) |
-| [w37fhy/QuantumultX](../repos/w37fhy-quantumultx.md) | 5.0 | 5920 | JavaScript | (none) |
-| [laylavish/uBlockOrigin-HUGE-AI-Blocklist](../repos/laylavish-ublockorigin-huge-ai-blocklist.md) | 5.0 | 5895 | — | (none) |
-| [LOWERTOP/Shadowrocket](../repos/lowertop-shadowrocket.md) | 5.0 | 5736 | HTML | shadowrocket |
-| [chavyleung/scripts](../repos/chavyleung-scripts.md) | 5.0 | 5533 | JavaScript | boxjs |
-| [luestr/ProxyResource](../repos/luestr-proxyresource.md) | 5.0 | 5250 | Vim Snippet | (none) |
-| [rime/home](../repos/rime-home.md) | 5.0 | 5050 | HTML | (none) |
-| [2dust/clashN](../repos/2dust-clashn.md) | 5.0 | 4943 | C# | (none) |
-| [Aleksoid1978/MPC-BE](../repos/aleksoid1978-mpc-be.md) | 5.0 | 4866 | C | (none) |
-| [benjitaylor/skills](../repos/benjitaylor-skills.md) | 5.0 | 4784 | TypeScript | (none) |
-| [hardbeat920/monocode](../repos/hardbeat920-monocode.md) | 5.0 | 4516 | Rust | (none) |
-| [Orz-3/QuantumultX](../repos/orz-3-quantumultx.md) | 5.0 | 4498 | JavaScript | (none) |
-| [herdrdev/herdr-app](../repos/herdrdev-herdr-app.md) | 5.0 | 4306 | Rust | (none) |
-| [app2smile/rules](../repos/app2smile-rules.md) | 5.0 | 4193 | JavaScript | (none) |
-| [stackia/best-windows-apps](../repos/stackia-best-windows-apps.md) | 5.0 | 4176 | — | (none) |
-| [freestylefly/CodexGuide](../repos/freestylefly-codexguide.md) | 5.0 | 4127 | TypeScript | (none) |
-| [shishan100/Java-Interview-Advanced](../repos/shishan100-java-interview-advanced.md) | 5.0 | 4120 | HTML | (none) |
-| [younghz/Markdown](../repos/younghz-markdown.md) | 5.0 | 4063 | — | markdown |
-| [gaboolic/rime-frost](../repos/gaboolic-rime-frost.md) | 5.0 | 3937 | Python | (none) |
-| [Script-Hub-Org/Script-Hub](../repos/script-hub-org-script-hub.md) | 5.0 | 3931 | JavaScript | (none) |
+| [fmz200/wool_scripts](../repos/fmz200-wool_scripts.md) | 5.0 | 6251 | Vim Snippet | (none) |
+| [felixonmars/dnsmasq-china-list](../repos/felixonmars-dnsmasq-china-list.md) | 5.0 | 6171 | Ruby | (none) |
+| [mattpocock/dictionary-of-ai-coding](../repos/mattpocock-dictionary-of-ai-coding.md) | 5.0 | 6028 | TypeScript | (none) |
+| [kuafuai/DevOpsGPT](../repos/kuafuai-devopsgpt.md) | 5.0 | 5971 | HTML | (none) |
+| [MetaCubeX/meta-rules-dat](../repos/metacubex-meta-rules-dat.md) | 5.0 | 5963 | Go | (none) |
+| [w37fhy/QuantumultX](../repos/w37fhy-quantumultx.md) | 5.0 | 5921 | JavaScript | (none) |
+| [laylavish/uBlockOrigin-HUGE-AI-Blocklist](../repos/laylavish-ublockorigin-huge-ai-blocklist.md) | 5.0 | 5899 | — | (none) |
+| [LOWERTOP/Shadowrocket](../repos/lowertop-shadowrocket.md) | 5.0 | 5765 | HTML | shadowrocket |
+| [chavyleung/scripts](../repos/chavyleung-scripts.md) | 5.0 | 5535 | JavaScript | boxjs |
+| [luestr/ProxyResource](../repos/luestr-proxyresource.md) | 5.0 | 5262 | Vim Snippet | (none) |
+| [rime/home](../repos/rime-home.md) | 5.0 | 5053 | HTML | (none) |
+| [2dust/clashN](../repos/2dust-clashn.md) | 5.0 | 4941 | C# | (none) |
+| [Aleksoid1978/MPC-BE](../repos/aleksoid1978-mpc-be.md) | 5.0 | 4883 | C | (none) |
+| [benjitaylor/skills](../repos/benjitaylor-skills.md) | 5.0 | 4806 | TypeScript | (none) |
+| [hardbeat920/monocode](../repos/hardbeat920-monocode.md) | 5.0 | 4548 | Rust | (none) |
+| [Orz-3/QuantumultX](../repos/orz-3-quantumultx.md) | 5.0 | 4495 | JavaScript | (none) |
+| [herdrdev/herdr-app](../repos/herdrdev-herdr-app.md) | 5.0 | 4355 | Rust | (none) |
+| [app2smile/rules](../repos/app2smile-rules.md) | 5.0 | 4195 | JavaScript | (none) |
+| [stackia/best-windows-apps](../repos/stackia-best-windows-apps.md) | 5.0 | 4174 | — | (none) |
+| [freestylefly/CodexGuide](../repos/freestylefly-codexguide.md) | 5.0 | 4144 | TypeScript | (none) |
+| [shishan100/Java-Interview-Advanced](../repos/shishan100-java-interview-advanced.md) | 5.0 | 4118 | HTML | (none) |
+| [younghz/Markdown](../repos/younghz-markdown.md) | 5.0 | 4066 | — | markdown |
+| [gaboolic/rime-frost](../repos/gaboolic-rime-frost.md) | 5.0 | 3943 | Python | (none) |
+| [Script-Hub-Org/Script-Hub](../repos/script-hub-org-script-hub.md) | 5.0 | 3937 | JavaScript | (none) |
 | [ssnhd/rime](../repos/ssnhd-rime.md) | 5.0 | 3527 | Lua | (none) |
 | [corbt/agent.exe](../repos/corbt-agent-exe.md) | 5.0 | 3456 | TypeScript | (none) |
 | [deezertidal/QuantumultX-Rewrite](../repos/deezertidal-quantumultx-rewrite.md) | 5.0 | 3347 | JavaScript | (none) |
-| [trojan-gfw/igniter](../repos/trojan-gfw-igniter.md) | 5.0 | 3268 | Java | (none) |
+| [trojan-gfw/igniter](../repos/trojan-gfw-igniter.md) | 5.0 | 3269 | Java | (none) |
 | [crossutility/Quantumult-X](../repos/crossutility-quantumult-x.md) | 5.0 | 3222 | JavaScript | (none) |
 | [taxigps/xbmc-addons-chinese](../repos/taxigps-xbmc-addons-chinese.md) | 5.0 | 3204 | Python | (none) |
-| [yujitach/MenuMeters](../repos/yujitach-menumeters.md) | 5.0 | 3098 | Objective-C | (none) |
+| [yujitach/MenuMeters](../repos/yujitach-menumeters.md) | 5.0 | 3099 | Objective-C | (none) |
 | [polymorphicshade/NewPipe](../repos/polymorphicshade-newpipe.md) | 5.0 | 3079 | Java | (none) |
-| [ExclaveNetwork/Exclave](../repos/exclavenetwork-exclave.md) | 5.0 | 3046 | Kotlin | (none) |
-| [leigest519/ScreenCoder](../repos/leigest519-screencoder.md) | 5.0 | 3027 | Python | (none) |
-| [qianguyihao/blog-list](../repos/qianguyihao-blog-list.md) | 5.0 | 2848 | — | (none) |
-| [btpf/Alexandria](../repos/btpf-alexandria.md) | 5.0 | 2724 | TypeScript | (none) |
-| [Bistutu/GoMusic](../repos/bistutu-gomusic.md) | 5.0 | 2606 | Go | (none) |
-| [RanKKI/LawRefBook](../repos/rankki-lawrefbook.md) | 5.0 | 2485 | Swift | (none) |
-| [xinggsf/Adblock-Plus-Rule](../repos/xinggsf-adblock-plus-rule.md) | 5.0 | 2414 | Batchfile | (none) |
+| [ExclaveNetwork/Exclave](../repos/exclavenetwork-exclave.md) | 5.0 | 3057 | Kotlin | (none) |
+| [leigest519/ScreenCoder](../repos/leigest519-screencoder.md) | 5.0 | 3025 | Python | (none) |
+| [qianguyihao/blog-list](../repos/qianguyihao-blog-list.md) | 5.0 | 2850 | — | (none) |
+| [btpf/Alexandria](../repos/btpf-alexandria.md) | 5.0 | 2723 | TypeScript | (none) |
+| [Bistutu/GoMusic](../repos/bistutu-gomusic.md) | 5.0 | 2611 | Go | (none) |
+| [RanKKI/LawRefBook](../repos/rankki-lawrefbook.md) | 5.0 | 2486 | Swift | (none) |
+| [xinggsf/Adblock-Plus-Rule](../repos/xinggsf-adblock-plus-rule.md) | 5.0 | 2416 | Batchfile | (none) |
 | [loc567/loc567](../repos/loc567-loc567.md) | 5.0 | 2342 | C | (none) |
 | [zhaoolee/StarsAndClown](../repos/zhaoolee-starsandclown.md) | 5.0 | 2319 | Python | (none) |
 | [adirh3/Fluent-Search](../repos/adirh3-fluent-search.md) | 5.0 | 2247 | C# | (none) |
-| [bin392328206/six-finger](../repos/bin392328206-six-finger.md) | 5.0 | 2152 | Java | (none) |
-| [datacurve-ai/deep-swe](../repos/datacurve-ai-deep-swe.md) | 5.0 | 1960 | Python | (none) |
-| [flaresocialapp/Flare](../repos/flaresocialapp-flare.md) | 5.0 | 1848 | Kotlin | (none) |
+| [bin392328206/six-finger](../repos/bin392328206-six-finger.md) | 5.0 | 2151 | Java | (none) |
+| [datacurve-ai/deep-swe](../repos/datacurve-ai-deep-swe.md) | 5.0 | 1961 | Python | (none) |
+| [flaresocialapp/Flare](../repos/flaresocialapp-flare.md) | 5.0 | 1855 | Kotlin | (none) |
 | [justlovemaki/CloudFlare-AI-Insight-Daily](../repos/justlovemaki-cloudflare-ai-insight-daily.md) | 5.0 | 1838 | JavaScript | aicoding |
-| [zstmfhy/zlibrary-to-notebooklm](../repos/zstmfhy-zlibrary-to-notebooklm.md) | 5.0 | 1803 | Python | (none) |
+| [zstmfhy/zlibrary-to-notebooklm](../repos/zstmfhy-zlibrary-to-notebooklm.md) | 5.0 | 1804 | Python | (none) |
 | [KoriIku/luxirty-search](../repos/koriiku-luxirty-search.md) | 5.0 | 1664 | CSS | (none) |
-| [anytls/anytls-go](../repos/anytls-anytls-go.md) | 5.0 | 1617 | Go | (none) |
+| [anytls/anytls-go](../repos/anytls-anytls-go.md) | 5.0 | 1620 | Go | (none) |
 | [kaich/Yuedu](../repos/kaich-yuedu.md) | 5.0 | 1583 | — | (none) |
 | [bumingbaipod/podcast](../repos/bumingbaipod-podcast.md) | 5.0 | 1557 | — | (none) |
-| [op7418/guizang-s-prompt](../repos/op7418-guizang-s-prompt.md) | 5.0 | 1534 | HTML | (none) |
-| [wongdean/rime-settings](../repos/wongdean-rime-settings.md) | 5.0 | 1498 | Lua | rime |
+| [op7418/guizang-s-prompt](../repos/op7418-guizang-s-prompt.md) | 5.0 | 1539 | HTML | (none) |
+| [wongdean/rime-settings](../repos/wongdean-rime-settings.md) | 5.0 | 1497 | Lua | rime |
 | [devv-ai/devv](../repos/devv-ai-devv.md) | 5.0 | 1489 | — | (none) |
-| [ruanyf/reading-list](../repos/ruanyf-reading-list.md) | 5.0 | 1413 | — | (none) |
-| [threerocks/sweety-handdraw-video](../repos/threerocks-sweety-handdraw-video.md) | 5.0 | 1408 | Python | (none) |
-| [SplashtopInc/winstall](../repos/splashtopinc-winstall.md) | 5.0 | 1404 | JavaScript | (none) |
+| [threerocks/sweety-handdraw-video](../repos/threerocks-sweety-handdraw-video.md) | 5.0 | 1416 | Python | (none) |
+| [ruanyf/reading-list](../repos/ruanyf-reading-list.md) | 5.0 | 1412 | — | (none) |
+| [SplashtopInc/winstall](../repos/splashtopinc-winstall.md) | 5.0 | 1405 | JavaScript | (none) |
 | [microsoft/win32-app-isolation](../repos/microsoft-win32-app-isolation.md) | 5.0 | 1307 | — | (none) |
 | [Biliverse/Universe](../repos/biliverse-universe.md) | 5.0 | 1239 | — | bilibili |
-| [ViggoZ/producthunt-daily-hot](../repos/viggoz-producthunt-daily-hot.md) | 5.0 | 1024 | Python | producthunt |
+| [ViggoZ/producthunt-daily-hot](../repos/viggoz-producthunt-daily-hot.md) | 5.0 | 1026 | Python | producthunt |
 | [pengan1987/computer-museum-dnbwg](../repos/pengan1987-computer-museum-dnbwg.md) | 5.0 | 991 | JavaScript | (none) |
 | [kargisimos/offensive-bookmarks](../repos/kargisimos-offensive-bookmarks.md) | 5.0 | 918 | HTML | (none) |
-| [kevintngo/looseleaf](../repos/kevintngo-looseleaf.md) | 5.0 | 873 | TypeScript | (none) |
+| [kevintngo/looseleaf](../repos/kevintngo-looseleaf.md) | 5.0 | 895 | TypeScript | (none) |
 | [chiflix/splayerx](../repos/chiflix-splayerx.md) | 5.0 | 820 | Vue | (none) |
-| [cyl0/ModernX](../repos/cyl0-modernx.md) | 5.0 | 774 | Lua | mpv |
-| [JimLiu/Illustrated-Agent-Skills](../repos/jimliu-illustrated-agent-skills.md) | 5.0 | 767 | — | (none) |
-| [MetaCubeX/Clash.Mini](../repos/metacubex-clash-mini.md) | 5.0 | 622 | Go | (none) |
+| [cyl0/ModernX](../repos/cyl0-modernx.md) | 5.0 | 773 | Lua | mpv |
+| [JimLiu/Illustrated-Agent-Skills](../repos/jimliu-illustrated-agent-skills.md) | 5.0 | 768 | — | (none) |
+| [MetaCubeX/Clash.Mini](../repos/metacubex-clash-mini.md) | 5.0 | 621 | Go | (none) |
 | [AAAAAAAJ/slides](../repos/aaaaaaaj-slides.md) | 5.0 | 533 | Python | (none) |
-| [qxinGitHub/searchEngineJump](../repos/qxingithub-searchenginejump.md) | 5.0 | 530 | JavaScript | (none) |
+| [qxinGitHub/searchEngineJump](../repos/qxingithub-searchenginejump.md) | 5.0 | 529 | JavaScript | (none) |
 | [gblazex/smoothscroll](../repos/gblazex-smoothscroll.md) | 5.0 | 497 | JavaScript | (none) |
 | [runningcheese/Awesome-Userscripts](../repos/runningcheese-awesome-userscripts.md) | 5.0 | 479 | — | (none) |
 | [ssborbis/ContextSearch-web-ext](../repos/ssborbis-contextsearch-web-ext.md) | 5.0 | 473 | JavaScript | (none) |
-| [Nemu-x/SlothClash](../repos/nemu-x-slothclash.md) | 5.0 | 423 | Go | (none) |
+| [Nemu-x/SlothClash](../repos/nemu-x-slothclash.md) | 5.0 | 424 | Go | (none) |
 | [jkiss/sensitive-words](../repos/jkiss-sensitive-words.md) | 5.0 | 370 | — | (none) |
 | [ViggoZ/hackernews-cn](../repos/viggoz-hackernews-cn.md) | 5.0 | 354 | TypeScript | hackernews |
 | [xiguaxigua/ffmpeg-online](../repos/xiguaxigua-ffmpeg-online.md) | 5.0 | 328 | JavaScript | ffmpeg |
-| [Hey-sayiwanna/Surge-Modules](../repos/hey-sayiwanna-surge-modules.md) | 5.0 | 261 | JavaScript | (none) |
+| [Hey-sayiwanna/Surge-Modules](../repos/hey-sayiwanna-surge-modules.md) | 5.0 | 279 | JavaScript | (none) |
 | [sunxen/EpubPressX](../repos/sunxen-epubpressx.md) | 5.0 | 257 | JavaScript | (none) |
-| [leshkodev/freetube](../repos/leshkodev-freetube.md) | 5.0 | 219 | Swift | (none) |
+| [leshkodev/freetube](../repos/leshkodev-freetube.md) | 5.0 | 220 | Swift | (none) |
 | [zirawell/R-Store](../repos/zirawell-r-store.md) | 5.0 | 197 | Vim Snippet | (none) |
 | [kokoryh/Script](../repos/kokoryh-script.md) | 5.0 | 192 | JavaScript | (none) |
 | [joeseesun/lennys-podcast-newsletter](../repos/joeseesun-lennys-podcast-newsletter.md) | 5.0 | 181 | Python | (none) |
-| [bgpeer/rules](../repos/bgpeer-rules.md) | 5.0 | 87 | Python | (none) |
-| [Adsryen/clash-override](../repos/adsryen-clash-override.md) | 5.0 | 77 | TypeScript | (none) |
+| [bgpeer/rules](../repos/bgpeer-rules.md) | 5.0 | 93 | Python | (none) |
+| [Adsryen/clash-override](../repos/adsryen-clash-override.md) | 5.0 | 78 | TypeScript | (none) |
 | [ishowshu/qx](../repos/ishowshu-qx.md) | 5.0 | 24 | JavaScript | (none) |
 | [csxo/csxo-stars-analysis](../repos/csxo-csxo-stars-analysis.md) | 5.0 | 1 | — | (none) |
 | [csxo/github-stars-analyzer](../repos/csxo-github-stars-analyzer.md) | 5.0 | 1 | Python | (none) |
@@ -660,7 +661,7 @@ A libre lightweight streaming front-end for Android.
 
 Browse media content with your own rules on Android TV
 
-### [babysor/MockingBird](../repos/babysor-mockingbird.md)
+### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
 
 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time
 
@@ -680,13 +681,13 @@ Next Generation of ShadowsocksX
 
 🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！
 
-### [iawia002/lux](../repos/iawia002-lux.md)
-
-👾 Fast and simple video download library and CLI tool written in Go
-
 ### [JunkFood02/Seal](../repos/junkfood02-seal.md)
 
 🦭 Video/Audio Downloader for Android, based on yt-dlp
+
+### [iawia002/lux](../repos/iawia002-lux.md)
+
+👾 Fast and simple video download library and CLI tool written in Go
 
 ### [imDazui/Tvlist-awesome-m3u-m3u8](../repos/imdazui-tvlist-awesome-m3u-m3u8.md)
 
@@ -752,13 +753,13 @@ Low-code programming for event-driven applications
 
 Remove large amounts of unwanted applications quickly.
 
-### [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md)
-
-An Open Source YouTube app for privacy
-
 ### [Atlas-OS/Atlas](../repos/atlas-os-atlas.md)
 
 🚀 An open and lightweight modification to Windows, designed to optimize performance, privacy and usability.
+
+### [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md)
+
+An Open Source YouTube app for privacy
 
 ### [darkreader/darkreader](../repos/darkreader-darkreader.md)
 
@@ -792,13 +793,13 @@ PlayStation 3 emulator and debugger
 
 Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
 
-### [yanue/V2rayU](../repos/yanue-v2rayu.md)
-
-V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,支持trojan,vmess,shadowsocks,socks5等服务协议,支持订阅, 支持二维码,剪贴板导入,手动配置,二维码分享等
-
 ### [jianchang512/pyvideotrans](../repos/jianchang512-pyvideotrans.md)
 
 Translate the video from one language to another and embed dubbing & subtitles.
+
+### [yanue/V2rayU](../repos/yanue-v2rayu.md)
+
+V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,支持trojan,vmess,shadowsocks,socks5等服务协议,支持订阅, 支持二维码,剪贴板导入,手动配置,二维码分享等
 
 ### [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md)
 
@@ -948,13 +949,13 @@ Open source real-time translation app for Android that runs locally
 
 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 | automate mouse clicks and keyboard input
 
-### [NSRingo/iRingo](../repos/nsringo-iringo.md)
-
-解锁完整的 Apple功能和集成服务
-
 ### [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md)
 
 ”深蓝词库转换“ 一款开源免费的输入法词库转换程序
+
+### [NSRingo/iRingo](../repos/nsringo-iringo.md)
+
+解锁完整的 Apple功能和集成服务
 
 ### [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md)
 
@@ -1040,13 +1041,13 @@ Search plugins for qBittorrent search feature
 
 😆 国内外互联网技术大牛们都写了哪些书籍：计算机基础、网络、前端、后端、数据库、架构、大数据、深度学习...
 
-### [xfangfang/Macast](../repos/xfangfang-macast.md)
-
-Macast is a cross-platform application which using mpv as DLNA Media Renderer.
-
 ### [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md)
 
 Curated list of open source alternatives to proprietary software.
+
+### [xfangfang/Macast](../repos/xfangfang-macast.md)
+
+Macast is a cross-platform application which using mpv as DLNA Media Renderer.
 
 ### [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md)
 
@@ -1216,13 +1217,13 @@ A modern, cross-platform, and free AI RSS reader. 一个现代化、跨平台且
 
 A lightweight local-first graphic-centric  productivity tool to build your second brain. Supporting Excalidraw/Tldraw whiteboard and notion-like note. 一款以图形为中心、轻量级、本地优先的用于构建第二大脑的效率工具。支持 Excalidraw、Tldraw 白板和类 Notion 笔记。
 
-### [dongyuwei/hallelujahIM](../repos/dongyuwei-hallelujahim.md)
-
-hallelujahIM(哈利路亚 英文输入法) is  an intelligent English input method with auto-suggestions and spell check features.
-
 ### [leemysw/yovoice](../repos/leemysw-yovoice.md)
 
 Open-source local AI audio & music studio for macOS & Windows. Voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
+
+### [dongyuwei/hallelujahIM](../repos/dongyuwei-hallelujahim.md)
+
+hallelujahIM(哈利路亚 英文输入法) is  an intelligent English input method with auto-suggestions and spell check features.
 
 ### [dnakov/little-rat](../repos/dnakov-little-rat.md)
 
@@ -1312,13 +1313,13 @@ Open-source Chrome extension with a Spotlight-style command palette, instant tab
 
 Create a Portfolio Website using your GitHub username. This website template is constructed with next.js and tailwind CSS, allowing you to display your work and skills as a software developer.
 
-### [joeseesun/lexfridman-cn](../repos/joeseesun-lexfridman-cn.md)
-
-Lex Fridman 播客中文导航站:506 期全目录、AI 中文精读、官方音频/文稿与全文 RSS | Chinese companion to the Lex Fridman Podcast: AI deep-reads, official audio & transcripts for all 506 episodes.
-
 ### [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md)
 
 Quantumult X 脚本与重写规则合集（签到 / 净化 / 解锁）
+
+### [joeseesun/lexfridman-cn](../repos/joeseesun-lexfridman-cn.md)
+
+Lex Fridman 播客中文导航站:506 期全目录、AI 中文精读、官方音频/文稿与全文 RSS | Chinese companion to the Lex Fridman Podcast: AI deep-reads, official audio & transcripts for all 506 episodes.
 
 ### [blixvip/easyedit](../repos/blixvip-easyedit.md)
 
@@ -1600,6 +1601,10 @@ one for all free music in china (Windows, Mac, Linux desktop)
 
 🎮 Chinese DOS games collections.
 
+### [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md)
+
+Community managed domain list. Generate geosite.dat for V2Ray.
+
 ### [KenneyNL/Adobe-Alternatives](../repos/kenneynl-adobe-alternatives.md)
 
 A list of alternatives for Adobe software
@@ -1660,13 +1665,13 @@ Lightweight coding agent that runs in your terminal
 
 The design language that makes your AI harness better at design.
 
-### [ruanyf/weekly](../repos/ruanyf-weekly.md)
-
-科技爱好者周刊，每周五发布
-
 ### [pingdotgg/t3code](../repos/pingdotgg-t3code.md)
 
 (none)
+
+### [ruanyf/weekly](../repos/ruanyf-weekly.md)
+
+科技爱好者周刊，每周五发布
 
 ### [deepseek-ai/DeepSeek-V3](../repos/deepseek-ai-deepseek-v3.md)
 
@@ -1792,13 +1797,13 @@ This is a fun, new monospaced font that includes programming ligatures and is de
 
 The hacker's browser.
 
-### [Vision-CAIR/MiniGPT-4](../repos/vision-cair-minigpt-4.md)
-
-Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/)
-
 ### [op7418/Humanizer-zh](../repos/op7418-humanizer-zh.md)
 
 Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
+
+### [Vision-CAIR/MiniGPT-4](../repos/vision-cair-minigpt-4.md)
+
+Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/)
 
 ### [Gar-b-age/CookLikeHOC](../repos/gar-b-age-cooklikehoc.md)
 
@@ -1936,13 +1941,13 @@ https://getsurfboard.com
 
 FreeAskInternet is a completely free, PRIVATE and LOCALLY running search aggregator & answer generate using MULTI LLMs, without GPU needed. The user can ask a question and the system will  make a multi engine search and combine the search result to LLM and generate the answer based on search results. It's all FREE to use.
 
-### [zgwl/chinese-buy-us-stock-guide](../repos/zgwl-chinese-buy-us-stock-guide.md)
-
-美股指南
-
 ### [rime/weasel](../repos/rime-weasel.md)
 
 【小狼毫】Rime for Windows
+
+### [zgwl/chinese-buy-us-stock-guide](../repos/zgwl-chinese-buy-us-stock-guide.md)
+
+美股指南
 
 ### [lijigang/ljg-skills](../repos/lijigang-ljg-skills.md)
 
@@ -1972,13 +1977,13 @@ GUI Tool To Remove Ads From Various Places Around Windows 11
 
 No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.
 
-### [twostraws/SwiftUI-Agent-Skill](../repos/twostraws-swiftui-agent-skill.md)
-
-SwiftUI agent skill for Claude Code, Codex, and other AI tools.
-
 ### [OpenMinis/OpenMinis](../repos/openminis-openminis.md)
 
 OpenMinis — The AI Agent app across platforms. Fully free and open source.
+
+### [twostraws/SwiftUI-Agent-Skill](../repos/twostraws-swiftui-agent-skill.md)
+
+SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 
 ### [deepseek-ai/awesome-deepseek-agent](../repos/deepseek-ai-awesome-deepseek-agent.md)
 
@@ -2212,13 +2217,13 @@ AI资讯日报 是一个基于 Cloudflare Workers 驱动的内容聚合与生成
 
 An AI-powered search engine for developers.
 
-### [ruanyf/reading-list](../repos/ruanyf-reading-list.md)
-
-Some books I read
-
 ### [threerocks/sweety-handdraw-video](../repos/threerocks-sweety-handdraw-video.md)
 
 从主题或文章制作完整手绘讲解视频：按部位描线、逐字书写、VoiceStudio 配音、五项内置制作依赖。
+
+### [ruanyf/reading-list](../repos/ruanyf-reading-list.md)
+
+Some books I read
 
 ### [SplashtopInc/winstall](../repos/splashtopinc-winstall.md)
 
