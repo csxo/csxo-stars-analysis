@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 97344 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
+| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 97610 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
 
 ### [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md)
 
