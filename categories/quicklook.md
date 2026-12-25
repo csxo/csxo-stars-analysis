@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [QL-Win/QuickLook](../repos/ql-win-quicklook.md) | 5.0 | 26437 | C# | quicklook |
+| [QL-Win/QuickLook](../repos/ql-win-quicklook.md) | 5.0 | 26485 | C# | quicklook |
 
 ### [QL-Win/QuickLook](../repos/ql-win-quicklook.md)
 
