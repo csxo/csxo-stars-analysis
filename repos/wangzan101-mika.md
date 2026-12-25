@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 11989
+- **Star 数**: 12137
 - **主语言**: Kotlin
 - **GitHub 主题**: `accessibility`, `ai-agent`, `android`, `automation`, `jetpack-compose`, `kotlin`, `llm`, `mobile-agent`
 
