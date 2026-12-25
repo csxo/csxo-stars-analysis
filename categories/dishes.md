@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md) | 7.0 | 104997 | — | chinese, cookbook, cooking, dishes, recipes |
+| [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md) | 7.0 | 105063 | — | chinese, cookbook, cooking, dishes, recipes |
 
 ### [Anduin2017/HowToCook](../repos/anduin2017-howtocook.md)
 
