@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5970 | Python | all-in-one, apps, atom-feed, atomfeed, community |
+| [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md) | 7.0 | 5972 | Python | all-in-one, apps, atom-feed, atomfeed, community |
 
 ### [AboutRSS/ALL-about-RSS](../repos/aboutrss-all-about-rss.md)
 
