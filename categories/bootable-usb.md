@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82222 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
+| [ventoy/Ventoy](../repos/ventoy-ventoy.md) | 7.0 | 82416 | C | arm64, auto-install, bootable-usb, bsd, chromeos |
 
 ### [ventoy/Ventoy](../repos/ventoy-ventoy.md)
 
