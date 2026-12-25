@@ -5,10 +5,10 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [xtekky/gpt4free](../repos/xtekky-gpt4free.md) | 7.0 | 67246 | Python | chatbot, chatbots, chatgpt, chatgpt-4, chatgpt-api |
-| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42835 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
-| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23711 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
-| [GaiZhenbiao/ChuanhuChatGPT](../repos/gaizhenbiao-chuanhuchatgpt.md) | 7.0 | 15207 | Python | chatbot, chatglm, chatgpt-api, claude, dalle3 |
-| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16630 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
+| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42860 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
+| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23751 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
+| [GaiZhenbiao/ChuanhuChatGPT](../repos/gaizhenbiao-chuanhuchatgpt.md) | 7.0 | 15205 | Python | chatbot, chatglm, chatgpt-api, claude, dalle3 |
+| [stackblitz/bolt.new](../repos/stackblitz-bolt-new.md) | 6.5 | 16631 | TypeScript | ai-playground, anthropic, chatbot, webcontainers-api |
 
 ### [xtekky/gpt4free](../repos/xtekky-gpt4free.md)
 
