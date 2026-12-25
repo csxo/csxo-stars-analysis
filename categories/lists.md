@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sindresorhus/awesome](../repos/sindresorhus-awesome.md) | 7.0 | 556628 | — | awesome, awesome-list, lists, resources, unicorns |
+| [sindresorhus/awesome](../repos/sindresorhus-awesome.md) | 7.0 | 558229 | — | awesome, awesome-list, lists, resources, unicorns |
 
 ### [sindresorhus/awesome](../repos/sindresorhus-awesome.md)
 
