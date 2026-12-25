@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70442 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23782 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15092 | Go | browser, browser-extension, chrome, edge, firefox |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70518 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23868 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15122 | Go | browser, browser-extension, chrome, edge, firefox |
 | [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13495 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8555 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
-| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2796 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
-| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46497 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
+| [Floorp-Projects/Floorp](../repos/floorp-projects-floorp.md) | 7.0 | 8561 | TypeScript | browser, firefox, gecko, mozilla, webbrowser |
+| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2795 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
+| [zen-browser/desktop](../repos/zen-browser-desktop.md) | 6.5 | 46592 | C++ | firefox, firefox-based, firefox-browser, zen-browser |
 | [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 183 | JavaScript | chrome, firefox, webextension, xstyle |
 
 ### [gorhill/uBlock](../repos/gorhill-ublock.md)
