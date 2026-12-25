@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13858 | JavaScript | extension, translate, translation, translator, userscript |
+| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13890 | JavaScript | extension, translate, translation, translator, userscript |
 | [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13495 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [coolpace/V2EX_Polish](../repos/coolpace-v2ex_polish.md) | 6.0 | 1240 | TypeScript | extension, v2ex, v2ex-community |
+| [coolpace/V2EX_Polish](../repos/coolpace-v2ex_polish.md) | 6.0 | 1243 | TypeScript | extension, v2ex, v2ex-community |
 
 ### [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md)
 
