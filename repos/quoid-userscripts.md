@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 5027
+- **Star 数**: 5037
 - **主语言**: Swift
 - **GitHub 主题**: `safari`, `safari-app-extension`, `safari-extension`, `swift`, `userscript`, `userscript-editor`, `web-extension`
 
