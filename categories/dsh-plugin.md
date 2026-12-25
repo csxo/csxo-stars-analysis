@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 298610 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
-| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 10888 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
+| [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md) | 6.5 | 300119 | TypeScript | ai-agents, cordis, dsh, dsh-plugin |
+| [Fei-Craft/DS-Bot](../repos/fei-craft-ds-bot.md) | 6.5 | 11020 | JavaScript | bot, deepseek-harness, dsh-plugin, multi-agent |
 
 ### [deepseek-ai/deepseek-harness](../repos/deepseek-ai-deepseek-harness.md)
 
