@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [chavyleung/scripts](../repos/chavyleung-scripts.md) | 5.0 | 5533 | JavaScript | boxjs |
+| [chavyleung/scripts](../repos/chavyleung-scripts.md) | 5.0 | 5535 | JavaScript | boxjs |
 
 ### [chavyleung/scripts](../repos/chavyleung-scripts.md)
 
