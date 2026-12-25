@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 113159 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
-| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 97344 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
-| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1247 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
-| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28622 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
+| [tt-a1i/archify](../repos/tt-a1i-archify.md) | 7.0 | 113996 | JavaScript | agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills |
+| [KnowifyLab/Understand-Anything](../repos/knowifylab-understand-anything.md) | 7.0 | 97610 | TypeScript | antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis |
+| [andyhuo520/vibe-knowledge](../repos/andyhuo520-vibe-knowledge.md) | 7.0 | 1272 | JavaScript | chinese, claude-code, claude-skills, explainer-video, text-to-video |
+| [JimLiu/baoyu-skills](../repos/jimliu-baoyu-skills.md) | 6.5 | 28718 | TypeScript | agent-skills, claude-skills, codex-skills, openclaw-skills |
 
 ### [tt-a1i/archify](../repos/tt-a1i-archify.md)
 
