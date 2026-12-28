@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 162031 | Svelte | ai, llm, llm-ui, llm-webui, llms |
-| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 150785 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
-| [FoundationAgents/MetaGPT](../repos/foundationagents-metagpt.md) | 7.0 | 71859 | Python | agent, gpt, llm, metagpt, multi-agent |
-| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 52161 | Go | claude-code, codex, deepseek, gemini-cli, llm |
-| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38675 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
-| [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22787 | — | awesome-lists, chatglm, chinese, llama, llm |
-| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14743 | Python | agent, llama, llama4, llm, pretraining |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13670 | TypeScript | ai-bot, doocs, editor, llm, markdown |
-| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 751 | TypeScript | ai, github-actions, github-pages, llm, rss |
-| [datawhalechina/llm-cookbook](../repos/datawhalechina-llm-cookbook.md) | 5.5 | 25074 | Jupyter Notebook | cookbook, llm |
+| [open-webui/open-webui](../repos/open-webui-open-webui.md) | 7.0 | 162320 | Svelte | ai, llm, llm-ui, llm-webui, llms |
+| [harry0703/MoneyPrinterTurbo](../repos/harry0703-moneyprinterturbo.md) | 7.0 | 151129 | Python | ai-video-generator, content-creation, ffmpeg, instagram-reels, llm |
+| [FoundationAgents/MetaGPT](../repos/foundationagents-metagpt.md) | 7.0 | 71884 | Python | agent, gpt, llm, metagpt, multi-agent |
+| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 53010 | Go | claude-code, codex, deepseek, gemini-cli, llm |
+| [ItzCrazyKns/Vane](../repos/itzcrazykns-vane.md) | 7.0 | 38702 | TypeScript | ai-agents, ai-search-engine, answering-engine, artificial-intelligence, llm |
+| [AiHubCN/Awesome-Chinese-LLM](../repos/aihubcn-awesome-chinese-llm.md) | 7.0 | 22785 | — | awesome-lists, chatglm, chinese, llama, llm |
+| [LlamaChinese/Llama-Chinese](../repos/llamachinese-llama-chinese.md) | 7.0 | 14740 | Python | agent, llama, llama4, llm, pretraining |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13685 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [Seanium/FeedMe](../repos/seanium-feedme.md) | 7.0 | 750 | TypeScript | ai, github-actions, github-pages, llm, rss |
+| [datawhalechina/llm-cookbook](../repos/datawhalechina-llm-cookbook.md) | 5.5 | 25089 | Jupyter Notebook | cookbook, llm |
 
 ### [open-webui/open-webui](../repos/open-webui-open-webui.md)
 
