@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 38765
+- **Star 数**: 38833
 - **主语言**: C
 - **GitHub 主题**: `audio`, `c`, `ffmpeg`, `mplayer`, `mpv`, `multimedia`, `video`
 
