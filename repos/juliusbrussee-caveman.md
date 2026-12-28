@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 128675
+- **Star 数**: 129137
 - **主语言**: Go
 - **GitHub 主题**: `ai`, `anthropic`, `caveman`, `claude`, `claude-code`, `llm`, `meme`, `prompt-engineering`, `skill`, `tokens`
 
