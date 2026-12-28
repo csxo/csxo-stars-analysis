@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292269 | Python | beginner-project, cpp, golang, javascript, project |
-| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46876 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26011 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23448 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
-| [apache/answer](../repos/apache-answer.md) | 7.0 | 15731 | Go | community, forum, go, golang, hacktoberfest |
-| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8879 | Dart | android, flac, flutter, golang, ios |
-| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4164 | Go | ats, career, careers, golang, hiring |
+| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292515 | Python | beginner-project, cpp, golang, javascript, project |
+| [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46871 | Go | golang, http-proxy, proxy, shadowsocks, socks |
+| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26043 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23466 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [apache/answer](../repos/apache-answer.md) | 7.0 | 15736 | Go | community, forum, go, golang, hacktoberfest |
+| [mornyeapp/Mornye](../repos/mornyeapp-mornye.md) | 7.0 | 8993 | Dart | android, flac, flutter, golang, ios |
+| [strelov1/freehire](../repos/strelov1-freehire.md) | 7.0 | 4236 | Go | ats, career, careers, golang, hiring |
 | [hardhackerlabs/themes](../repos/hardhackerlabs-themes.md) | 7.0 | 722 | — | color-scheme, cyberpunk, golang, iterm2, javascript |
 
 ### [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md)
