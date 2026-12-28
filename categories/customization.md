@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26011 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
-| [TranslucentTB/TranslucentTB](../repos/translucenttb-translucenttb.md) | 7.0 | 21289 | C++ | acrylic, aero, blur, customization, discord |
-| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6188 | CSS | beautify, css, customization, spicetify, spicetify-themes |
+| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26043 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
+| [TranslucentTB/TranslucentTB](../repos/translucenttb-translucenttb.md) | 7.0 | 21309 | C++ | acrylic, aero, blur, customization, discord |
+| [spicetify/spicetify-themes](../repos/spicetify-spicetify-themes.md) | 7.0 | 6193 | CSS | beautify, css, customization, spicetify, spicetify-themes |
 
 ### [spicetify/cli](../repos/spicetify-cli.md)
 
