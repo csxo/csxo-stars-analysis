@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 226975 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
+| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 227049 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
 
 ### [TheAlgorithms/Python](../repos/thealgorithms-python.md)
 
