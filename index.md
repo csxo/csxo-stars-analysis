@@ -2,15 +2,15 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 695  
-- **已分析**: 695  
-- **分类数**: 1277
+- **Star 总数**: 696  
+- **已分析**: 696  
+- **分类数**: 1278
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 472 |
+| [Other](categories/other.md) | 473 |
 | [(none)](categories/none.md) | 170 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 65 |
@@ -19,8 +19,8 @@
 | [DevOps](categories/devops.md) | 33 |
 | [android](categories/android.md) | 26 |
 | [chrome-extension](categories/chrome-extension.md) | 25 |
+| [clash](categories/clash.md) | 23 |
 | [awesome](categories/awesome.md) | 22 |
-| [clash](categories/clash.md) | 22 |
 | [claude-code](categories/claude-code.md) | 22 |
 | [javascript](categories/javascript.md) | 22 |
 | [chatgpt](categories/chatgpt.md) | 20 |
@@ -83,6 +83,7 @@
 | [gfw](categories/gfw.md) | 6 |
 | [github](categories/github.md) | 6 |
 | [hexo-theme](categories/hexo-theme.md) | 6 |
+| [mihomo](categories/mihomo.md) | 6 |
 | [openai](categories/openai.md) | 6 |
 | [quantumultx](categories/quantumultx.md) | 6 |
 | [anthropic](categories/anthropic.md) | 5 |
@@ -100,7 +101,6 @@
 | [hexo](categories/hexo.md) | 5 |
 | [java](categories/java.md) | 5 |
 | [kotlin](categories/kotlin.md) | 5 |
-| [mihomo](categories/mihomo.md) | 5 |
 | [music](categories/music.md) | 5 |
 | [nextjs](categories/nextjs.md) | 5 |
 | [typescript](categories/typescript.md) | 5 |
@@ -1019,6 +1019,7 @@
 | [microsoft-windows](categories/microsoft-windows.md) | 1 |
 | [microsoftstore-api](categories/microsoftstore-api.md) | 1 |
 | [mihomo-client](categories/mihomo-client.md) | 1 |
+| [mihomo-config](categories/mihomo-config.md) | 1 |
 | [minhook](categories/minhook.md) | 1 |
 | [mini](categories/mini.md) | 1 |
 | [miniblink](categories/miniblink.md) | 1 |
@@ -1308,7 +1309,7 @@
 | Tech | Count |
 | --- | ---: |
 | TypeScript | 122 |
-| JavaScript | 109 |
+| JavaScript | 110 |
 | Python | 103 |
 | Go | 35 |
 | C++ | 30 |
@@ -1324,4 +1325,4 @@
 | Java | 6 |
 
 ---
-_生成时间: 2026-12-25T11:16:17Z_
+_生成时间: 2026-12-28T12:44:16Z_
