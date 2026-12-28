@@ -1,13 +1,13 @@
 # [limbopro/Profiles4limbo](https://github.com/limbopro/Profiles4limbo)
 
-> 毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。
+>  毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，mihomo Clash系列/flclash/在线订阅转换。
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 3595
+- **Star 数**: 3597
 - **主语言**: JavaScript
-- **GitHub 主题**: `adblock`, `blackmatrix7`, `clash`, `quantumultx`, `tiktok`
+- **GitHub 主题**: `adblock`, `blackmatrix7`, `clash`, `clash-meta`, `clash-verge`, `clash-verge-rev`, `flclash`, `mihomo`, `quantumultx`, `tiktok`, `vless-reality`
 
 ## 简介
 
