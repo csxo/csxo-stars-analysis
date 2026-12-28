@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8275 | Python | automation, chrome, crawl, csdn, hotmail |
-| [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4295 | JavaScript | csdn, tampermonkey, userscript |
+| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8276 | Python | automation, chrome, crawl, csdn, hotmail |
+| [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4294 | JavaScript | csdn, tampermonkey, userscript |
 
 ### [kangvcar/InfoSpider](../repos/kangvcar-infospider.md)
 
