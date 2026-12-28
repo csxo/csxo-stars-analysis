@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20924 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
-| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5463 | Lua | dicts, ime, pinyin, rime, rime-config |
+| [iDvel/rime-ice](../repos/idvel-rime-ice.md) | 7.0 | 20965 | Lua | rime, rime-config, rime-custom, rime-schema, rime-squirrel |
+| [amzxyz/rime-wanxiang](../repos/amzxyz-rime-wanxiang.md) | 7.0 | 5492 | Lua | dicts, ime, pinyin, rime, rime-config |
 
 ### [iDvel/rime-ice](../repos/idvel-rime-ice.md)
 
