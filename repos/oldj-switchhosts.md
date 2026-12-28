@@ -5,9 +5,9 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 27613
+- **Star 数**: 27623
 - **主语言**: TypeScript
-- **GitHub 主题**: `electron`, `hosts`, `hostseditor`, `hostsfile`, `switch-hosts`, `switchhosts`
+- **GitHub 主题**: `hosts`, `hostseditor`, `hostsfile`, `switch-hosts`, `switchhosts`, `tauri`
 
 ## 简介
 
