@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 36837
+- **Star 数**: 36832
 - **主语言**: Rust
 - **GitHub 主题**: `physical-ai`, `speech`, `text-to-speech`
 
