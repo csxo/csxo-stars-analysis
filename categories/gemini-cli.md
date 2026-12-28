@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 52161 | Go | claude-code, codex, deepseek, gemini-cli, llm |
+| [yetone/magpie](../repos/yetone-magpie.md) | 7.0 | 53010 | Go | claude-code, codex, deepseek, gemini-cli, llm |
 
 ### [yetone/magpie](../repos/yetone-magpie.md)
 
