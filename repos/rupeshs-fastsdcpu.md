@@ -5,9 +5,9 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 2247
+- **Star 数**: 2250
 - **主语言**: Python
-- **GitHub 主题**: `aipc`, `api`, `cli`, `cpu`, `desktopgui`, `diffusers`, `diffusion`, `fastsdcpu`, `flux`, `gradio`, `latentconsistencymodels`, `lcmdiffusion`, `openvino`, `python`, `qt`, `sdupcale`, `sdxlturbo`, `sdxs`, `stablediffusion`, `torch`
+- **GitHub 主题**: `aipc`, `api`, `cli`, `cpu`, `desktopgui`, `diffusers`, `diffusion`, `fastsdcpu`, `flux`, `gradio`, `latentconsistencymodels`, `lcmdiffusion`, `npu`, `openvino`, `python`, `qt`, `sdupcale`, `sdxlturbo`, `sdxs`, `stablediffusion`
 
 ## 简介
 
