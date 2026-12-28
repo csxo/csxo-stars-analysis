@@ -1,6 +1,6 @@
 # [daizhige-org/daizhigev20](https://github.com/daizhige-org/daizhigev20)
 
-> 「殆知阁」中国古代文献原始数据（2026-12-24 更新）
+> 「殆知阁」中国古代文献原始数据（2026-12-25 更新）
 
 ## 元信息
 
