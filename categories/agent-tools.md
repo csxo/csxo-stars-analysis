@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2067 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
-| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 298 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
+| [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2068 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
+| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 310 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
 
 ### [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md)
 
