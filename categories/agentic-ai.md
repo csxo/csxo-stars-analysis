@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188725 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
-| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163698 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
-| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23751 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
+| [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md) | 7.0 | 188794 | Python | agentic-ai, agents, ai, artificial-intelligence, autonomous-agents |
+| [langgenius/dify](../repos/langgenius-dify.md) | 7.0 | 163866 | Python | agent, agentic-ai, agentic-framework, agentic-workflow, ai |
+| [1Panel-dev/MaxKB](../repos/1panel-dev-maxkb.md) | 7.0 | 23766 | Python | agent, agentic-ai, chatbot, deepseek-r1, knowledgebase |
 
 ### [Significant-Gravitas/AutoGPT](../repos/significant-gravitas-autogpt.md)
 
