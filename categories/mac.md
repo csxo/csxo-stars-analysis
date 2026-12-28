@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 167482 | Rust | clash, clash-meta, clash-verge, linux, mac |
-| [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20206 | — | anytls, clash, mac, macos, native |
-| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17590 | — | app, mac, macos |
+| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 168283 | Rust | clash, clash-meta, clash-verge, linux, mac |
+| [yanue/V2rayU](../repos/yanue-v2rayu.md) | 7.0 | 20205 | — | anytls, clash, mac, macos, native |
+| [hzlzh/Best-App](../repos/hzlzh-best-app.md) | 6.0 | 17588 | — | app, mac, macos |
 
 ### [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md)
 
