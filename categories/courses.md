@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [prakhar1989/awesome-courses](../repos/prakhar1989-awesome-courses.md) | 6.5 | 73892 | — | awesome, awesome-list, computer-science, courses |
+| [prakhar1989/awesome-courses](../repos/prakhar1989-awesome-courses.md) | 6.5 | 73972 | — | awesome, awesome-list, computer-science, courses |
 
 ### [prakhar1989/awesome-courses](../repos/prakhar1989-awesome-courses.md)
 
