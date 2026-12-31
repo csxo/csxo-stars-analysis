@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1664 | Dart | android, android-app, dart, flutter, flutter-app |
+| [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1666 | Dart | android, android-app, dart, flutter, flutter-app |
 
 ### [Livinglist/Hacki](../repos/livinglist-hacki.md)
 
