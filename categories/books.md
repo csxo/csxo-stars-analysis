@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 404501 | Python | books, education, hacktoberfest, list, resource |
-| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119871 | — | android, angular, books, free, ios |
-| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13084 | — | books, nginx, pdf, redis, software-architecture |
+| [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md) | 7.0 | 404632 | Python | books, education, hacktoberfest, list, resource |
+| [justjavac/free-programming-books-zh_CN](../repos/justjavac-free-programming-books-zh_cn.md) | 7.0 | 119877 | — | android, angular, books, free, ios |
+| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13089 | — | books, nginx, pdf, redis, software-architecture |
 
 ### [EbookFoundation/free-programming-books](../repos/ebookfoundation-free-programming-books.md)
 
