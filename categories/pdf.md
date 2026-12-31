@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100100 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18381 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
-| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13084 | — | books, nginx, pdf, redis, software-architecture |
-| [yzane/vscode-markdown-pdf](../repos/yzane-vscode-markdown-pdf.md) | 7.0 | 1351 | HTML | markdown, mermaid, pdf, plantuml, visual-studio-code |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100382 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18419 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
+| [0voice/expert_readed_books](../repos/0voice-expert_readed_books.md) | 7.0 | 13089 | — | books, nginx, pdf, redis, software-architecture |
+| [yzane/vscode-markdown-pdf](../repos/yzane-vscode-markdown-pdf.md) | 7.0 | 1353 | HTML | markdown, mermaid, pdf, plantuml, visual-studio-code |
 
 ### [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md)
 
