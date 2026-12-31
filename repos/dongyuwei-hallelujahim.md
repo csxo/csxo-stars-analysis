@@ -5,8 +5,8 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 2616
-- **主语言**: Objective-C++
+- **Star 数**: 2618
+- **主语言**: Objective-C
 - **GitHub 主题**: `autocomplete`, `english`, `input-method`, `inputmethod`, `inputmethodkit`, `keyboard`, `macos`, `pinyin`, `spell-check`, `textexpander`, `windows`
 
 ## 简介
