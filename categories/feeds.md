@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2712 | Go | ai, atom, feed-reader, feeds, rss |
-| [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 636 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
+| [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2721 | Go | ai, atom, feed-reader, feeds, rss |
+| [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 638 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
 
 ### [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md)
 
