@@ -1,13 +1,13 @@
 # [woijfwefw/Tai](https://github.com/woijfwefw/Tai)
 
-> 在Windows上统计软件使用时长和网站浏览时长
+> 在 Windows 与 macOS 上统计软件使用时长和网站浏览时长
 
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 5156
+- **Star 数**: 5168
 - **主语言**: Rust
-- **GitHub 主题**: `csharp`, `tai`, `wpf`
+- **GitHub 主题**: `csharp`, `macos`, `rust`, `tai`, `tauri`, `time-tracker`, `windows`, `wpf`
 
 ## 简介
 
