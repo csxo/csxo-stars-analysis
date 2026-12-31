@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39980 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [isno/theByteBook](../repos/isno-thebytebook.md) | 7.0 | 8518 | JavaScript | cloud-native, container, devops, distributed-systems, finops |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 40009 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [isno/theByteBook](../repos/isno-thebytebook.md) | 7.0 | 8514 | JavaScript | cloud-native, container, devops, distributed-systems, finops |
 
 ### [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md)
 
