@@ -1,13 +1,13 @@
 # [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat)
 
-> 🚀 Mock a throat to speak, in real-time
+> A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 36832
+- **Star 数**: 36846
 - **主语言**: Rust
-- **GitHub 主题**: `physical-ai`, `speech`, `text-to-speech`
+- **GitHub 主题**: `audio`, `beatbox`, `bioacoustics`, `browser`, `dsp`, `fdtd`, `offline`, `openai-compatible`, `physical-ai`, `physics-simulation`, `rust`, `singing`, `speech`, `synthesizer`, `text-to-speech`, `tts`, `voice-cloning`, `wasm`, `webassembly`, `webgpu`
 
 ## 简介
 
