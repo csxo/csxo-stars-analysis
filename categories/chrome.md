@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23910 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20109 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15143 | Go | browser, browser-extension, chrome, edge, firefox |
-| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14556 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
-| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14432 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13499 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8276 | Python | automation, chrome, crawl, csdn, hotmail |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6723 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
-| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2797 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23943 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20167 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15164 | Go | browser, browser-extension, chrome, edge, firefox |
+| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14582 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
+| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14451 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13501 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [kangvcar/InfoSpider](../repos/kangvcar-infospider.md) | 7.0 | 8278 | Python | automation, chrome, crawl, csdn, hotmail |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6718 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2798 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
 | [FirefoxBar/xStyle](../repos/firefoxbar-xstyle.md) | 6.5 | 183 | JavaScript | chrome, firefox, webextension, xstyle |
 
 ### [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md)
