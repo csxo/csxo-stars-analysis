@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 16009
+- **Star 数**: 16012
 - **主语言**: Go
 - **GitHub 主题**: `gfw`, `gui`, `hy2`, `juicity`, `linux`, `shadowsocks`, `trojan`, `tuic`, `v2ray`, `xray`
 
