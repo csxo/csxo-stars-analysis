@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26787 | Python | auto-update, awesome, epg, iptv, iptv-api |
+| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26818 | Python | auto-update, awesome, epg, iptv, iptv-api |
 
 ### [Guovin/iptv-api](../repos/guovin-iptv-api.md)
 
