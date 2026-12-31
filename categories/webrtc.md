@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19701 | JavaScript | pwa, snapdrop, webrtc |
+| [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md) | 6.0 | 19698 | JavaScript | pwa, snapdrop, webrtc |
 
 ### [SnapDrop/snapdrop](../repos/snapdrop-snapdrop.md)
 
