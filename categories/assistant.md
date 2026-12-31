@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 396963 | TypeScript | ai, assistant, crustacean, molty, openclaw |
-| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42884 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
+| [openclaw/openclaw](../repos/openclaw-openclaw.md) | 7.0 | 397187 | TypeScript | ai, assistant, crustacean, molty, openclaw |
+| [chatboxai/chatbox](../repos/chatboxai-chatbox.md) | 7.0 | 42915 | TypeScript | assistant, chatbot, chatgpt, claude, claude-code |
 
 ### [openclaw/openclaw](../repos/openclaw-openclaw.md)
 
