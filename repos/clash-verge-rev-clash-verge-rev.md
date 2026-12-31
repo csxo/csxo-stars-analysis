@@ -1,11 +1,11 @@
 # [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
 
-> A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+> A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. 
 
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 168283
+- **Star 数**: 169307
 - **主语言**: Rust
 - **GitHub 主题**: `clash`, `clash-meta`, `clash-verge`, `linux`, `mac`, `mihomo`, `tauri-app`, `windows`
 
