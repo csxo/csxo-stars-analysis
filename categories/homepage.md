@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [imsyy/home](../repos/imsyy-home.md) | 5.5 | 4525 | Vue | home, homepage |
+| [imsyy/home](../repos/imsyy-home.md) | 5.5 | 4524 | Vue | home, homepage |
 
 ### [imsyy/home](../repos/imsyy-home.md)
 
