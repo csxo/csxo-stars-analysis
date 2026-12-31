@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.5/10
-- **Star 数**: 27758
+- **Star 数**: 27804
 - **主语言**: TypeScript
 - **GitHub 主题**: `clash`, `clash-meta`, `electron`, `mihomo`
 
