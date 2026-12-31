@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9567 | C | arm64, firewall, foss, network, simplewall |
-| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5270 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
+| [henrypp/simplewall](../repos/henrypp-simplewall.md) | 7.0 | 9574 | C | arm64, firewall, foss, network, simplewall |
+| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5268 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
 
 ### [henrypp/simplewall](../repos/henrypp-simplewall.md)
 
