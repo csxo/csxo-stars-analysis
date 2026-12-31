@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57350 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
+| [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md) | 7.0 | 57400 | — | beginner, beginner-friendly, contribute, contribution, contributions-welcome |
 
 ### [firstcontributions/first-contributions](../repos/firstcontributions-first-contributions.md)
 
