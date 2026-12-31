@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29252 | JavaScript | china, converter, epg, iptv, ipv6 |
-| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25824 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
-| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19739 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
-| [alaskasquirrel/Chinese-Podcasts](../repos/alaskasquirrel-chinese-podcasts.md) | 6.5 | 2082 | — | china, chinese, chinese-podcasts, podcast |
-| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 63009 | — | china, indie, indie-developer |
-| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24878 | JavaScript | blog, china, rss |
+| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29272 | JavaScript | china, converter, epg, iptv, ipv6 |
+| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25832 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
+| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19736 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
+| [alaskasquirrel/Chinese-Podcasts](../repos/alaskasquirrel-chinese-podcasts.md) | 6.5 | 2081 | — | china, chinese, chinese-podcasts, podcast |
+| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 63049 | — | china, indie, indie-developer |
+| [timqian/chinese-independent-blogs](../repos/timqian-chinese-independent-blogs.md) | 6.0 | 24886 | JavaScript | blog, china, rss |
 
 ### [fanmingming/live](../repos/fanmingming-live.md)
 
