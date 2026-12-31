@@ -4,20 +4,20 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88970 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 39980 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32443 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30598 | Go | android, bittorrent, cross-platform, debian, downloader |
-| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21781 | TypeScript | clash, cross-platform, react, rust, tauri |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15501 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12907 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
-| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 12801 | Rust | audio, cross-platform, desktop-app, egui, gui |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7660 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
-| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7331 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
-| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3190 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
-| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 615 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
-| [vim/vim](../repos/vim-vim.md) | 6.5 | 41628 | Vim Script | c, cross-platform, text-editor, vim |
-| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 35009 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
+| [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md) | 7.0 | 88961 | TypeScript | calclaude, claude, cross-platform, desktop, fe |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 40009 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32454 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [GopeedLab/gopeed](../repos/gopeedlab-gopeed.md) | 7.0 | 30724 | Go | android, bittorrent, cross-platform, debian, downloader |
+| [zzzgydi/clash-verge](../repos/zzzgydi-clash-verge.md) | 7.0 | 21779 | TypeScript | clash, cross-platform, react, rust, tauri |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15551 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 13004 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12918 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7665 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7323 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
+| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3188 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
+| [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 616 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
+| [vim/vim](../repos/vim-vim.md) | 6.5 | 41655 | Vim Script | c, cross-platform, text-editor, vim |
+| [balena-io/etcher](../repos/balena-io-etcher.md) | 6.5 | 35041 | TypeScript | cross-platform, etcher, sd-cards, usb-drives |
 
 ### [ChatGPTNextWeb/NextChat](../repos/chatgptnextweb-nextchat.md)
 
@@ -43,13 +43,13 @@ A Clash GUI based on tauri. Supports Windows, macOS and Linux.
 
 🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.
 
-### [hluk/CopyQ](../repos/hluk-copyq.md)
-
-Clipboard manager with advanced features
-
 ### [crmne/spotifast](../repos/crmne-spotifast.md)
 
 Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
+
+### [hluk/CopyQ](../repos/hluk-copyq.md)
+
+Clipboard manager with advanced features
 
 ### [xushengfeng/eSearch](../repos/xushengfeng-esearch.md)
 
