@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6311 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
+| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6524 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
 
 ### [appshubcc/Bettbox](../repos/appshubcc-bettbox.md)
 
