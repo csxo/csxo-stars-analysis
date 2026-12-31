@@ -5,8 +5,8 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 10698
-- **主语言**: C#
+- **Star 数**: 10708
+- **主语言**: Rust
 - **GitHub 主题**: `c-sharp`, `chinese-characters`, `converter`, `dotnet`, `dotnet-core`, `ime`
 
 ## 简介
