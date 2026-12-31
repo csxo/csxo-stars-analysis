@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1929 | Kotlin | android, image, image-watermark, tools, watermark |
+| [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md) | 7.0 | 1933 | Kotlin | android, image, image-watermark, tools, watermark |
 
 ### [rosuH/EasyWatermark](../repos/rosuh-easywatermark.md)
 
