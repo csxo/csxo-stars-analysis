@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36832 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36846 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
 
 ### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
 
