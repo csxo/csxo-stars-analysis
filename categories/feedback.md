@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [community/community](../repos/community-community.md) | 7.0 | 9056 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
-| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3841 | — | clipboard, feedback, paste, qt, qt5 |
+| [community/community](../repos/community-community.md) | 7.0 | 9062 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
+| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3846 | — | clipboard, feedback, paste, qt, qt5 |
 
 ### [community/community](../repos/community-community.md)
 
