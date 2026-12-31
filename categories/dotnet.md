@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15501 | C# | avalonia, avif, cross-platform, csharp, dotnet |
-| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10698 | C# | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
-| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9197 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
+| [d2phap/ImageGlass](../repos/d2phap-imageglass.md) | 7.0 | 15551 | C# | avalonia, avif, cross-platform, csharp, dotnet |
+| [studyzy/imewlconverter](../repos/studyzy-imewlconverter.md) | 7.0 | 10708 | Rust | c-sharp, chinese-characters, converter, dotnet, dotnet-core |
+| [LykosAI/StabilityMatrix](../repos/lykosai-stabilitymatrix.md) | 7.0 | 9199 | C# | ai, automatic1111, avalonia, comfyui, dotnet |
 | [jenius-apps/ambie](../repos/jenius-apps-ambie.md) | 7.0 | 2246 | C# | csharp, dotnet, relaxation, uwp, white-noise |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 61022 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 61174 | C# | csharp, dotnet, hacktoberfest, jellyfin |
 
 ### [d2phap/ImageGlass](../repos/d2phap-imageglass.md)
 
