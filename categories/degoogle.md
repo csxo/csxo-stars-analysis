@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20559 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
+| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20615 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
 
 ### [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md)
 
