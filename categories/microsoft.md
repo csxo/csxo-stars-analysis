@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194812 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
-| [ShadowWhisperer/Remove-MS-Edge](../repos/shadowwhisperer-remove-ms-edge.md) | 7.0 | 5611 | Batchfile | batch, edge, microsoft, removal, remove |
+| [microsoft/vscode](../repos/microsoft-vscode.md) | 7.0 | 194901 | TypeScript | editor, electron, microsoft, typescript, visual-studio-code |
+| [ShadowWhisperer/Remove-MS-Edge](../repos/shadowwhisperer-remove-ms-edge.md) | 7.0 | 5616 | Batchfile | batch, edge, microsoft, removal, remove |
 
 ### [microsoft/vscode](../repos/microsoft-vscode.md)
 
