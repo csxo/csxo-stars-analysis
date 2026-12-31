@@ -4,13 +4,13 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iina/iina](../repos/iina-iina.md) | 7.0 | 47741 | Swift | hacktoberfest, macos, mpv, swift, video |
-| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38833 | C | audio, c, ffmpeg, mplayer, mpv |
-| [hooke007/mpv_PlayKit](../repos/hooke007-mpv_playkit.md) | 7.0 | 7960 | GLSL | mpv, mpv-config, mpv-player, mpv-script, mpv-shader |
-| [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6991 | Python | dlna, linux, macos, media-renderer, mpv |
-| [diana7127/mpv.net-DW](../repos/diana7127-mpv-net-dw.md) | 7.0 | 2015 | — | audio-player, media-player, mediainfo, mpv, mpv-config |
-| [tomasklaen/uosc](../repos/tomasklaen-uosc.md) | 5.5 | 3602 | Lua | mpv, mpv-script |
-| [cyl0/ModernX](../repos/cyl0-modernx.md) | 5.0 | 773 | Lua | mpv |
+| [iina/iina](../repos/iina-iina.md) | 7.0 | 47777 | Swift | hacktoberfest, macos, mpv, swift, video |
+| [mpv-player/mpv](../repos/mpv-player-mpv.md) | 7.0 | 38902 | C | audio, c, ffmpeg, mplayer, mpv |
+| [hooke007/mpv_PlayKit](../repos/hooke007-mpv_playkit.md) | 7.0 | 7966 | GLSL | mpv, mpv-config, mpv-player, mpv-script, mpv-shader |
+| [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6992 | Python | dlna, linux, macos, media-renderer, mpv |
+| [diana7127/mpv.net-DW](../repos/diana7127-mpv-net-dw.md) | 7.0 | 2018 | — | audio-player, media-player, mediainfo, mpv, mpv-config |
+| [tomasklaen/uosc](../repos/tomasklaen-uosc.md) | 5.5 | 3609 | Lua | mpv, mpv-script |
+| [cyl0/ModernX](../repos/cyl0-modernx.md) | 5.0 | 772 | Lua | mpv |
 
 ### [iina/iina](../repos/iina-iina.md)
 
