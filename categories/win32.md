@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18381 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
-| [MicaForEveryone/MicaForEveryone](../repos/micaforeveryone-micaforeveryone.md) | 7.0 | 5310 | C# | acrylic, backdrop, mica, win32, windows |
+| [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md) | 7.0 | 18419 | C | c, c-plus-plus, pdf, pdf-viewer, win32 |
+| [MicaForEveryone/MicaForEveryone](../repos/micaforeveryone-micaforeveryone.md) | 7.0 | 5312 | C# | acrylic, backdrop, mica, win32, windows |
 
 ### [sumatrapdfreader/sumatrapdf](../repos/sumatrapdfreader-sumatrapdf.md)
 
