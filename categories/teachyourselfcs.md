@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md) | 6.5 | 22234 | — | chinese-translation, teachyourselfcs, translation, tutorial |
+| [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md) | 6.5 | 22230 | — | chinese-translation, teachyourselfcs, translation, tutorial |
 
 ### [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md)
 
