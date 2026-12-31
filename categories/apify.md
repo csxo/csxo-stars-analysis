@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26864 | TypeScript | apify, automation, crawler, crawling, headless |
+| [apify/crawlee](../repos/apify-crawlee.md) | 7.0 | 26889 | TypeScript | apify, automation, crawler, crawling, headless |
 
 ### [apify/crawlee](../repos/apify-crawlee.md)
 
