@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 4005 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
+| [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 4004 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
 
 ### [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md)
 
