@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97735 | Rust | gpui, rust-lang, text-editor, zed |
+| [zed-industries/zed](../repos/zed-industries-zed.md) | 6.5 | 97947 | Rust | gpui, rust-lang, text-editor, zed |
 
 ### [zed-industries/zed](../repos/zed-industries-zed.md)
 
