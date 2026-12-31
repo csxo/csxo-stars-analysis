@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 13419
+- **Star 数**: 13425
 - **主语言**: Rust
 - **GitHub 主题**: `clash`, `clash-meta`, `clash-nyanpasu`, `clash-rs`, `material-expressive`, `material-you`, `meow-rs`, `mihomo`, `react`, `rust`, `tauri-app`
 
