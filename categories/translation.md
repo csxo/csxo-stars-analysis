@@ -5,8 +5,8 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25151 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13973 | JavaScript | extension, translate, translation, translator, userscript |
-| [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md) | 6.5 | 22230 | — | chinese-translation, teachyourselfcs, translation, tutorial |
+| [fishjar/kiss-translator](../repos/fishjar-kiss-translator.md) | 7.0 | 13984 | JavaScript | extension, translate, translation, translator, userscript |
+| [izackwu/TeachYourselfCS-CN](../repos/izackwu-teachyourselfcs-cn.md) | 6.5 | 22228 | — | chinese-translation, teachyourselfcs, translation, tutorial |
 
 ### [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md)
 
