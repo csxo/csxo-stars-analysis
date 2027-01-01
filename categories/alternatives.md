@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20615 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
-| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 7011 | — | alternatives, awesome, awesome-list, curated-list, foss |
-| [KenneyNL/Adobe-Alternatives](../repos/kenneynl-adobe-alternatives.md) | 5.5 | 10117 | — | alternatives, list |
+| [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md) | 7.0 | 20636 | TypeScript | alternatives, apps, awesome, awesome-list, degoogle |
+| [piotrkulpinski/open-source-alternatives](../repos/piotrkulpinski-open-source-alternatives.md) | 7.0 | 7016 | — | alternatives, awesome, awesome-list, curated-list, foss |
+| [KenneyNL/Adobe-Alternatives](../repos/kenneynl-adobe-alternatives.md) | 5.5 | 10119 | — | alternatives, list |
 
 ### [pluja/awesome-privacy](../repos/pluja-awesome-privacy.md)
 
