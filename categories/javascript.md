@@ -4,28 +4,28 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292738 | Python | beginner-project, cpp, golang, javascript, project |
-| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 124915 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
+| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292766 | Python | beginner-project, cpp, golang, javascript, project |
+| [immich-app/immich](../repos/immich-app-immich.md) | 7.0 | 124994 | TypeScript | backup-tool, flutter, google-photos, google-photos-alternative, javascript |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft-web-dev-for-beginners.md) | 7.0 | 97378 | JavaScript | css, curriculum, education, html, javascript |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70691 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
-| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48413 | Svelte | collaboration, downloader, instagram, javascript, music |
-| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29949 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
-| [node-red/node-red](../repos/node-red-node-red.md) | 7.0 | 24061 | JavaScript | flow-based-programming, javascript, low-code, node-red, openjs-foundation |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23943 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17981 | Python | csharp, java, javascript, javascript-applications, mcp |
-| [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md) | 7.0 | 10780 | JavaScript | ember, ember-cli, file-sharing, javascript, peer-to-peer |
-| [imgly/background-removal-js](../repos/imgly-background-removal-js.md) | 7.0 | 7416 | TypeScript | background-removal, image-matting, image-segmentation, javascript, onnx |
-| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7323 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70717 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [imputnet/cobalt](../repos/imputnet-cobalt.md) | 7.0 | 48424 | Svelte | collaboration, downloader, instagram, javascript, music |
+| [sampotts/plyr](../repos/sampotts-plyr.md) | 7.0 | 29948 | JavaScript | deprecated, html5-video, javascript, plyr, videojs |
+| [node-red/node-red](../repos/node-red-node-red.md) | 7.0 | 24063 | JavaScript | flow-based-programming, javascript, low-code, node-red, openjs-foundation |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23954 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17990 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md) | 7.0 | 10781 | JavaScript | ember, ember-cli, file-sharing, javascript, peer-to-peer |
+| [imgly/background-removal-js](../repos/imgly-background-removal-js.md) | 7.0 | 7417 | TypeScript | background-removal, image-matting, image-segmentation, javascript, onnx |
+| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7320 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
 | [limbopro/Adblock4limbo](../repos/limbopro-adblock4limbo.md) | 7.0 | 4615 | JavaScript | adblock, adblocker, adguard, ios, javascript |
 | [binux/yaaw](../repos/binux-yaaw.md) | 7.0 | 2352 | JavaScript | aria2, aria2-web-frontend, gui, javascript, web |
 | [dnakov/little-rat](../repos/dnakov-little-rat.md) | 7.0 | 2331 | JavaScript | browser, chrome-extension, chromium, javascript, security-audit |
-| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1569 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
-| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 818 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
+| [F9y4ng/GreasyFork-Scripts](../repos/f9y4ng-greasyfork-scripts.md) | 7.0 | 1568 | JavaScript | font-rendering, greasemonkey, greasyfork, javascript, redirect |
+| [pavelkomarov/exportify](../repos/pavelkomarov-exportify.md) | 7.0 | 821 | Jupyter Notebook | data-analysis, github-pages-website, javascript, javascript-promise, jupyter-notebook |
 | [hardhackerlabs/themes](../repos/hardhackerlabs-themes.md) | 7.0 | 721 | — | color-scheme, cyberpunk, golang, iterm2, javascript |
 | [axetroy/anti-redirect](../repos/axetroy-anti-redirect.md) | 7.0 | 489 | TypeScript | axetroy, greasy, javascript, redirect, script |
-| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 275 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
-| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 57024 | TypeScript | electron, javascript, music-player, vue |
-| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20580 | TypeScript | javascript, music-player, react-native-app |
+| [ZenmoFeiShi/Qx](../repos/zenmofeishi-qx.md) | 7.0 | 277 | JavaScript | adblock, checkin, ios, javascript, quantumult-x |
+| [lyswhut/lx-music-desktop](../repos/lyswhut-lx-music-desktop.md) | 6.5 | 57052 | TypeScript | electron, javascript, music-player, vue |
+| [lyswhut/lx-music-mobile](../repos/lyswhut-lx-music-mobile.md) | 6.0 | 20603 | TypeScript | javascript, music-player, react-native-app |
 
 ### [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md)
 
