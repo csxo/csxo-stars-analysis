@@ -5,9 +5,9 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186755 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100382 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37736 | Java | android, android-tv, android-tv-box, java, kotlin |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17981 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100446 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [yuliskov/SmartTube](../repos/yuliskov-smarttube.md) | 7.0 | 37770 | Java | android, android-tv, android-tv-box, java, kotlin |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17990 | Python | csharp, java, javascript, javascript-applications, mcp |
 | [Jstarfish/JavaKeeper](../repos/jstarfish-javakeeper.md) | 7.0 | 2083 | — | algorithms, elasticsearch, java, jvm, kafka |
 
 ### [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md)
