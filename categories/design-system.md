@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [VoltAgent/awesome-design-md](../repos/voltagent-awesome-design-md.md) | 7.0 | 149631 | — | awesome-list, design-md, design-system, design-tokens, figma |
+| [VoltAgent/awesome-design-md](../repos/voltagent-awesome-design-md.md) | 7.0 | 150091 | — | awesome-list, design-md, design-system, design-tokens, figma |
 
 ### [VoltAgent/awesome-design-md](../repos/voltagent-awesome-design-md.md)
 
