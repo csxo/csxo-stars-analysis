@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 15856
+- **Star 数**: 15865
 - **主语言**: Swift
 - **GitHub 主题**: `ai-translation`, `codex`, `deepl`, `deepseek`, `dictionary`, `gemini`, `google`, `macos`, `mdict`, `ocr`, `ollama`, `openai`, `shortcuts`, `translate`, `translator`, `youdao`
 
