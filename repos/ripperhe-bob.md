@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 9782
+- **Star 数**: 9781
 - **主语言**: —
 - **GitHub 主题**: `ai-translation`, `chatgpt`, `claude`, `deepl`, `deepseek`, `doubao`, `gemini`, `kimi`, `llm`, `macos`, `macos-app`, `menubar`, `ocr`, `ollama`, `openai`, `qwen`, `translate`, `translation`, `translator`, `zhipuai`
 
