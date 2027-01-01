@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4158 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
-| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12084 | C++ | directwrite, font, font-rendering, mactype |
+| [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md) | 7.0 | 4157 | JavaScript | chinese, chinese-font, chinese-fonts, english-font, font |
+| [snowie2000/mactype](../repos/snowie2000-mactype.md) | 6.5 | 12093 | C++ | directwrite, font, font-rendering, mactype |
 
 ### [jaywcjlove/free-font](../repos/jaywcjlove-free-font.md)
 
