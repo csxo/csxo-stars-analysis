@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 148229 | TypeScript | iptv, m3u, playlist, streams, tv |
+| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 148445 | TypeScript | iptv, m3u, playlist, streams, tv |
 
 ### [iptv-org/iptv](../repos/iptv-org-iptv.md)
 
