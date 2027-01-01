@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11175 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
+| [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md) | 7.0 | 11178 | JavaScript | clash, http, loon, quantumultx, shadowrocket |
 | [NobyDa/Script](../repos/nobyda-script.md) | 7.0 | 8434 | JavaScript | jsbox, loon, nobyda, quantumultx, shadowrocket |
-| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2071 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
+| [zqzess/rule_for_quantumultX](../repos/zqzess-rule_for_quantumultx.md) | 7.0 | 2070 | JavaScript | adguardhome, clash, loon, quantumultx, shadowrocket |
 
 ### [sub-store-org/Sub-Store](../repos/sub-store-org-sub-store.md)
 
