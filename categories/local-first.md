@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 28160 | Rust | dpi, gpui, hid, hidpp, local-first |
-| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 20750 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md) | 7.0 | 28231 | Rust | dpi, gpui, hid, hidpp, local-first |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 20891 | TypeScript | ai-agents, bun, codex, electron, local-first |
 | [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2068 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
 
 ### [AprilNEA/OpenLogi](../repos/aprilnea-openlogi.md)
