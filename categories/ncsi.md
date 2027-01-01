@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5268 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
+| [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md) | 7.0 | 5270 | Go | blocker, dnscrypt, firewall, hostsfile, ncsi |
 
 ### [crazy-max/WindowsSpyBlocker](../repos/crazy-max-windowsspyblocker.md)
 
