@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15164 | Go | browser, browser-extension, chrome, edge, firefox |
-| [rcmaehl/MSEdgeRedirect](../repos/rcmaehl-msedgeredirect.md) | 7.0 | 5970 | AutoIt | edge, image-file-execution-options, msedge, uri, uri-manipulations |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15167 | Go | browser, browser-extension, chrome, edge, firefox |
+| [rcmaehl/MSEdgeRedirect](../repos/rcmaehl-msedgeredirect.md) | 7.0 | 5967 | AutoIt | edge, image-file-execution-options, msedge, uri, uri-manipulations |
 | [ShadowWhisperer/Remove-MS-Edge](../repos/shadowwhisperer-remove-ms-edge.md) | 7.0 | 5616 | Batchfile | batch, edge, microsoft, removal, remove |
 
 ### [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md)
