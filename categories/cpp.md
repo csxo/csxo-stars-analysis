@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292738 | Python | beginner-project, cpp, golang, javascript, project |
+| [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md) | 7.0 | 292766 | Python | beginner-project, cpp, golang, javascript, project |
 | [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186755 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34606 | C++ | cpp, cpp23, emulation, emulator, imgui |
-| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28308 | — | algorithms, c, cpp, cs-books, database |
-| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20694 | C++ | assembly-language, c, cpp, emulation, emulator |
-| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17243 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
+| [shadps4-emu/shadPS4](../repos/shadps4-emu-shadps4.md) | 7.0 | 34607 | C++ | cpp, cpp23, emulation, emulator, imgui |
+| [forthespada/CS-Books](../repos/forthespada-cs-books.md) | 7.0 | 28310 | — | algorithms, c, cpp, cs-books, database |
+| [RPCS3/rpcs3](../repos/rpcs3-rpcs3.md) | 7.0 | 20698 | C++ | assembly-language, c, cpp, emulation, emulator |
+| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17264 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
 
 ### [practical-tutorials/project-based-learning](../repos/practical-tutorials-project-based-learning.md)
 
