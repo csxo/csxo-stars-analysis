@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22838 | Vue | freetube, privacy, subscriptions, video, videos |
-| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 19172 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
+| [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md) | 7.0 | 22843 | Vue | freetube, privacy, subscriptions, video, videos |
+| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 19185 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
 
 ### [FreeTubeApp/FreeTube](../repos/freetubeapp-freetube.md)
 
