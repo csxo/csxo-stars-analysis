@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 33371 | — | adblock, gfw, proxy, shadowrocket, v2ray |
-| [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md) | 5.5 | 10254 | Go | geosite, v2ray |
+| [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md) | 7.0 | 33390 | — | adblock, gfw, proxy, shadowrocket, v2ray |
+| [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md) | 5.5 | 10260 | Go | geosite, v2ray |
 
 ### [Johnshall/Shadowrocket-ADBlock-Rules-Forever](../repos/johnshall-shadowrocket-adblock-rules-forever.md)
 
