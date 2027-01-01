@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 82217 | Python | agent, agent-development, ai-agent, claude, claude-code |
-| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 55003 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
-| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48632 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
-| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 42295 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
-| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23336 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
-| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 12379 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
-| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11882 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
-| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 5174 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
+| [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md) | 7.0 | 82235 | Python | agent, agent-development, ai-agent, claude, claude-code |
+| [CherryHQ/cherry-studio](../repos/cherryhq-cherry-studio.md) | 7.0 | 55040 | TypeScript | agent-skills, ai-agent, claude-code, codex, deepseek |
+| [zhayujie/CowAgent](../repos/zhayujie-cowagent.md) | 7.0 | 48661 | Python | ai, ai-agent, ai-agents, chatgpt-on-wechat, claude |
+| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 42345 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
+| [liyupi/ai-guide](../repos/liyupi-ai-guide.md) | 7.0 | 23360 | JavaScript | ai, ai-agent, artificial-intelligence, chatgpt, claude |
+| [wangzan101/Mika](../repos/wangzan101-mika.md) | 7.0 | 12405 | Kotlin | accessibility, ai-agent, android, automation, jetpack-compose |
+| [makecindy/cindy](../repos/makecindy-cindy.md) | 7.0 | 11900 | TypeScript | agent, ai-agent, ai-assistant, android, claude-code |
+| [nano-muse/nanoMuse](../repos/nano-muse-nanomuse.md) | 7.0 | 5216 | Kotlin | agent-skills, ai-agent, android, computer-use, cross-device |
 | [kellyvv/PhoneClaw](../repos/kellyvv-phoneclaw.md) | 7.0 | 1315 | Swift | agent-framework, ai-agent, gemma, ios, litert |
-| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 315 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
+| [taxueseek/argo](../repos/taxueseek-argo.md) | 7.0 | 314 | Python | academic-search, agent-tools, ai-agent, deep-research, dsh-ecosystem |
 
 ### [shareAI-lab/learn-claude-code](../repos/shareai-lab-learn-claude-code.md)
 
