@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43814 | Go | anticensorship, dns, network, proxy, reality |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34888 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29932 | — | adblock, adguard, anticensorship, chinalist, clash |
-| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25832 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
-| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19736 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
-| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6854 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
+| [XTLS/Xray-core](../repos/xtls-xray-core.md) | 7.0 | 43827 | Go | anticensorship, dns, network, proxy, reality |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34892 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [Loyalsoldier/clash-rules](../repos/loyalsoldier-clash-rules.md) | 7.0 | 29938 | — | adblock, adguard, anticensorship, chinalist, clash |
+| [gfwlist/gfwlist](../repos/gfwlist-gfwlist.md) | 7.0 | 25835 | — | anticensorship, censorship, censorship-circumvention, china, gfw |
+| [trojan-gfw/trojan](../repos/trojan-gfw-trojan.md) | 7.0 | 19735 | C++ | anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china |
+| [Loyalsoldier/geoip](../repos/loyalsoldier-geoip.md) | 7.0 | 6857 | Go | anti-censorship, anticensorship, clash, geoip, gfw |
 
 ### [XTLS/Xray-core](../repos/xtls-xray-core.md)
 
