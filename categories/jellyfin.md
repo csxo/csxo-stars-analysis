@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10780 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
-| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7323 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
-| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 61174 | C# | csharp, dotnet, hacktoberfest, jellyfin |
-| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6242 | C++ | jellyfin, jellyfin-client |
+| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10785 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
+| [SPlayer-Dev/SPlayer](../repos/splayer-dev-splayer.md) | 7.0 | 7320 | TypeScript | cross-platform, emby, javascript, jellyfin, media-server |
+| [jellyfin/jellyfin](../repos/jellyfin-jellyfin.md) | 6.5 | 61212 | C# | csharp, dotnet, hacktoberfest, jellyfin |
+| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6244 | C++ | jellyfin, jellyfin-client |
 
 ### [jeffvli/feishin](../repos/jeffvli-feishin.md)
 
