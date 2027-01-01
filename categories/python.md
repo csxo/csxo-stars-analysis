@@ -4,18 +4,18 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [vinta/awesome-python](../repos/vinta-awesome-python.md) | 7.0 | 343789 | Python | awesome, awesome-list, python, python-frameworks, python-libraries |
-| [yt-dlp/yt-dlp](../repos/yt-dlp-yt-dlp.md) | 7.0 | 219782 | Python | cli, downloader, python, sponsorblock, youtube-dl |
-| [taojy123/KeymouseGo](../repos/taojy123-keymousego.md) | 7.0 | 10725 | Python | automate, keyboard, mouse, python, simulation |
-| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7371 | Python | plugin, python, qbittorrent, search, search-engine |
-| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4263 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
+| [vinta/awesome-python](../repos/vinta-awesome-python.md) | 7.0 | 344005 | Python | awesome, awesome-list, python, python-frameworks, python-libraries |
+| [yt-dlp/yt-dlp](../repos/yt-dlp-yt-dlp.md) | 7.0 | 220011 | Python | cli, downloader, python, sponsorblock, youtube-dl |
+| [taojy123/KeymouseGo](../repos/taojy123-keymousego.md) | 7.0 | 10724 | Python | automate, keyboard, mouse, python, simulation |
+| [qbittorrent/search-plugins](../repos/qbittorrent-search-plugins.md) | 7.0 | 7372 | Python | plugin, python, qbittorrent, search, search-engine |
+| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4262 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
 | [joeseesun/lexfridman-cn](../repos/joeseesun-lexfridman-cn.md) | 7.0 | 256 | HTML | ai-translation, chinese, lex-fridman, podcast, python |
 | [blixvip/easyedit](../repos/blixvip-easyedit.md) | 7.0 | 173 | Python | beat-detection, captions, ffmpeg, python, video-editing |
-| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 199823 | Python | awesome, github, hellogithub, python |
-| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 150143 | Python | agents, llms, python, rag |
-| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 37129 | Python | honkai-star-rail, mihomo, python, star-rail-api |
+| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 200060 | Python | awesome, github, hellogithub, python |
+| [Shubhamsaboo/awesome-llm-apps](../repos/shubhamsaboo-awesome-llm-apps.md) | 6.5 | 150210 | Python | agents, llms, python, rag |
+| [MetaCubeX/mihomo](../repos/metacubex-mihomo.md) | 6.5 | 37163 | Python | honkai-star-rail, mihomo, python, star-rail-api |
 | [pytube/pytube](../repos/pytube-pytube.md) | 6.0 | 13213 | Python | python, youtube, youtube-downloader |
-| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32481 | Python | openai, python |
+| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32489 | Python | openai, python |
 
 ### [vinta/awesome-python](../repos/vinta-awesome-python.md)
 
