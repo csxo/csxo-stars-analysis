@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 5168
+- **Star 数**: 5169
 - **主语言**: Rust
 - **GitHub 主题**: `csharp`, `macos`, `rust`, `tai`, `tauri`, `time-tracker`, `windows`, `wpf`
 
