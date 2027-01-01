@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [AIsouler/MyClash](../repos/aisouler-myclash.md) | 6.0 | 1615 | JavaScript | clash, mihomo, mihomo-config |
+| [AIsouler/MyClash](../repos/aisouler-myclash.md) | 6.0 | 1621 | JavaScript | clash, mihomo, mihomo-config |
 
 ### [AIsouler/MyClash](../repos/aisouler-myclash.md)
 
