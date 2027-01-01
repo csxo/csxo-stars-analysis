@@ -5,8 +5,8 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46872 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23480 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11084 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [HyNetworks/hysteria](../repos/hynetworks-hysteria.md) | 7.0 | 23482 | Go | censorship-circumvention, golang, http-proxy, hysteria, proxy |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11087 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
 | [yuaotian/antigravity-proxy](../repos/yuaotian-antigravity-proxy.md) | 7.0 | 7004 | JavaScript | antigravity, dll-injection, force-proxy-network-hook, http-proxy, minhook |
 
 ### [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md)
