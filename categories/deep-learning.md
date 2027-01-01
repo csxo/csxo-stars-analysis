@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 170555 | Python | audio, deep-learning, deepseek, gemma, glm |
-| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165533 | Python | ai, ai-art, deep-learning, diffusion, gradio |
-| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 81119 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
-| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72357 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
-| [babysor/UniversalThroat](../repos/babysor-universalthroat.md) | 7.0 | 36846 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
+| [huggingface/transformers](../repos/huggingface-transformers.md) | 7.0 | 170590 | Python | audio, deep-learning, deepseek, gemma, glm |
+| [AUTOMATIC1111/stable-diffusion-webui](../repos/automatic1111-stable-diffusion-webui.md) | 7.0 | 165529 | Python | ai, ai-art, deep-learning, diffusion, gradio |
+| [dair-ai/Prompt-Engineering-Guide](../repos/dair-ai-prompt-engineering-guide.md) | 7.0 | 81126 | MDX | agent, agents, ai-agents, chatgpt, deep-learning |
+| [microsoft/AI-For-Beginners](../repos/microsoft-ai-for-beginners.md) | 7.0 | 72379 | Jupyter Notebook | ai, artificial-intelligence, cnn, computer-vision, deep-learning |
+| [babysor/UniThroat](../repos/babysor-unithroat.md) | 7.0 | 36849 | Rust | ai, deep-learning, pytorch, speech, text-to-speech |
 | [datawhalechina/leedl-tutorial](../repos/datawhalechina-leedl-tutorial.md) | 7.0 | 16922 | Jupyter Notebook | bert, chatgpt, cnn, deep-learning, diffusion |
 | [tatsu-lab/stanford_alpaca](../repos/tatsu-lab-stanford_alpaca.md) | 6.0 | 30211 | Python | deep-learning, instruction-following, language-model |
 
@@ -28,7 +28,7 @@ Stable Diffusion web UI
 
 12 Weeks, 24 Lessons, AI for All!
 
-### [babysor/UniversalThroat](../repos/babysor-universalthroat.md)
+### [babysor/UniThroat](../repos/babysor-unithroat.md)
 
 🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time
 
