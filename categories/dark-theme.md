@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22730 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8708 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22729 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8705 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
 
 ### [darkreader/darkreader](../repos/darkreader-darkreader.md)
 
