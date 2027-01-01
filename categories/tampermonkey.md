@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10322 | JavaScript | github, release, steam, tampermonkey, userscript |
+| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10325 | JavaScript | github, release, steam, tampermonkey, userscript |
 | [TheRealJoelmatic/RemoveAdblockThing](../repos/therealjoelmatic-removeadblockthing.md) | 7.0 | 5965 | JavaScript | adblock, remove-not-allowed, tampermonkey, tampermonkey-userscript, undetected |
 | [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3815 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
-| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2888 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
+| [prinsss/twitter-web-exporter](../repos/prinsss-twitter-web-exporter.md) | 7.0 | 2890 | TypeScript | archiver, exporter, tampermonkey, twitter, twitter-api |
 | [machsix/Super-preloader](../repos/machsix-super-preloader.md) | 6.5 | 647 | JavaScript | greasemonkey, tampermonkey, userscript, violentmonkey |
-| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31537 | TypeScript | bilibili, tampermonkey, userscript |
+| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31545 | TypeScript | bilibili, tampermonkey, userscript |
 | [langren1353/GM_script](../repos/langren1353-gm_script.md) | 6.0 | 6062 | JavaScript | gm-scripts, greasemonkey, tampermonkey |
 | [adlered/CSDNGreener](../repos/adlered-csdngreener.md) | 6.0 | 4295 | JavaScript | csdn, tampermonkey, userscript |
 
