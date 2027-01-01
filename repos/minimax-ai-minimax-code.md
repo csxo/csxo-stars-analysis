@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 6.0/10
-- **Star 数**: 4517
+- **Star 数**: 4524
 - **主语言**: TypeScript
 - **GitHub 主题**: `coding-agents`, `harness`, `minimax`
 
