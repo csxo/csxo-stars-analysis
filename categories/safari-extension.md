@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5051 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
+| [quoid/userscripts](../repos/quoid-userscripts.md) | 7.0 | 5055 | Swift | safari, safari-app-extension, safari-extension, swift, userscript |
 
 ### [quoid/userscripts](../repos/quoid-userscripts.md)
 
