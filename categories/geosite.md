@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md) | 5.5 | 10254 | Go | geosite, v2ray |
+| [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md) | 5.5 | 10260 | Go | geosite, v2ray |
 
 ### [v2fly/domain-list-community](../repos/v2fly-domain-list-community.md)
 
