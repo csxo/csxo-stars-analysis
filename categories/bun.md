@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 42295 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
-| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 20750 | TypeScript | ai-agents, bun, codex, electron, local-first |
+| [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md) | 7.0 | 42345 | TypeScript | ai-agent, ai-coding-agent, anthropic, bun, claude |
+| [openbot-hub/openbot](../repos/openbot-hub-openbot.md) | 7.0 | 20891 | TypeScript | ai-agents, bun, codex, electron, local-first |
 
 ### [can1357/oh-my-pi](../repos/can1357-oh-my-pi.md)
 
