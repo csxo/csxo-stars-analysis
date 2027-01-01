@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27650 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
-| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1637 | — | ad, adblock, android, hosts |
-| [googlehosts/hosts](../repos/googlehosts-hosts.md) | 5.0 | 20498 | — | hosts |
+| [oldj/SwitchHosts](../repos/oldj-switchhosts.md) | 7.0 | 27657 | TypeScript | electron, hosts, hostseditor, hostsfile, switch-hosts |
+| [otobtc/ADhosts](../repos/otobtc-adhosts.md) | 6.5 | 1638 | — | ad, adblock, android, hosts |
+| [googlehosts/hosts](../repos/googlehosts-hosts.md) | 5.0 | 20497 | — | hosts |
 
 ### [oldj/SwitchHosts](../repos/oldj-switchhosts.md)
 
