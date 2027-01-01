@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31631 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
-| [omnivore-app/omnivore](../repos/omnivore-app-omnivore.md) | 7.0 | 16473 | TypeScript | bookmarks, logseq, logseq-plugin, productivity, read-it-later |
+| [karakeep-app/karakeep](../repos/karakeep-app-karakeep.md) | 7.0 | 31643 | TypeScript | bookmark-manager, bookmarks, bookmarks-manager, nextjs, react-native |
+| [omnivore-app/omnivore](../repos/omnivore-app-omnivore.md) | 7.0 | 16472 | TypeScript | bookmarks, logseq, logseq-plugin, productivity, read-it-later |
 | [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2068 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
 | [kubai087/lumno-extension](../repos/kubai087-lumno-extension.md) | 7.0 | 407 | TypeScript | arc-browser, bookmarks, browser-extension, browser-history, chrome-extension |
 
