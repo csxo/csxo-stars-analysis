@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10654 | Swift | feed-reader, ios, json-feed, macos, rss |
-| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7736 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
+| [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md) | 7.0 | 10656 | Swift | feed-reader, ios, json-feed, macos, rss |
+| [samuelclay/NewsBlur](../repos/samuelclay-newsblur.md) | 7.0 | 7739 | HTML | android, elasticsearch, feed-reader, ios, mongodb |
 | [DevXDojo/MrRSS](../repos/devxdojo-mrrss.md) | 7.0 | 2721 | Go | ai, atom, feed-reader, feeds, rss |
 
 ### [Ranchero-Software/NetNewsWire](../repos/ranchero-software-netnewswire.md)
