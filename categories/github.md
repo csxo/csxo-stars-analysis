@@ -4,12 +4,12 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10322 | JavaScript | github, release, steam, tampermonkey, userscript |
-| [community/community](../repos/community-community.md) | 7.0 | 9062 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
-| [lcomplete/huntly](../repos/lcomplete-huntly.md) | 7.0 | 2352 | TypeScript | extension-chrome, github, pocket, react, rss |
+| [XIU2/UserScript](../repos/xiu2-userscript.md) | 7.0 | 10325 | JavaScript | github, release, steam, tampermonkey, userscript |
+| [community/community](../repos/community-community.md) | 7.0 | 9069 | Ruby | feedback, github, github-actions, github-codespaces, github-discussions |
+| [lcomplete/huntly](../repos/lcomplete-huntly.md) | 7.0 | 2351 | TypeScript | extension-chrome, github, pocket, react, rss |
 | [howie6879/weekly](../repos/howie6879-weekly.md) | 7.0 | 1042 | Python | awesome, backend, front-end, github, rss |
 | [said7388/github-portfolio](../repos/said7388-github-portfolio.md) | 7.0 | 269 | JavaScript | developer-portfolio, gitfolio, github, github-pages, github-portfolio |
-| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 199823 | Python | awesome, github, hellogithub, python |
+| [521xueweihan/HelloGitHub](../repos/521xueweihan-hellogithub.md) | 6.5 | 200060 | Python | awesome, github, hellogithub, python |
 
 ### [XIU2/UserScript](../repos/xiu2-userscript.md)
 
