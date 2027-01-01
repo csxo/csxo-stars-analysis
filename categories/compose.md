@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 47069 | Kotlin | accessibility, android, auto, click, compose |
-| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20167 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
-| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7826 | Kotlin | android, compose, f-droid, kotlin, material-design |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 47110 | Kotlin | accessibility, android, auto, click, compose |
+| [amir1376/ab-download-manager](../repos/amir1376-ab-download-manager.md) | 7.0 | 20180 | Kotlin | chrome, compose, compose-desktop, compose-multiplatform, desktop |
+| [ReadYouApp/ReadYou](../repos/readyouapp-readyou.md) | 7.0 | 7828 | Kotlin | android, compose, f-droid, kotlin, material-design |
 
 ### [gkd-kit/gkd](../repos/gkd-kit-gkd.md)
 
