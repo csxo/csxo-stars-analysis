@@ -4,15 +4,15 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70691 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
+| [gorhill/uBlock](../repos/gorhill-ublock.md) | 7.0 | 70717 | JavaScript | blocker, browser-extension, chromium, firefox, javascript |
 | [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25151 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15164 | Go | browser, browser-extension, chrome, edge, firefox |
-| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14582 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8708 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
-| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7462 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6718 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [moonD4rk/HackBrowserData](../repos/moond4rk-hackbrowserdata.md) | 7.0 | 15167 | Go | browser, browser-extension, chrome, edge, firefox |
+| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14592 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8705 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7461 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6720 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
 | [iorate/ublacklist](../repos/iorate-ublacklist.md) | 7.0 | 6712 | TypeScript | blocker, blocklist, browser-extension, chrome-extension, edge-addon |
-| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3888 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
+| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3890 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
 | [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2798 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
 | [kubai087/lumno-extension](../repos/kubai087-lumno-extension.md) | 7.0 | 407 | TypeScript | arc-browser, bookmarks, browser-extension, browser-history, chrome-extension |
 
