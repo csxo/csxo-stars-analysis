@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [microsoft/markitdown](../repos/microsoft-markitdown.md) | 7.0 | 205736 | Python | autogen, autogen-extension, langchain, markdown, microsoft-office |
-| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65408 | Go | docker, foss, go, markdown, memo |
-| [doocs/md](../repos/doocs-md.md) | 7.0 | 13689 | TypeScript | ai-bot, doocs, editor, llm, markdown |
+| [microsoft/markitdown](../repos/microsoft-markitdown.md) | 7.0 | 205925 | Python | autogen, autogen-extension, langchain, markdown, microsoft-office |
+| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65412 | Go | docker, foss, go, markdown, memo |
+| [doocs/md](../repos/doocs-md.md) | 7.0 | 13691 | TypeScript | ai-bot, doocs, editor, llm, markdown |
 | [Vanessa219/vditor](../repos/vanessa219-vditor.md) | 7.0 | 11497 | TypeScript | commonmark, editor, gfm, lute, markdown |
-| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4263 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
+| [Python-Markdown/markdown](../repos/python-markdown-markdown.md) | 7.0 | 4262 | Python | markdown, markdown-parser, markdown-to-html, python, python-markdown |
 | [nicejade/markdown-online-editor](../repos/nicejade-markdown-online-editor.md) | 7.0 | 4004 | CSS | editor, flowchart, gantt-diagram, markdown, sequence-diagram |
 | [afar1/fieldtheory-cli](../repos/afar1-fieldtheory-cli.md) | 7.0 | 2068 | TypeScript | agent-tools, bookmarks, cli, local-first, markdown |
 | [yzane/vscode-markdown-pdf](../repos/yzane-vscode-markdown-pdf.md) | 7.0 | 1353 | HTML | markdown, mermaid, pdf, plantuml, visual-studio-code |
