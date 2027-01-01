@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 67851 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
-| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 19172 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
+| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 68002 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
+| [hellzerg/optimizer](../repos/hellzerg-optimizer.md) | 7.0 | 19185 | C# | cleanup, hosts-file, optimize, privacy, registry-hacks |
 
 ### [Raphire/Win11Debloat](../repos/raphire-win11debloat.md)
 
