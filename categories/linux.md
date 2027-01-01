@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 169307 | Rust | clash, clash-meta, clash-verge, linux, mac |
-| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 163026 | — | bash, documentation, linux, macos, unix |
-| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 60314 | TypeScript | aria2, bt, download, electron, linux |
-| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24662 | — | brave, browser, chromium, linux, macos |
-| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19256 | JavaScript | linux, macos, ocr, pot, pot-app |
-| [v2rayA/v2rayA](../repos/v2raya-v2raya.md) | 7.0 | 16012 | Go | gfw, gui, hy2, juicity, linux |
-| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14943 | C++ | desktop, editor, linux, macos, notepad |
-| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9852 | TypeScript | electron, linux, macos, react, rss |
-| [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6992 | Python | dlna, linux, macos, media-renderer, mpv |
-| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3188 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
+| [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md) | 7.0 | 169545 | Rust | clash, clash-meta, clash-verge, linux, mac |
+| [jlevy/the-art-of-command-line](../repos/jlevy-the-art-of-command-line.md) | 7.0 | 163027 | — | bash, documentation, linux, macos, unix |
+| [agalwood/Motrix](../repos/agalwood-motrix.md) | 7.0 | 60350 | TypeScript | aria2, bt, download, electron, linux |
+| [brave/brave-browser](../repos/brave-brave-browser.md) | 7.0 | 24678 | — | brave, browser, chromium, linux, macos |
+| [pot-app/pot-desktop](../repos/pot-app-pot-desktop.md) | 7.0 | 19251 | JavaScript | linux, macos, ocr, pot, pot-app |
+| [v2rayA/v2rayA](../repos/v2raya-v2raya.md) | 7.0 | 16015 | Go | gfw, gui, hy2, juicity, linux |
+| [dail8859/NotepadNext](../repos/dail8859-notepadnext.md) | 7.0 | 14946 | C++ | desktop, editor, linux, macos, notepad |
+| [yang991178/fluent-reader](../repos/yang991178-fluent-reader.md) | 7.0 | 9850 | TypeScript | electron, linux, macos, react, rss |
+| [xfangfang/Macast](../repos/xfangfang-macast.md) | 7.0 | 6989 | Python | dlna, linux, macos, media-renderer, mpv |
+| [easymodo/qimgv](../repos/easymodo-qimgv.md) | 7.0 | 3189 | C++ | c-plus-plus, cross-platform, image-viewer, libmpv, linux |
 
 ### [clash-verge-rev/clash-verge-rev](../repos/clash-verge-rev-clash-verge-rev.md)
 
