@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41734 | Java | 4k, android, bandcamp, download-videos, newpipe |
+| [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md) | 7.0 | 41752 | Java | 4k, android, bandcamp, download-videos, newpipe |
 
 ### [TeamNewPipe/NewPipe](../repos/teamnewpipe-newpipe.md)
 
