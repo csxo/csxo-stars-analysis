@@ -5,27 +5,27 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25151 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23943 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
-| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22730 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
-| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14451 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
-| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13501 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8708 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
-| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7462 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
-| [webclipper/web-clipper](../repos/webclipper-web-clipper.md) | 7.0 | 6893 | TypeScript | chrome-extension, notion, onenote, readability, web-clipper |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6718 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [xifangczy/cat-catch](../repos/xifangczy-cat-catch.md) | 7.0 | 23954 | JavaScript | chrome, chrome-extension, firefox, firefox-extension, javascript |
+| [darkreader/darkreader](../repos/darkreader-darkreader.md) | 7.0 | 22729 | TypeScript | accessibility, chrome-extension, dark-mode, dark-theme, darkmode |
+| [ajayyy/SponsorBlock](../repos/ajayyy-sponsorblock.md) | 7.0 | 14455 | TypeScript | adblock, adblocker, chrome, chrome-extension, chromium |
+| [crimx/ext-saladict](../repos/crimx-ext-saladict.md) | 7.0 | 13503 | TypeScript | chrome, chrome-extension, dictionaries, extension, firefox |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8705 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [DIYgod/RSSHub-Radar](../repos/diygod-rsshub-radar.md) | 7.0 | 7461 | TypeScript | browser-extension, chrome-extension, firefox-addon, rss, rsshub |
+| [webclipper/web-clipper](../repos/webclipper-web-clipper.md) | 7.0 | 6894 | TypeScript | chrome-extension, notion, onenote, readability, web-clipper |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6720 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
 | [iorate/ublacklist](../repos/iorate-ublacklist.md) | 7.0 | 6712 | TypeScript | blocker, blocklist, browser-extension, chrome-extension, edge-addon |
-| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6215 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
-| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5890 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
-| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4399 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
-| [deathau/markdownload](../repos/deathau-markdownload.md) | 7.0 | 4082 | JavaScript | chrome-extension, edge-extension, firefox-addon, firefox-extension, firefox-webextension |
-| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3924 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
-| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3888 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
+| [scriptscat/scriptcat](../repos/scriptscat-scriptcat.md) | 7.0 | 6224 | TypeScript | chrome-extension, greasemonkey-userscript, scriptcat, userscript, webextension |
+| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5891 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
+| [yaojingang/GEOFlow](../repos/yaojingang-geoflow.md) | 7.0 | 4403 | PHP | ai, chrome-extension, cms, content-automation, generative-engine-optimization |
+| [deathau/markdownload](../repos/deathau-markdownload.md) | 7.0 | 4083 | JavaScript | chrome-extension, edge-extension, firefox-addon, firefox-extension, firefox-webextension |
+| [EFForg/privacybadger](../repos/efforg-privacybadger.md) | 7.0 | 3926 | JavaScript | browser-fingerprinting, chrome-extension, cookies, fingerprinting, firefox-extension |
+| [dessant/search-by-image](../repos/dessant-search-by-image.md) | 7.0 | 3890 | JavaScript | browser-extension, chrome-extension, firefox-extension, google, image |
 | [xxxily/h5player](../repos/xxxily-h5player.md) | 7.0 | 3815 | TypeScript | chrome-extension, h5player, player, tampermonkey, userscript |
 | [salarcode/SmartProxy](../repos/salarcode-smartproxy.md) | 7.0 | 2798 | TypeScript | browser-extension, chrome, chrome-extension, edge-extension, firefox |
 | [dnakov/little-rat](../repos/dnakov-little-rat.md) | 7.0 | 2331 | JavaScript | browser, chrome-extension, chromium, javascript, security-audit |
 | [joeseesun/qiaomu-clipper](../repos/joeseesun-qiaomu-clipper.md) | 7.0 | 429 | TypeScript | ai-chat, chrome-extension, markdown, obsidian, obsidian-clipper |
 | [kubai087/lumno-extension](../repos/kubai087-lumno-extension.md) | 7.0 | 407 | TypeScript | arc-browser, bookmarks, browser-extension, browser-history, chrome-extension |
-| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 205 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
+| [mstcvk/mc-download-manager](../repos/mstcvk-mc-download-manager.md) | 7.0 | 208 | Swift | brave, chrome-extension, download-manager, homebrew, homebrew-cask |
 | [BlackGlory/extension-binary-search](../repos/blackglory-extension-binary-search.md) | 6.5 | 49 | TypeScript | chrome-extension, edge-extension, manifest-v3, typescript |
 | [NeverDecaf/chromium-web-store](../repos/neverdecaf-chromium-web-store.md) | 6.0 | 3402 | JavaScript | chrome-extension, chromium, ungoogled-chromium |
 | [danny0838/content-farm-terminator](../repos/danny0838-content-farm-terminator.md) | 5.5 | 1417 | JavaScript | chrome-extension, firefox-addon |
