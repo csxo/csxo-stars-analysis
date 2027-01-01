@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16919 | PHP | feed, freshrss, news-aggregator, php, rss |
-| [guanguans/favorite-link](../repos/guanguans-favorite-link.md) | 7.0 | 3371 | PHP | awesome, awesome-links, awesome-list, awesome-lists, feed |
+| [FreshRSS/FreshRSS](../repos/freshrss-freshrss.md) | 7.0 | 16927 | PHP | feed, freshrss, news-aggregator, php, rss |
+| [guanguans/favorite-link](../repos/guanguans-favorite-link.md) | 7.0 | 3372 | PHP | awesome, awesome-links, awesome-list, awesome-lists, feed |
 | [versun/RSSBox](../repos/versun-rssbox.md) | 7.0 | 686 | Python | ai, digest, django, feed, filter |
 | [jaywcjlove/quick-rss](../repos/jaywcjlove-quick-rss.md) | 7.0 | 638 | Swift | feed, feeds, jaywcjlove, macos, macos-app |
 
