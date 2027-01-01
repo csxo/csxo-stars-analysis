@@ -4,14 +4,14 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47891 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
-| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31926 | Go | bilibili, crawler, download, downloader, go |
-| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8708 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
-| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6718 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
-| [liuliuya2333/LiLite](../repos/liuliuya2333-lilite.md) | 7.0 | 671 | Swift | altstore, avplayer, bilibili, bilibili-client, bilibili-ios |
+| [DIYgod/RSSHub](../repos/diygod-rsshub.md) | 7.0 | 47904 | TypeScript | bilibili, douban, dribbble, instagram, lofter |
+| [iawia002/lux](../repos/iawia002-lux.md) | 7.0 | 31922 | Go | bilibili, crawler, download, downloader, go |
+| [BewlyBewly/BewlyBewly](../repos/bewlybewly-bewlybewly.md) | 7.0 | 8705 | Vue | bilibili, browser-extension, chrome-extension, dark-mode, dark-theme |
+| [hanydd/BilibiliSponsorBlock](../repos/hanydd-bilibilisponsorblock.md) | 7.0 | 6720 | — | adblock, bilibili, browser-extension, chrome, chrome-extension |
+| [liuliuya2333/LiLite](../repos/liuliuya2333-lilite.md) | 7.0 | 677 | Swift | altstore, avplayer, bilibili, bilibili-client, bilibili-ios |
 | [VentusUta/BewlyBewly-AveMujica](../repos/ventusuta-bewlybewly-avemujica.md) | 6.5 | 678 | TypeScript | bewly, bewlybewly, bili, bilibili |
-| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31537 | TypeScript | bilibili, tampermonkey, userscript |
-| [keleus/BewlyCat](../repos/keleus-bewlycat.md) | 6.0 | 4938 | TypeScript | bewlybewly, bili, bilibili |
+| [the1812/Bilibili-Evolved](../repos/the1812-bilibili-evolved.md) | 6.0 | 31545 | TypeScript | bilibili, tampermonkey, userscript |
+| [keleus/BewlyCat](../repos/keleus-bewlycat.md) | 6.0 | 4945 | TypeScript | bewlybewly, bili, bilibili |
 | [Biliverse/Universe](../repos/biliverse-universe.md) | 5.0 | 1237 | — | bilibili |
 
 ### [DIYgod/RSSHub](../repos/diygod-rsshub.md)
