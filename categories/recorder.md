@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28152 | C# | editor, gif, recorder, sketchboard, video |
+| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28157 | C# | editor, gif, recorder, sketchboard, video |
 
 ### [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md)
 
