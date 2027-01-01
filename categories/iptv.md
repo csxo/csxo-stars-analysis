@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 148229 | TypeScript | iptv, m3u, playlist, streams, tv |
-| [imDazui/Tvlist-awesome-m3u-m3u8](../repos/imdazui-tvlist-awesome-m3u-m3u8.md) | 7.0 | 30761 | — | awesome, iptv, iptv-channels, iptv-free, iptv-m3u8 |
-| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29272 | JavaScript | china, converter, epg, iptv, ipv6 |
-| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26818 | Python | auto-update, awesome, epg, iptv, iptv-api |
+| [iptv-org/iptv](../repos/iptv-org-iptv.md) | 7.0 | 148445 | TypeScript | iptv, m3u, playlist, streams, tv |
+| [imDazui/Tvlist-awesome-m3u-m3u8](../repos/imdazui-tvlist-awesome-m3u-m3u8.md) | 7.0 | 30769 | — | awesome, iptv, iptv-channels, iptv-free, iptv-m3u8 |
+| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29274 | JavaScript | china, converter, epg, iptv, ipv6 |
+| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26840 | Python | auto-update, awesome, epg, iptv, iptv-api |
 
 ### [iptv-org/iptv](../repos/iptv-org-iptv.md)
 
