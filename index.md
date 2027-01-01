@@ -2,16 +2,16 @@
 
 > 由 GitHub Stars Analyzer 自动生成
 
-- **Star 总数**: 696  
-- **已分析**: 696  
+- **Star 总数**: 697  
+- **已分析**: 697  
 - **分类数**: 1278
 
 ## 分类总览
 
 | Category | Projects |
 | --- | ---: |
-| [Other](categories/other.md) | 473 |
-| [(none)](categories/none.md) | 170 |
+| [Other](categories/other.md) | 474 |
+| [(none)](categories/none.md) | 171 |
 | [AI / LLM](categories/ai-llm.md) | 92 |
 | [Frontend](categories/frontend.md) | 65 |
 | [ai](categories/ai.md) | 44 |
@@ -1321,8 +1321,8 @@
 | C | 15 |
 | Dart | 11 |
 | Jupyter Notebook | 8 |
+| Java | 7 |
 | Lua | 7 |
-| Java | 6 |
 
 ---
-_生成时间: 2026-12-31T11:49:37Z_
+_生成时间: 2027-01-01T12:02:46Z_
