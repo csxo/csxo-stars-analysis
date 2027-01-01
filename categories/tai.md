@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5168 | Rust | csharp, tai, wpf |
+| [woijfwefw/Tai](../repos/woijfwefw-tai.md) | 6.0 | 5169 | Rust | csharp, tai, wpf |
 
 ### [woijfwefw/Tai](../repos/woijfwefw-tai.md)
 
