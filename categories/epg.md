@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29272 | JavaScript | china, converter, epg, iptv, ipv6 |
-| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26818 | Python | auto-update, awesome, epg, iptv, iptv-api |
+| [fanmingming/live](../repos/fanmingming-live.md) | 7.0 | 29274 | JavaScript | china, converter, epg, iptv, ipv6 |
+| [Guovin/iptv-api](../repos/guovin-iptv-api.md) | 7.0 | 26840 | Python | auto-update, awesome, epg, iptv, iptv-api |
 
 ### [fanmingming/live](../repos/fanmingming-live.md)
 
