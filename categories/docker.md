@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100382 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
-| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65408 | Go | docker, foss, go, markdown, memo |
-| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 65073 | TypeScript | ai, bark, data-analysis, docker, hot-news |
-| [mastodon/mastodon](../repos/mastodon-mastodon.md) | 7.0 | 50980 | Ruby | activity-stream, activitypub, docker, fediverse, mastodon |
-| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 22022 | Python | cnn, demo, docker, face-recognition, fastapi |
+| [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md) | 7.0 | 100446 | TypeScript | docker, hacktoberfest, java, pdf, pdf-converter |
+| [usememos/memos](../repos/usememos-memos.md) | 7.0 | 65412 | Go | docker, foss, go, markdown, memo |
+| [sansan0/TrendRadar](../repos/sansan0-trendradar.md) | 7.0 | 65243 | TypeScript | ai, bark, data-analysis, docker, hot-news |
+| [mastodon/mastodon](../repos/mastodon-mastodon.md) | 7.0 | 50989 | Ruby | activity-stream, activitypub, docker, fediverse, mastodon |
+| [Zeyi-Lin/HivisionIDPhotos](../repos/zeyi-lin-hivisionidphotos.md) | 7.0 | 22035 | Python | cnn, demo, docker, face-recognition, fastapi |
 
 ### [Stirling-Tools/Stirling-PDF](../repos/stirling-tools-stirling-pdf.md)
 
