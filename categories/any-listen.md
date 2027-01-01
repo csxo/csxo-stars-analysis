@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5728 | TypeScript | any-listen, music-player, nas |
+| [any-listen/any-listen](../repos/any-listen-any-listen.md) | 6.0 | 5759 | TypeScript | any-listen, music-player, nas |
 
 ### [any-listen/any-listen](../repos/any-listen-any-listen.md)
 
