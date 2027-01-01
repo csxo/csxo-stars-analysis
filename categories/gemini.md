@@ -4,11 +4,11 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110480 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
-| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64905 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
-| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 9184 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
+| [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md) | 7.0 | 110511 | TypeScript | ai, ai-agents, cli, gemini, gemini-api |
+| [tw93/Pake](../repos/tw93-pake.md) | 7.0 | 64925 | Rust | chatgpt, claude, desktop, gemini, hight-performance |
+| [dimthink/PriceAI](../repos/dimthink-priceai.md) | 7.0 | 9231 | TypeScript | ai, ai-subscription, chatgpt, claude, gemini |
 | [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6915 | Python | elevenlabs, gemini, genai, notebooklm, openai |
-| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5890 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
+| [GargantuaX/gemini-watermark-remover](../repos/gargantuax-gemini-watermark-remover.md) | 7.0 | 5891 | JavaScript | chrome-extension, gemini, gemini-video-watermark-remover, gemini-watermark-remover, skills |
 
 ### [google-gemini/gemini-cli](../repos/google-gemini-gemini-cli.md)
 
