@@ -5,7 +5,7 @@
 ## 元信息
 
 - **价值评分**: 7.0/10
-- **Star 数**: 30826
+- **Star 数**: 30902
 - **主语言**: TypeScript
 - **GitHub 主题**: `free`, `music-player`, `musicfree`, `plugin`, `react`, `react-native`, `typescript`
 
