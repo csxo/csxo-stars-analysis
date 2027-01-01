@@ -5,11 +5,11 @@
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
 | [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md) | 7.0 | 25151 | TypeScript | browser-extension, chatgpt, chrome-extension, openai, translation |
-| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14867 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
+| [xcanwin/KeepChatGPT](../repos/xcanwin-keepchatgpt.md) | 7.0 | 14869 | JavaScript | ai, chatgpt, datasecurity, openai, userscript |
 | [souzatharsis/podcastfy](../repos/souzatharsis-podcastfy.md) | 7.0 | 6915 | Python | elevenlabs, gemini, genai, notebooklm, openai |
-| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 78871 | Python | chatgpt, gpt-4, openai, openai-api |
+| [openai/openai-cookbook](../repos/openai-openai-cookbook.md) | 6.5 | 78906 | Python | chatgpt, gpt-4, openai, openai-api |
 | [xx025/carrot](../repos/xx025-carrot.md) | 6.5 | 17255 | — | ai, chat, chatgpt, openai |
-| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32481 | Python | openai, python |
+| [openai/openai-python](../repos/openai-openai-python.md) | 5.5 | 32489 | Python | openai, python |
 
 ### [nextai-translator/nextai-translator](../repos/nextai-translator-nextai-translator.md)
 
