@@ -4,10 +4,10 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 366361 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
-| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 227070 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
+| [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md) | 7.0 | 366402 | — | algorithm, algorithms, coding-interview, coding-interviews, computer-science |
+| [TheAlgorithms/Python](../repos/thealgorithms-python.md) | 7.0 | 227080 | Python | algorithm, algorithm-competitions, algorithms-implemented, algos, community-driven |
 | [CyC2018/CS-Notes](../repos/cyc2018-cs-notes.md) | 7.0 | 186755 | JavaScript | algorithm, computer-science, cpp, interview, java |
-| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133778 | Python | algo, algorithm, algorithms, book, data-structure |
+| [krahets/hello-algo](../repos/krahets-hello-algo.md) | 7.0 | 133802 | Python | algo, algorithm, algorithms, book, data-structure |
 
 ### [jwasham/coding-interview-university](../repos/jwasham-coding-interview-university.md)
 
