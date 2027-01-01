@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 222971 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
+| [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md) | 7.0 | 223478 | JavaScript | agent-skills, ai-agents, claude, claude-code, claude-code-plugin |
 
 ### [DietrichGebert/ponytail](../repos/dietrichgebert-ponytail.md)
 
