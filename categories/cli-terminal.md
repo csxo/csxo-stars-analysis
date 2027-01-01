@@ -4,39 +4,39 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [yt-dlp/yt-dlp](../repos/yt-dlp-yt-dlp.md) | 7.0 | 219782 | Python | cli, downloader, python, sponsorblock, youtube-dl |
-| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105794 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
-| [Eugeny/tabby](../repos/eugeny-tabby.md) | 7.0 | 76028 | TypeScript | serial, ssh-client, telnet-client, terminal, terminal-emulators |
-| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 67851 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
-| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51669 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
-| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 47069 | Kotlin | accessibility, android, auto, click, compose |
-| [qbittorrent/qBittorrent](../repos/qbittorrent-qbittorrent.md) | 7.0 | 43311 | C++ | bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent |
-| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27396 | Python | download-music, hacktoberfest, mp3, music, playlists |
-| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26072 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
-| [SpotX-Official/SpotX](../repos/spotx-official-spotx.md) | 7.0 | 24167 | PowerShell | adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker |
-| [gildas-lormeau/SingleFile](../repos/gildas-lormeau-singlefile.md) | 7.0 | 23314 | JavaScript | annotations, archive, archiver, auto-save, browser |
-| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17981 | Python | csharp, java, javascript, javascript-applications, mcp |
-| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14582 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
-| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12918 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
-| [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md) | 7.0 | 10780 | JavaScript | ember, ember-cli, file-sharing, javascript, peer-to-peer |
-| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10780 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
-| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7665 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
-| [moudey/Shell](../repos/moudey-shell.md) | 7.0 | 7077 | C++ | context-menu, file-explorer, nilesoft-shell, right-click, shell-extension |
-| [webclipper/web-clipper](../repos/webclipper-web-clipper.md) | 7.0 | 6893 | TypeScript | chrome-extension, notion, onenote, readability, web-clipper |
-| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6524 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
+| [yt-dlp/yt-dlp](../repos/yt-dlp-yt-dlp.md) | 7.0 | 220011 | Python | cli, downloader, python, sponsorblock, youtube-dl |
+| [microsoft/terminal](../repos/microsoft-terminal.md) | 7.0 | 105804 | C++ | cmd, command-line, console, contributions-welcome, good-first-issue |
+| [Eugeny/tabby](../repos/eugeny-tabby.md) | 7.0 | 76035 | TypeScript | serial, ssh-client, telnet-client, terminal, terminal-emulators |
+| [Raphire/Win11Debloat](../repos/raphire-win11debloat.md) | 7.0 | 68002 | PowerShell | automated, bloatware, bloatware-removal, cleanup, cli |
+| [team-spotube/spotube](../repos/team-spotube-spotube.md) | 7.0 | 51685 | Kotlin | android, android-client, android-music-player, desktop-client, fdroid |
+| [gkd-kit/gkd](../repos/gkd-kit-gkd.md) | 7.0 | 47110 | Kotlin | accessibility, android, auto, click, compose |
+| [qbittorrent/qBittorrent](../repos/qbittorrent-qbittorrent.md) | 7.0 | 43337 | C++ | bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent |
+| [spotDL/spotify-downloader](../repos/spotdl-spotify-downloader.md) | 7.0 | 27408 | Python | download-music, hacktoberfest, mp3, music, playlists |
+| [spicetify/cli](../repos/spicetify-cli.md) | 7.0 | 26080 | JavaScript | command-line, command-line-tool, customization, golang, hacktoberfest |
+| [SpotX-Official/SpotX](../repos/spotx-official-spotx.md) | 7.0 | 24174 | PowerShell | adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker |
+| [gildas-lormeau/SingleFile](../repos/gildas-lormeau-singlefile.md) | 7.0 | 23324 | JavaScript | annotations, archive, archiver, auto-save, browser |
+| [microsoft/mcp-for-beginners](../repos/microsoft-mcp-for-beginners.md) | 7.0 | 17990 | Python | csharp, java, javascript, javascript-applications, mcp |
+| [bitwarden/clients](../repos/bitwarden-clients.md) | 7.0 | 14592 | TypeScript | angular, bitwarden, browser-extension, chrome, cli |
+| [hluk/CopyQ](../repos/hluk-copyq.md) | 7.0 | 12920 | C++ | clipboard, clipboard-manager, copyq, cross-platform, scripting |
+| [jeffvli/feishin](../repos/jeffvli-feishin.md) | 7.0 | 10785 | TypeScript | jellyfin, music-player, navidrome, self-hosted, subsonic |
+| [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md) | 7.0 | 10781 | JavaScript | ember, ember-cli, file-sharing, javascript, peer-to-peer |
+| [xushengfeng/eSearch](../repos/xushengfeng-esearch.md) | 7.0 | 7668 | TypeScript | clipboard, color-picker, cross-platform, electron, image-editing |
+| [moudey/Shell](../repos/moudey-shell.md) | 7.0 | 7081 | C++ | context-menu, file-explorer, nilesoft-shell, right-click, shell-extension |
+| [webclipper/web-clipper](../repos/webclipper-web-clipper.md) | 7.0 | 6894 | TypeScript | chrome-extension, notion, onenote, readability, web-clipper |
+| [appshubcc/Bettbox](../repos/appshubcc-bettbox.md) | 7.0 | 6553 | Dart | bettbox, clash, clash-meta, mihomo, mihomo-client |
 | [OFA-Sys/Chinese-CLIP](../repos/ofa-sys-chinese-clip.md) | 7.0 | 6075 | Jupyter Notebook | chinese, clip, computer-vision, contrastive-loss, coreml-models |
 | [Slackadays/Clipboard](../repos/slackadays-clipboard.md) | 7.0 | 5965 | C++ | bash, cli, clipboard, clipboard-manager, cmd |
-| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4131 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
-| [deathau/markdownload](../repos/deathau-markdownload.md) | 7.0 | 4082 | JavaScript | chrome-extension, edge-extension, firefox-addon, firefox-extension, firefox-webextension |
-| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3846 | — | clipboard, feedback, paste, qt, qt5 |
+| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4134 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
+| [deathau/markdownload](../repos/deathau-markdownload.md) | 7.0 | 4083 | JavaScript | chrome-extension, edge-extension, firefox-addon, firefox-extension, firefox-webextension |
+| [Snipaste/feedback](../repos/snipaste-feedback.md) | 7.0 | 3847 | — | clipboard, feedback, paste, qt, qt5 |
 | [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1666 | Dart | android, android-app, dart, flutter, flutter-app |
-| [glomatico/votify](../repos/glomatico-votify.md) | 7.0 | 945 | Python | aac, cli, downloader, music-video, ogg |
+| [glomatico/votify](../repos/glomatico-votify.md) | 7.0 | 946 | Python | aac, cli, downloader, music-video, ogg |
 | [hardhackerlabs/themes](../repos/hardhackerlabs-themes.md) | 7.0 | 721 | — | color-scheme, cyberpunk, golang, iterm2, javascript |
 | [joeseesun/qiaomu-clipper](../repos/joeseesun-qiaomu-clipper.md) | 7.0 | 429 | TypeScript | ai-chat, chrome-extension, markdown, obsidian, obsidian-clipper |
-| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 232 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
-| [unkmonster/tmd](../repos/unkmonster-tmd.md) | 6.5 | 413 | Go | cli, downloader, twitter, x |
-| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7746 | C | clipboard, clipboard-manager |
-| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6242 | C++ | jellyfin, jellyfin-client |
+| [baiyuze/pasteferry](../repos/baiyuze-pasteferry.md) | 7.0 | 233 | Dart | airdrop-alternative, clipboard, clipboard-sharing, clipboard-sync, copy-paste |
+| [unkmonster/tmd](../repos/unkmonster-tmd.md) | 6.5 | 414 | Go | cli, downloader, twitter, x |
+| [sabrogden/Ditto](../repos/sabrogden-ditto.md) | 5.5 | 7748 | C | clipboard, clipboard-manager |
+| [jellyfin/jellyfin-desktop](../repos/jellyfin-jellyfin-desktop.md) | 5.5 | 6244 | C++ | jellyfin, jellyfin-client |
 
 ### [yt-dlp/yt-dlp](../repos/yt-dlp-yt-dlp.md)
 
@@ -94,13 +94,13 @@ Bitwarden client apps (web, browser extension, desktop, and cli).
 
 Clipboard manager with advanced features
 
-### [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md)
-
-Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop
-
 ### [jeffvli/feishin](../repos/jeffvli-feishin.md)
 
 A modern self-hosted music player.
+
+### [ShareDropio/sharedrop](../repos/sharedropio-sharedrop.md)
+
+Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop
 
 ### [xushengfeng/eSearch](../repos/xushengfeng-esearch.md)
 
