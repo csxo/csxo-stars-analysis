@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2750 | C# | db, ffmpeg, gif, image, library |
+| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2749 | C# | db, ffmpeg, gif, image, library |
 
 ### [hitchao/Jvedio](../repos/hitchao-jvedio.md)
 
