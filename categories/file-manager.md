@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 40009 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
-| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17243 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
+| [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md) | 7.0 | 40015 | Rust | cross-platform, distributed-systems, encryption, file-manager, open-source |
+| [M2Team/NanaZip](../repos/m2team-nanazip.md) | 7.0 | 17264 | C++ | cpp, file-compression, file-manager, windows-10, windows-11 |
 
 ### [spacedriveapp/spacedrive](../repos/spacedriveapp-spacedrive.md)
 
