@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 165467 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
-| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54875 | Rust | ai, app, application, chatgpt, desktop-app |
-| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32454 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
-| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 13004 | Rust | audio, cross-platform, desktop-app, egui, gui |
-| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4131 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
-| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2684 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
-| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1507 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
+| [farion1231/cc-switch](../repos/farion1231-cc-switch.md) | 7.0 | 165620 | Rust | ai-tools, claude-code, codex, deepseek-harness, desktop-app |
+| [lencx/ChatGPT](../repos/lencx-chatgpt.md) | 7.0 | 54871 | Rust | ai, app, application, chatgpt, desktop-app |
+| [DevToys-app/DevToys](../repos/devtoys-app-devtoys.md) | 7.0 | 32452 | C# | blazor, cross-platform, csharp, desktop, desktop-app |
+| [crmne/spotifast](../repos/crmne-spotifast.md) | 7.0 | 13059 | Rust | audio, cross-platform, desktop-app, egui, gui |
+| [AmintaCCCP/GithubStarsManager](../repos/amintacccp-githubstarsmanager.md) | 7.0 | 4134 | TypeScript | ai-powered, bookmark-manager, cloudflare-workers, desktop-app, electron |
+| [leemysw/yovoice](../repos/leemysw-yovoice.md) | 7.0 | 2691 | TypeScript | ai-music, audio, desktop-app, local-ai, macos |
+| [Gaoyifei1011/GetStoreApp](../repos/gaoyifei1011-getstoreapp.md) | 7.0 | 1508 | C# | csharp, desktop-app, fluent-design, microsoftstore-api, msix |
 | [Razee4315/Paperling](../repos/razee4315-paperling.md) | 7.0 | 616 | TypeScript | ai, cross-platform, desktop-app, dev-tools, editor |
 | [BookerLiu/GeekDesk](../repos/bookerliu-geekdesk.md) | 6.0 | 2837 | C# | desktop-app, desktop-tool, geekdesk |
-| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11466 | JavaScript | desktop-app, music-player |
+| [listen1/listen1_desktop](../repos/listen1-listen1_desktop.md) | 5.5 | 11467 | JavaScript | desktop-app, music-player |
 
 ### [farion1231/cc-switch](../repos/farion1231-cc-switch.md)
 
