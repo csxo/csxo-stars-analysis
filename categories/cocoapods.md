@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 775 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
+| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 776 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
 
 ### [weiran/Hackers](../repos/weiran-hackers.md)
 
