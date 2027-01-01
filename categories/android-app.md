@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10891 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
+| [niedev/RTranslator](../repos/niedev-rtranslator.md) | 7.0 | 10892 | Java | android, android-app, bluetooth-le, mobile-app, nllb |
 | [Livinglist/Hacki](../repos/livinglist-hacki.md) | 7.0 | 1666 | Dart | android, android-app, dart, flutter, flutter-app |
 
 ### [niedev/RTranslator](../repos/niedev-rtranslator.md)
