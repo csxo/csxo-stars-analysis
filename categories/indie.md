@@ -4,7 +4,7 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 63049 | — | china, indie, indie-developer |
+| [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md) | 6.0 | 63057 | — | china, indie, indie-developer |
 
 ### [1c7/chinese-independent-developer](../repos/1c7-chinese-independent-developer.md)
 
