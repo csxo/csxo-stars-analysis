@@ -4,16 +4,16 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 124204 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
-| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68912 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
-| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 51519 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
+| [2dust/v2rayN](../repos/2dust-v2rayn.md) | 7.0 | 124288 | C# | proxy, shadowsocks, socks5, trojan, v2fly |
+| [2dust/v2rayNG](../repos/2dust-v2rayng.md) | 7.0 | 68972 | Kotlin | android, proxy, shadowsocks, socks5, trojan |
+| [cmliu/edgetunnel](../repos/cmliu-edgetunnel.md) | 7.0 | 51556 | JavaScript | shadowsocks, shadowsocks-ws-tls, trojan, vless, vless-ws-tls |
 | [v2ray/v2ray-core](../repos/v2ray-v2ray-core.md) | 7.0 | 46872 | Go | golang, http-proxy, proxy, shadowsocks, socks |
-| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34888 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
-| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32862 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
-| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18033 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
+| [v2fly/v2ray-core](../repos/v2fly-v2ray-core.md) | 7.0 | 34892 | Go | anticensorship, hacktoberfest, network, proxy, shadowsocks |
+| [shadowsocks/ShadowsocksX-NG](../repos/shadowsocks-shadowsocksx-ng.md) | 7.0 | 32863 | Swift | kcptun, macos, shadowsocks, shadowsocksx-ng, swift |
+| [netchx/netch](../repos/netchx-netch.md) | 7.0 | 18034 | C# | fullcone, netch, netfiltersdk, shadowsocks, shadowsocksr |
 | [h2y/Shadowrocket-ADBlock-Rules](../repos/h2y-shadowrocket-adblock-rules.md) | 7.0 | 16743 | Python | gfw, proxy, shadowrocket, shadowsocks, shadowsocksr |
-| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11084 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
-| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59417 | C# | c-sharp, proxy, shadowsocks |
+| [shadowsocks/shadowsocks-rust](../repos/shadowsocks-shadowsocks-rust.md) | 7.0 | 11087 | Rust | http-proxy, rust, security, shadowsocks, socks4 |
+| [shadowsocks/shadowsocks-windows](../repos/shadowsocks-shadowsocks-windows.md) | 6.0 | 59413 | C# | c-sharp, proxy, shadowsocks |
 | [shadowsocks/shadowsocks-android](../repos/shadowsocks-shadowsocks-android.md) | 5.5 | 36919 | Kotlin | android, shadowsocks |
 
 ### [2dust/v2rayN](../repos/2dust-v2rayn.md)
