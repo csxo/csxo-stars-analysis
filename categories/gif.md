@@ -4,8 +4,8 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28152 | C# | editor, gif, recorder, sketchboard, video |
-| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2750 | C# | db, ffmpeg, gif, image, library |
+| [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md) | 7.0 | 28157 | C# | editor, gif, recorder, sketchboard, video |
+| [hitchao/Jvedio](../repos/hitchao-jvedio.md) | 7.0 | 2749 | C# | db, ffmpeg, gif, image, library |
 
 ### [NickeManarin/ScreenToGif](../repos/nickemanarin-screentogif.md)
 
