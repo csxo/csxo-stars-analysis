@@ -4,9 +4,9 @@
 
 | Project | Score | Stars | Lang | Tags |
 | --- | ---: | ---: | --- | --- |
-| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 54184 | — | app, apple, apple-tv, apple-vision-pro, awesome |
-| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7499 | — | all-platforms, apple, apple-music, foobar2000, itunes |
-| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 775 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
+| [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md) | 7.0 | 54201 | — | app, apple, apple-tv, apple-vision-pro, awesome |
+| [WXRIW/Lyricify-App](../repos/wxriw-lyricify-app.md) | 7.0 | 7501 | — | all-platforms, apple, apple-music, foobar2000, itunes |
+| [weiran/Hackers](../repos/weiran-hackers.md) | 7.0 | 776 | Swift | apple, appstore, cocoapods, hacker-news, hackernews |
 | [NSRingo/WeatherKit](../repos/nsringo-weatherkit.md) | 6.5 | 471 | JavaScript | apple, apple-weather-app, weatherkit, weatherkit-rest-api |
 
 ### [dkhamsing/open-source-ios-apps](../repos/dkhamsing-open-source-ios-apps.md)
